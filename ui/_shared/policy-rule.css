@@ -1,0 +1,16 @@
+/* Where a rule comes from: quiet, a definition list, one badge when it is locked. */
+.rule-origin { display: grid; gap: 8px; padding: 12px 14px; border-radius: var(--radius-sm); background: var(--surface); }
+.rule-origin .rule-name { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: var(--font-weight-medium, 500); }
+.rule-origin dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 0; }
+.rule-origin dt { color: var(--muted); }
+.rule-origin dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.lock-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  color: var(--muted);
+  font-weight: var(--font-weight-medium, 500);
+  white-space: nowrap;
+}

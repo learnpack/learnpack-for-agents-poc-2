@@ -1,0 +1,47 @@
+{
+    "slug": "python-best-practices-tutorial",
+    "title": "Learn Python Best Practices",
+    "asset_type": "exercise",
+    "lang": "us",
+    "url": "https://github.com/breatheco-de/python-best-practices-tutorial",
+    "readme_url": "https://github.com/breatheco-de/python-best-practices-tutorial/blob/main/README.md",
+    "learnpack_deploy_url": "https://python-best-practices.learn-pack.com",
+    "template_url": "",
+    "solution_url": "",
+    "config": {
+        "description": {
+            "en": "Master Python best practices through hands-on exercises covering clean code, testing, error handling, and code organization. Perfect for developers looking to write more maintainable and professional Python code.",
+            "es": "Domina las mejores pr\u00e1cticas de Python a trav\u00e9s de ejercicios pr\u00e1cticos que cubren c\u00f3digo limpio, pruebas, manejo de errores y organizaci\u00f3n de c\u00f3digo. Perfecto para desarrolladores que buscan escribir c\u00f3digo Python m\u00e1s mantenible y profesional."
+        },
+        "difficulty": "easy",
+        "duration": 8,
+        "grading": "isolated",
+        "preview": "https://python-best-practices.learn-pack.com/preview.png",
+        "projectType": "tutorial",
+        "slug": "python-best-practices",
+        "technologies": [
+            "Python",
+            "Exception Handling",
+            "Code Organization",
+            "manejo de excepciones",
+            "clean code",
+            "organizacion de codigo",
+            "codigo limpio"
+        ],
+        "telemetry": {
+            "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry"
+        },
+        "title": {
+            "en": "Learn Python Best Practices",
+            "es": "Aprende las Mejores Pr\u00e1cticas de Python"
+        }
+    },
+    "all_translations": {
+        "es": "aprende-las-mejores-practicas-de-python",
+        "us": "python-best-practices-tutorial"
+    },
+    "intro_video_url": "",
+    "delivery_instructions": "",
+    "delivery_formats": "url",
+    "delivery_regex_url": ""
+}

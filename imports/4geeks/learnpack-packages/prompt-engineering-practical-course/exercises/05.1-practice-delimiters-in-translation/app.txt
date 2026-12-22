@@ -1,0 +1,6 @@
+# Write your translation prompt here using delimiters.
+# Follow the steps provided in the lesson to structure your input.
+# Example structure:
+# - Instruction: Translate the following text from English to Spanish.
+# - Text to translate: --- [Your text here] ---
+# - Output format: Provide the translated text within quotation marks.

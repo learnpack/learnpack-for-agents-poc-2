@@ -1,0 +1,68 @@
+# A short course of exercises with automatic tests in the LearnPack IDE (a real 4Geeks package).
+slug: python-funciones
+title: Functions in Python
+summary: Exercises with automatic tests to write your first functions.
+kind: course
+conversation_language: en
+pass_ratio: 0.8
+
+modules:
+  - slug: primeras-funciones
+    title: Your first functions
+    summary: Define, call, and tell one from the other.
+    units:
+      - slug: bienvenida
+        title: Welcome to functions in Python
+        ref: { package: python-functions-programming-exercises, step: 00-Welcome }
+        minutes: 3
+        objectives: []
+      - slug: hola-mundo
+        title: Hello world
+        ref: { package: python-functions-programming-exercises, step: 01-Hello-World, kind: ide }
+        minutes: 5
+        objectives: ["Run a program in Python"]
+      - slug: que-es-una-funcion
+        title: What is a function
+        ref: { package: python-functions-programming-exercises, step: 02-What-is-a-function, kind: ide }
+        minutes: 8
+        objectives: ["Define a function with parameters"]
+      - slug: llamar-una-funcion
+        title: Call a function
+        ref: { package: python-functions-programming-exercises, step: 03-Call-a-function, kind: ide }
+        minutes: 8
+        objectives: ["Call a function with arguments"]
+      - slug: definir-o-llamar
+        title: Defining or calling a function
+        ref: { package: python-functions-programming-exercises, step: 04-Defining-vs-Calling-a-function, kind: ide }
+        minutes: 8
+        objectives: ["Tell a function's definition from its call"]
+  - slug: funciones-con-mas-poder
+    title: More powerful functions
+    summary: Lambdas, return values, parameters and list methods.
+    achievement: { slug: funciones-python, title: Functions in Python, icon: "🐍" }
+    units:
+      - slug: funciones-lambda
+        title: Lambda functions
+        ref: { package: python-functions-programming-exercises, step: 05-lambda-functions, kind: ide }
+        minutes: 8
+        objectives: ["Write a one-line function with lambda"]
+      - slug: mas-funciones-lambda
+        title: More lambda functions
+        ref: { package: python-functions-programming-exercises, step: 06-lambda-function-two, kind: ide }
+        minutes: 8
+        objectives: ["Use lambda with several parameters"]
+      - slug: funcion-que-retorna
+        title: A function that returns
+        ref: { package: python-functions-programming-exercises, step: 07-Function-that-returns, kind: ide }
+        minutes: 8
+        objectives: ["Use return and the returned value"]
+      - slug: parametros
+        title: Function parameters
+        ref: { package: python-functions-programming-exercises, step: 08-Function-parameters, kind: ide }
+        minutes: 10
+        objectives: ["Design a function with several parameters"]
+      - slug: metodos-de-listas
+        title: List methods
+        ref: { package: python-functions-programming-exercises, step: 09-Array-Methods, kind: ide }
+        minutes: 10
+        objectives: ["Use a function as an argument of a list method"]

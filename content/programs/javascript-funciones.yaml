@@ -1,0 +1,73 @@
+# A real 4Geeks package (javascript-functions-exercises, commit b2a5d9a), imported so search has real volume.
+slug: javascript-funciones
+title: "Functions in JavaScript"
+summary: "Declare, call and combine functions in JavaScript."
+kind: course
+conversation_language: en
+pass_ratio: 0.8
+
+modules:
+  - slug: parte-1
+    title: Part 1
+    summary: "From «Welcome to functions in JavaScript» to «A function that returns»."
+    units:
+      - slug: bienvenida-a-las-funciones-en-javascript
+        title: "Welcome to functions in JavaScript"
+        ref: { package: javascript-functions-exercises, step: 00-Welcome }
+        minutes: 3
+        objectives: []
+      - slug: hola-mundo
+        title: "Hello world"
+        ref: { package: javascript-functions-exercises, step: 01-Hello-World, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: que-es-una-funcion
+        title: "What is a function"
+        ref: { package: javascript-functions-exercises, step: 02-What-is-a-function, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: llamar-a-una-funcion
+        title: "Call a function"
+        ref: { package: javascript-functions-exercises, step: 03-Call-a-function, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: definir-o-llamar-una-funcion
+        title: "Defining or calling a function"
+        ref: { package: javascript-functions-exercises, step: 04-Defining-vs-Calling-a-function, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: funciones-anonimas
+        title: "Anonymous functions"
+        ref: { package: javascript-functions-exercises, step: 05-Anonymous-functions, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: funciones-flecha
+        title: "Arrow functions"
+        ref: { package: javascript-functions-exercises, step: 06-Arrow-function, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: una-funcion-que-retorna
+        title: "A function that returns"
+        ref: { package: javascript-functions-exercises, step: 07-Function-that-returns, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-2
+    title: Part 2
+    summary: "From «Function parameters» to «Remove the vowels»."
+    achievement: { slug: javascript-funciones-completo, title: "Functions in JavaScript", icon: "🧩" }
+    units:
+      - slug: parametros-de-una-funcion
+        title: "Function parameters"
+        ref: { package: javascript-functions-exercises, step: 08-Function-parameters, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: metodos-de-arrays
+        title: "Array methods"
+        ref: { package: javascript-functions-exercises, step: 09-Array-Methods, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: quitar-las-vocales
+        title: "Remove the vowels"
+        ref: { package: javascript-functions-exercises, step: 10-Remove-vowels, kind: ide }
+        minutes: 8
+        objectives: []

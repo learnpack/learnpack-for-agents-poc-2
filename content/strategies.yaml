@@ -1,0 +1,31 @@
+# Default teaching strategies: programs that don't define their own use these.
+# Offered to the agent as `think` items of discovery_path. Suggested judgment, not a script.
+diagnose_prior:
+  title: Find out what they already know
+  why: Starting where they are avoids repeating what they master or skipping what they lack.
+  look_for: ["an open question before explaining", "the vocabulary they already use", "earlier attempts at this unit"]
+predict_first:
+  title: Ask for a prediction
+  why: Predicting before seeing the answer activates their mental model and brings misconceptions to light.
+  look_for: ["what do you think happens if…?", "comparing their prediction with the result"]
+connect_goal:
+  title: Connect with their goal
+  why: Motivation rises when they see what the learning is good for.
+  look_for: ["the goal they stated", "an example from their work or their life"]
+address_misconception:
+  title: Address the recorded misconception
+  why: There is evidence of a specific mistake; naming it and contrasting it works better than repeating the explanation.
+  look_for: ["the wrong answers in the last attempt", "a clear counterexample"]
+worked_example:
+  title: Worked example, then a variation
+  why: Seeing a complete case lowers the load; the variation checks they aren't just copying.
+  look_for: ["an example from the unit's content", "a small variation they solve alone"]
+explain_back:
+  title: Have them explain it in their own words
+  why: Explaining forces them to organize the idea; if they can't, they don't have it yet.
+  look_for: ["an explanation without copied jargon", "an example of their own"]
+retrieval_practice:
+  title: Recall before rereading
+  why: Trying to remember strengthens memory more than reading again.
+  look_for: ["a question without looking at the content", "what they remembered and what they didn't"]
+

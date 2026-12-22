@@ -1,0 +1,30 @@
+# A miniature of imports/4geeks/slice.yaml: one of each source format.
+repos:
+  demo-org/syllabus: sources/syllabus
+  demo-org/content: sources/content
+  demo-org/py-exercises: learnpack-packages/py-exercises
+quizzes: [py-exercises]
+csv: sources/syllabus/docs/plan.csv
+packages:
+  demo-lessons: { kind: readings, title: { en: Demo readings, es: Lecturas de demo } }
+  demo-projects: { kind: projects, title: { en: Demo projects, es: Proyectos de demo } }
+  demo-companies: { kind: companies, title: { en: Demo companies, es: Empresas de demo }, contexts: sources/syllabus/content/contexts/01-demo }
+programs:
+  - key: demo-ai
+    title: Demo AI
+    summary: A program built from the demo sources.
+    kind: course
+    conversation_language: es
+    pass_ratio: 0.8
+    syllabus: { file: programs/demo-macro-v2.json, slug: demo-macro, version: 2 }
+    modules:
+      - key: empresa
+        title: Tu empresa
+        summary: Elige una.
+        companies: demo-companies
+      - key: basics
+        day: { file: programs/demo-module-v2.json, position: 1 }
+        overlay: { file: programs/demo-macro-v2.json, module: "0:demo-module.v2" }
+        csv: { day: 7, lang: es }
+        readings: demo-lessons
+        projects: demo-projects

@@ -1,0 +1,45 @@
+{
+    "slug": "python-http-requests-api-tutorial-exercises",
+    "title": "Learn how to build HTTP requests with Python",
+    "asset_type": "exercise",
+    "lang": "us",
+    "readme_url": "https://github.com/4GeeksAcademy/python-http-requests-api-tutorial-exercises/blob/master/README.md",
+    "url": "https://github.com/4GeeksAcademy/python-http-requests-api-tutorial-exercises",
+    "learnpack_deploy_url": "",
+    "template_url": "",
+    "solution_url": "",
+    "config": {
+        "autoPlay": true,
+        "bugsLink": "https://github.com/learnpack/learnpack/issues/new",
+        "description": {
+            "es": "Aprende interactivamente c\u00f3mo consumir APIs y hacer requests HTTP con Python",
+            "us": "Learn interactively to consume and create HTTP requests to APIs using Python"
+        },
+        "difficulty": "easy",
+        "duration": 4,
+        "editor": {
+            "version": "5.0"
+        },
+        "language": "python",
+        "preview": "https://github.com/4GeeksAcademy/python-http-requests-api-tutorial-exercises/blob/master/preview.png?raw=true",
+        "projectType": "tutorial",
+        "repository": "https://github.com/4GeeksAcademy/python-http-requests-api-tutorial-exercises",
+        "slug": "python-http-requests-api-tutorial-exercises",
+        "telemetry": {
+            "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id=1111"
+        },
+        "title": {
+            "es": "Aprende a hacer requests HTTP con Python",
+            "us": "Learn how to build HTTP requests with Python"
+        },
+        "videoSolutions": false
+    },
+    "all_translations": {
+        "es": "python-http-requests-api-tutorial-ejercicios",
+        "us": "python-http-requests-api-tutorial-exercises"
+    },
+    "intro_video_url": "",
+    "delivery_instructions": "",
+    "delivery_formats": "url",
+    "delivery_regex_url": ""
+}

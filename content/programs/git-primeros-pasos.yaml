@@ -1,0 +1,42 @@
+# A short Git course. The POC's own content, with no overlap with Programming fundamentals.
+slug: git-primeros-pasos
+title: "Git: your first steps"
+summary: Keep your code's history and go back without fear.
+kind: course
+conversation_language: en
+pass_ratio: 0.75
+
+modules:
+  - slug: git-en-tu-computadora
+    title: Git on your computer
+    summary: Repository, commit and history.
+    achievement: { slug: primer-commit, title: First commit, icon: "🌱" }
+    units:
+      - slug: que-es-git
+        title: What is Git
+        ref: { package: git-primeros-pasos, step: 01-que-es-git }
+        minutes: 5
+        objectives: ["Explain what version control is for"]
+      - slug: tu-primer-commit
+        title: Your first commit
+        ref: { package: git-primeros-pasos, step: 02-tu-primer-commit }
+        minutes: 6
+        objectives: ["Stage changes with git add and save them with git commit"]
+      - slug: comprueba-git
+        title: Check what you know about Git
+        ref: { package: git-primeros-pasos, step: 03-comprueba-git }
+        minutes: 4
+        objectives: ["Recognize what each basic command does"]
+        playbook:
+          misconceptions: ["Believing a commit uploads the code to the internet (that is push)"]
+          hints: ["Think about what changes in your folder with each command", "add stages, commit saves, status shows"]
+  - slug: contarlo-con-tus-palabras
+    title: Tell it in your own words
+    summary: If you can explain it, it's yours.
+    requires: [git-en-tu-computadora]
+    units:
+      - slug: explica-un-commit
+        title: Explain what a commit is
+        ref: { package: git-primeros-pasos, step: 04-explica-un-commit }
+        minutes: 6
+        objectives: ["Explain what a commit is and what its message is for, with an example of your own"]

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T03:58:45.437Z",
+  "publishedAt": null,
+  "slug": "using-qdrant",
+  "title": {
+    "en": "Using Qdrant",
+    "es": "Usando Qdrant"
+  },
+  "description": {
+    "en": "Qdrant is a production-grade open-source vector database written in Rust that is fast filterable and built specifically for semantic search and RAG workloads. This course takes students from zero to operational by teaching what makes Qdrant stand out mastering its core vocabulary of collections points vectors and HNSW and then building hands-on skills by creating collections upserting points running vector searches filtering results by payload and managing stored data. By the end students can connect a Python application to Qdrant and run their first semantic searches forming the foundation for a complete RAG pipeline. The course follows a precise structure of five conceptual lessons two code challenges one knowledge check and one outro.",
+    "es": "Qdrant es una base de datos vectorial de código abierto de grado de producción escrita en Rust que es rápida, filtrable y construida específicamente para búsquedas semánticas y cargas de trabajo RAG. Este curso lleva a los estudiantes de cero a operativo enseñando lo que hace que Qdrant se destaque, dominando su vocabulario central de colecciones, puntos, vectores y HNSW, y luego construyendo habilidades prácticas al crear colecciones, insertar puntos, ejecutar búsquedas vectoriales, filtrar resultados por carga útil y gestionar datos almacenados. Al final, los estudiantes pueden conectar una aplicación de Python a Qdrant y ejecutar sus primeras búsquedas semánticas, formando la base para un pipeline RAG completo. El curso sigue una estructura precisa de cinco lecciones conceptuales, dos desafíos de código, una verificación de conocimientos y un cierre."
+  },
+  "preview": "https://using-qdrant.learn-pack.com/preview.png",
+  "technologies": [
+    "python",
+    "databases",
+    "artificial-intelligence"
+  ],
+  "difficulty": "beginner",
+  "lessons": [
+    {
+      "id": "00.0",
+      "slug": "00.0-welcome-to-qdrant",
+      "position": 0,
+      "type": "READ",
+      "title": {
+        "es": "Bienvenido a Qdrant",
+        "en": "Welcome to Qdrant"
+      },
+      "description": {
+        "es": "Descubre el problema que resuelve Qdrant y obtén una visión general de lo que aprenderás en este curso sobre búsqueda semántica.",
+        "en": "Get an overview of the problem Qdrant solves and preview the key skills you will gain throughout this course on semantic search."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.0",
+      "slug": "01.0-qdrant-in-the-rag-stack",
+      "position": 1,
+      "type": "READ",
+      "title": {
+        "es": "Qdrant en la pila RAG",
+        "en": "Qdrant in the RAG Stack"
+      },
+      "description": {
+        "es": "Aprende cómo Qdrant se integra en el stack RAG, con persistencia, filtrado nativo e indexación HNSW para búsqueda semántica.",
+        "en": "Understand Qdrant's unique role in the RAG stack, including its persistence, native filtering, HNSW indexing, and when to choose it."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.1",
+      "slug": "01.1-core-qdrant-concepts",
+      "position": 2,
+      "type": "READ",
+      "title": {
+        "es": "Conceptos Básicos de Qdrant",
+        "en": "Core Qdrant Concepts"
+      },
+      "description": {
+        "es": "Aprende sobre colecciones, puntos, vectores y payloads, los componentes fundamentales de Qdrant para búsqueda semántica y RAG.",
+        "en": "Learn about collections, points, vectors, and payloads, the fundamental building blocks of Qdrant for semantic search and RAG applications."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.0",
+      "slug": "02.0-setting-up-collections",
+      "position": 3,
+      "type": "READ",
+      "title": {
+        "es": "Configuración de Colecciones",
+        "en": "Setting Up Collections"
+      },
+      "description": {
+        "es": "Aprende a conectarte a una instancia de Qdrant y crear tu primera colección con el tamaño de vector y la métrica de distancia correctos.",
+        "en": "Learn how to connect to a Qdrant instance and create your first collection with the correct vector size and distance metric."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.1",
+      "slug": "02.1-upsert-and-search",
+      "position": 4,
+      "type": "CODE",
+      "title": {
+        "es": "Upsert y Búsqueda",
+        "en": "Upsert and Search"
+      },
+      "description": {
+        "es": "Crea un cliente Qdrant en memoria, configura una colección, inserta puntos con vectores y metadatos, e implementa una función de búsqueda para recuperar resultados relevantes.",
+        "en": "Create an in-memory Qdrant client, set up a collection, upsert points with vectors and metadata, and implement a search function to retrieve relevant results."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.2",
+      "slug": "02.2-filtering-and-managing-data",
+      "position": 5,
+      "type": "CODE",
+      "title": {
+        "es": "Filtrado y Gestión de Datos",
+        "en": "Filtering and Managing Data"
+      },
+      "description": {
+        "es": "Aprende a filtrar resultados de búsqueda por metadatos, actualizar payloads y eliminar puntos en Qdrant para gestionar datos con precisión.",
+        "en": "Learn to filter search results by payload metadata, update payloads, and delete points in Qdrant to manage your data precisely."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "03.0",
+      "slug": "03.0-qdrant-knowledge-check",
+      "position": 6,
+      "type": "QUIZ",
+      "title": {
+        "es": "Verificación de Conocimientos de Qdrant",
+        "en": "Qdrant Knowledge Check"
+      },
+      "description": {
+        "es": "Pon a prueba tu comprensión de los conceptos clave de Qdrant, como colecciones, dimensiones de vectores, filtrado de payload, upsert, métricas de distancia y eliminación.",
+        "en": "Test your understanding of Qdrant collections, vector dimensions, payload filtering, upsert behavior, distance metrics, and deletion."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "04.0",
+      "slug": "04.0-what-comes-next",
+      "position": 7,
+      "type": "READ",
+      "title": {
+        "es": "Qué Sigue",
+        "en": "What Comes Next"
+      },
+      "description": {
+        "es": "Consolida lo aprendido sobre Qdrant y descubre los siguientes pasos para construir un pipeline RAG completo con fragmentación y generación de embeddings.",
+        "en": "Review the essential Qdrant operations you have mastered and preview the next steps for preparing data with chunking and embeddings."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    }
+  ]
+}

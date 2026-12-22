@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T03:57:49.628Z",
+  "publishedAt": null,
+  "slug": "vectorial-databases",
+  "title": {
+    "en": "Vectorial Databases",
+    "es": "Bases de Datos Vectoriales"
+  },
+  "description": {
+    "en": "RAG retrieves relevant knowledge from a vector database but what exactly is a vector database and why can't a regular SQL or NoSQL database do the same job? This course answers both questions. Students learn why traditional databases fail at semantic similarity search, what a vector database stores and how it organizes data, how vector search actually works under the hood including distance metrics, approximate nearest neighbor search and indexing, and how records are structured with vectors and metadata. By the end students have the conceptual foundation to work hands-on with Qdrant in the next course.",
+    "es": "RAG recupera conocimiento relevante de una base de datos vectorial, pero ¿qué es exactamente una base de datos vectorial y por qué una base de datos SQL o NoSQL regular no puede hacer el mismo trabajo? Este curso responde a ambas preguntas. Los estudiantes aprenden por qué las bases de datos tradicionales fallan en la búsqueda de similitud semántica, qué almacena una base de datos vectorial y cómo organiza los datos, cómo funciona realmente la búsqueda vectorial bajo el capó, incluidos los métricas de distancia, la búsqueda de vecinos más cercanos aproximados y la indexación, y cómo se estructuran los registros con vectores y metadatos. Al final, los estudiantes tienen la base conceptual para trabajar de manera práctica con Qdrant en el siguiente curso."
+  },
+  "preview": "https://vectorial-databases.learn-pack.com/preview.png",
+  "technologies": [
+    "databases",
+    "artificial-intelligence",
+    "data-science"
+  ],
+  "difficulty": "beginner",
+  "lessons": [
+    {
+      "id": "00.0",
+      "slug": "00.0-welcome-to-vectorial-databases",
+      "position": 0,
+      "type": "READ",
+      "title": {
+        "es": "Bienvenido a las Bases de Datos Vectoriales",
+        "en": "Welcome to Vectorial Databases"
+      },
+      "description": {
+        "es": "Descubre por qué las bases de datos tradicionales fallan en la búsqueda semántica y obtén una visión general de las bases de datos vectoriales.",
+        "en": "Discover why traditional databases fall short for semantic similarity search and get an overview of vectorial databases."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.0",
+      "slug": "01.0-why-traditional-databases-fall-short",
+      "position": 1,
+      "type": "READ",
+      "title": {
+        "es": "Por qué las bases de datos tradicionales se quedan cortas",
+        "en": "Why Traditional Databases Fall Short"
+      },
+      "description": {
+        "es": "Descubre por qué las bases de datos SQL y NoSQL fallan al buscar significados similares, como encontrar 'automóvil' al buscar 'coche'.",
+        "en": "Learn why SQL and NoSQL databases struggle with semantic similarity, failing to match words like 'car' and 'automobile'."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.1",
+      "slug": "01.1-what-a-vectorial-database-is",
+      "position": 2,
+      "type": "READ",
+      "title": {
+        "es": "Qué es una Base de Datos Vectorial",
+        "en": "What a Vectorial Database Is"
+      },
+      "description": {
+        "es": "Comprende la estructura de un registro en una base de datos vectorial, incluyendo el vector de incrustación y la carga útil, y explora sus usos en búsqueda semántica y recomendaciones.",
+        "en": "Learn the core structure of a vector database record, including the embedding vector and payload, and explore its use in semantic search and recommendations."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.0",
+      "slug": "02.0-vector-search-under-the-hood",
+      "position": 3,
+      "type": "READ",
+      "title": {
+        "es": "Búsqueda Vectorial Bajo el Capó",
+        "en": "Vector Search Under the Hood"
+      },
+      "description": {
+        "es": "Aprende cómo la búsqueda vectorial resuelve la similitud semántica, compara métricas de distancia y explora la búsqueda exacta vs aproximada con el índice HNSW.",
+        "en": "Learn how vector search solves semantic similarity, compares distance metrics, and explores exact vs approximate nearest neighbor search with HNSW indexing."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.1",
+      "slug": "02.1-structuring-your-data",
+      "position": 4,
+      "type": "READ",
+      "title": {
+        "es": "Estructurando Tus Datos",
+        "en": "Structuring Your Data"
+      },
+      "description": {
+        "es": "Explora la anatomía de un registro, el rol de las colecciones y cómo combinar filtros de metadatos con búsqueda vectorial para afinar resultados.",
+        "en": "Learn how records are structured with IDs, vectors, and payloads, and how collections and metadata filtering sharpen your vector search results."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "03.0",
+      "slug": "03.0-vectorial-database-assessment",
+      "position": 5,
+      "type": "QUIZ",
+      "title": {
+        "es": "Evaluación de Bases de Datos Vectoriales",
+        "en": "Vectorial Database Assessment"
+      },
+      "description": {
+        "es": "Responde un cuestionario para evaluar tu comprensión de bases de datos vectoriales, embeddings y búsqueda por similitud semántica.",
+        "en": "Test your knowledge of vector databases, embeddings, and semantic search by answering multiple-choice questions on key concepts."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "04.0",
+      "slug": "04.0-what-comes-next",
+      "position": 6,
+      "type": "READ",
+      "title": {
+        "es": "Qué Sigue",
+        "en": "What Comes Next"
+      },
+      "description": {
+        "es": "Repasa los conceptos clave de las bases de datos vectoriales y la búsqueda semántica, y descubre el próximo curso práctico con Qdrant donde crearás colecciones y realizarás búsquedas.",
+        "en": "Review the key concepts of vector databases and semantic search, then preview the hands-on Qdrant course where you will create collections and perform searches."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    }
+  ]
+}

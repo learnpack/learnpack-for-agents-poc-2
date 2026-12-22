@@ -1,0 +1,51 @@
+{
+    "slug": "python-loops-lists-exercises",
+    "title": "Learn Python Loops and lists Interactively",
+    "asset_type": "exercise",
+    "lang": "us",
+    "url": "https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises",
+    "readme_url": "https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises/blob/master/README.md",
+    "learnpack_deploy_url": "https://python-lists-loops.learn-pack.com",
+    "template_url": "",
+    "solution_url": "",
+    "config": {
+        "bugsLink": "https://github.com/learnpack/learnpack/issues/new",
+        "description": {
+            "es": "Practica listas y tuplas de Python con ejercicios interactivos, auto-evaluados y con video soluiones",
+            "us": "Practice Python Lists and tuples (arrays) with interactive auto-graded exercises and video solutions"
+        },
+        "difficulty": "easy",
+        "duration": 10,
+        "editor": {
+            "version": "5.0"
+        },
+        "language": "python3",
+        "preview": "https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises/blob/master/preview.gif?raw=true",
+        "projectType": "tutorial",
+        "repository": "https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises",
+        "slug": "python-lists-loops",
+        "telemetry": {
+            "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id=148"
+        },
+        "title": {
+            "es": "Aprende listas y bucles de Python Interactivamente",
+            "us": "Learn Python Loops and lists Interactively"
+        },
+        "video": {
+            "intro": {
+                "en": "https://www.youtube.com/watch?v=xMg9d0KsYAk",
+                "es": "https://www.youtube.com/watch?v=xMg9d0KsYAk",
+                "us": "https://www.youtube.com/watch?v=xMg9d0KsYAk"
+            }
+        },
+        "videoSolutions": true
+    },
+    "all_translations": {
+        "es": "python-loops-lists-exercises-es",
+        "us": "python-loops-lists-exercises"
+    },
+    "intro_video_url": "https://www.youtube.com/watch?v=xMg9d0KsYAk",
+    "delivery_instructions": "",
+    "delivery_formats": "url",
+    "delivery_regex_url": ""
+}

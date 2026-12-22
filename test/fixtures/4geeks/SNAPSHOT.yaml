@@ -1,0 +1,7 @@
+sources:
+  - path: learnpack-packages/py-exercises
+    repo: https://github.com/demo-org/py-exercises
+    sha: "1111111111111111111111111111111111111111"
+  - path: sources/syllabus
+    repo: https://github.com/demo-org/syllabus
+    sha: "2222222222222222222222222222222222222222"

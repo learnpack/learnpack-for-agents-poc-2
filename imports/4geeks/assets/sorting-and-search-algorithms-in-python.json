@@ -1,0 +1,20 @@
+{
+    "slug": "sorting-and-search-algorithms-in-python",
+    "title": "Sorting and Searching Algorithms in Python: Optimizing Data Management",
+    "asset_type": "lesson",
+    "lang": "us",
+    "url": "https://github.com/breatheco-de/content",
+    "readme_url": "https://github.com/breatheco-de/content/blob/master/src/content/lesson/sorting-and-search-algorithms-in-python.md",
+    "learnpack_deploy_url": "",
+    "template_url": "",
+    "solution_url": "",
+    "config": null,
+    "all_translations": {
+        "es": "algoritmos-de-ordenamiento-y-busqueda-en-python",
+        "us": "sorting-and-search-algorithms-in-python"
+    },
+    "intro_video_url": "",
+    "delivery_instructions": "",
+    "delivery_formats": "url",
+    "delivery_regex_url": ""
+}

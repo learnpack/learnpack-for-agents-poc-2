@@ -1,0 +1,20 @@
+{
+    "slug": "what-is-a-python-list",
+    "title": "Working with Lists in Python",
+    "asset_type": "lesson",
+    "lang": "us",
+    "url": "https://github.com/breatheco-de/content/blob/master/src/content/lesson/what-is-a-python-list.md",
+    "readme_url": "https://github.com/breatheco-de/content/blob/master/src/content/lesson/what-is-a-python-list.md",
+    "learnpack_deploy_url": "",
+    "template_url": "",
+    "solution_url": "",
+    "config": null,
+    "all_translations": {
+        "es": "que-es-una-lista-de-python",
+        "us": "what-is-a-python-list"
+    },
+    "intro_video_url": "",
+    "delivery_instructions": "",
+    "delivery_formats": "url",
+    "delivery_regex_url": ""
+}

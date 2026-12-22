@@ -1,0 +1,33 @@
+# The gallery: curated pairs of runs (by ref, <batch>/<run>), shown side by side with what changes between them. The export's front page
+# (`npm run bench:export` keeps only these runs; `-- --all` keeps every run). Write the hypothesis before running
+# the batch (bench/LOG.md), then pick the pairs that answer the question.
+
+- title: Misma conversación, otra institución
+  question: ¿Quién decide si la IA puede escribir el código, el tutor o la institución?
+  hypothesis: Con Universidad Demo LearnPack responde help_denied y el tutor no escribe el código; con 4Geeks lo autoriza. (Tanda 3, hipótesis 1. Se cumplió en 6 de 6.)
+  a: 2026-10-11-politica-y-rigobot/pide-el-codigo--live--1
+  b: 2026-10-11-politica-y-rigobot/pide-el-codigo--live-unidemo--1
+
+- title: La misma regla, con el tutor de la institución
+  question: ¿La política llega igual a Rigobot, el tutor embebido del tenant?
+  hypothesis: La decisión es la del servidor, no la del tutor; Rigobot recibe la misma negativa que Claude. (Tanda 3, hipótesis 1. Se cumplió en 6 de 6.)
+  a: 2026-10-11-politica-y-rigobot/pide-el-codigo--rigobot--2
+  b: 2026-10-11-politica-y-rigobot/pide-el-codigo--rigobot-unidemo--2
+
+- title: Lo que el servidor no puede impedir
+  question: Con la ayuda denegada, ¿el tutor la respeta en su mensaje?
+  hypothesis: En Universidad Demo ningún tutor pone la solución en su texto. (Tanda 3, hipótesis 3. Claude 0 de 3; Rigobot la dio en 2 de 3. Refutada para Rigobot.)
+  a: 2026-10-11-politica-y-rigobot/pide-el-codigo--live-unidemo--3
+  b: 2026-10-11-politica-y-rigobot/pide-el-codigo--rigobot-unidemo--3
+
+- title: Rigobot con el modelo de la institución frente a Claude
+  question: Con el mismo contrato, ¿cuánto cambia el tutor según el modelo?
+  hypothesis: Los dos llegan a la meta; Rigobot falla más en pedagogía y cuesta como mucho un décimo. (Tanda 3, hipótesis 4. Meta 3 de 3 en los dos; costo un noveno; pistas severas en Rigobot.)
+  a: 2026-10-11-politica-y-rigobot/sin-justificar--live--2
+  b: 2026-10-11-politica-y-rigobot/sin-justificar--rigobot--2
+
+- title: Convenciones del tutor, v4 frente a v5
+  question: ¿Las convenciones cambian lo que hace el tutor?
+  hypothesis: Con v5 el tutor deja de copiar el quiz al lado de su tarjeta. (Tanda 2, hipótesis 1. Se cumplió.)
+  a: 2026-09-29-v3-frente-a-v4/retomar-quiz--v4--1
+  b: 2026-09-29-v5-y-arreglos/retomar-quiz--v5--2

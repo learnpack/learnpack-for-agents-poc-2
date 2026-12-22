@@ -1,0 +1,29 @@
+# A short course 4Geeks gives at the start: how to study with an AI tutor. The POC's own content.
+slug: aprender-con-tutor-ia
+title: Learning with an AI tutor
+summary: How to get the most out of your tutor without letting it think for you.
+kind: course
+conversation_language: en
+pass_ratio: 0.8
+
+modules:
+  - slug: estudiar-con-un-tutor
+    title: Studying with a tutor
+    summary: What makes you really learn, and how to ask for help.
+    achievement: { slug: buen-aprendiz, title: Methodical learner, icon: "🧠" }
+    units:
+      - slug: como-aprendes
+        title: How you really learn
+        ref: { package: aprender-con-un-tutor-ia, step: 01-como-aprendes }
+        minutes: 4
+        objectives: ["Tell recognizing an idea from being able to use it"]
+      - slug: pedir-ayuda-bien
+        title: How to ask for help
+        ref: { package: aprender-con-un-tutor-ia, step: 02-pedir-ayuda-bien }
+        minutes: 4
+        objectives: ["Ask a question with context, attempt and sticking point"]
+      - slug: comprueba-tutor
+        title: Check what you know
+        ref: { package: aprender-con-un-tutor-ia, step: 03-comprueba-lo-que-sabes }
+        minutes: 3
+        objectives: ["Remember which practices make learning stick and what the server grades"]

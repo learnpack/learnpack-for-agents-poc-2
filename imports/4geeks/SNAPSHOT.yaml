@@ -1,0 +1,27 @@
+sources:
+  - path: learnpack-packages/exercise-todo-list-cli-python
+    repo: https://github.com/breatheco-de/exercise-todo-list-cli-python
+    sha: ee72a485a32270da30205db5020d5bc827c26104
+  - path: learnpack-packages/master-python-programming-exercises
+    repo: https://github.com/4GeeksAcademy/master-python-programming-exercises
+    sha: 6fa5807bbc526616af8cdc1573d59e236b4fcd80
+  - path: learnpack-packages/python-best-practices-tutorial
+    repo: https://github.com/breatheco-de/python-best-practices-tutorial
+    sha: b6cad89ece8b05277e3a0552f2cc0c25a9bf4cd3
+  - path: learnpack-packages/python-http-requests-api-tutorial-exercises
+    repo: https://github.com/4GeeksAcademy/python-http-requests-api-tutorial-exercises
+    sha: 6e437ad5aba9555e3c96e5652d3f7b843652bb05
+  - path: learnpack-packages/python-lists-loops-programming-exercises
+    repo: https://github.com/4GeeksAcademy/python-lists-loops-programming-exercises
+    sha: 5f45984cc2c32bb34ee85c451cd23a70018d6beb
+  - path: sources/ai-engineering-syllabus
+    repo: https://github.com/4GeeksAcademy/ai-engineering-syllabus
+    sha: 962c1e5fc8ebad273abaa348fb3d161568ce8707
+  - path: sources/applied-ai-syllabus
+    repo: https://github.com/breatheco-de/applied-ai-syllabus
+    sha: 7f8bd93b2fe387ecb2c67b78ca385d66224897a8
+  - path: sources/breathecode-content
+    repo: https://github.com/breatheco-de/content
+    sha: e5d3a52b3b762f1d91d800823e4cf499a9e04293
+files: 985
+remote_images: 5

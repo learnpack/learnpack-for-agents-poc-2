@@ -1,0 +1,4 @@
+/* The help card: calm. A denial is the institution's rule, not an error: no red, just the rule and what is possible. */
+.card.help { gap: 12px; }
+.help-allowed { display: grid; gap: 6px; }
+.rule-intro { margin-top: 4px; }

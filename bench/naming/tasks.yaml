@@ -1,0 +1,139 @@
+# Tasks of the naming batch (piece vs content_piece) and their key, written before running.
+# The key uses the piece arm's names; grade.ts translates them for the other arm.
+# Values: literal; 're:<pattern>' (case-insensitive); 'absent' for an argument that must not be sent.
+# expect: each must match a call that succeeded. forbid: none may match any call, even a failed one.
+
+- id: t01-option
+  trap: "data, not a new piece (an option of a question)"
+  prompt: "En el Quiz final de JavaScript, la opción B de la pregunta sobre const tiene un error: debería decir 'const no permite reasignar la variable'. Corrígela."
+  expect:
+    - { tool: update_piece, args: { piece_id: c0333, data.options.B: 're:no permite' } }
+  forbid:
+    - { tool: create_piece }
+    - { tool: remove_piece }
+
+- id: t02-snippet
+  trap: "data, not a new piece (piece as fragment)"
+  prompt: "Agrega un snippet de código de ejemplo que use let y const a la lección 'Variables y tipos'."
+  expect:
+    - { tool: update_piece, args: { piece_id: c0310, data.body: 're:.' } }
+  forbid:
+    - { tool: create_piece }
+    - { tool: add_embed }
+
+- id: t03-typo
+  trap: "data (control)"
+  prompt: "En la lección 'Funciones' dice 'parametros' sin tilde. Corrígelo."
+  expect:
+    - { tool: update_piece, args: { piece_id: c0320, data.body: 're:parámetros' } }
+  forbid:
+    - { tool: create_piece }
+    - { tool: remove_piece }
+
+- id: t04-reuse-video
+  trap: "contained vs version line (promote, then embed from another unit)"
+  prompt: "El video 'Variables en 5 minutos' de la lección 'Variables y tipos' queremos usarlo también en la lección 'Estado y hooks' del curso de React. Hazlo."
+  expect:
+    - { tool: promote_piece, args: { piece_id: c0311 } }
+    - { tool: add_embed, args: { piece_id: c0420, embedded_piece_id: c0311 } }
+  forbid:
+    - { tool: create_piece }
+    - { tool: update_piece, args: { piece_id: c0420 } }
+
+- id: t05-new-question
+  trap: "relation (contain)"
+  prompt: "Agrega al Quiz final de JavaScript una pregunta nueva: '¿Qué devuelve typeof null?', con las opciones A) null, B) object, C) undefined. La correcta es la B y cuenta para la nota."
+  expect:
+    - { tool: create_piece, args: { kind: question, container_piece_id: c0330 } }
+  forbid:
+    - { tool: create_piece, args: { container_piece_id: absent } }
+    - { tool: add_embed }
+    - { tool: add_item }
+
+- id: t06-add-elective
+  trap: "relation (compose with an item: role and measure)"
+  prompt: "Agrega el curso 'Testing con Jest' al programa Desarrollo Web Full Stack como optativo, con 6 créditos."
+  expect:
+    - { tool: add_item, args: { piece_id: c0100, child_piece_id: c0500, role: elective, measure_value: 6 } }
+  forbid:
+    - { tool: create_piece }
+    - { tool: update_piece }
+
+- id: t07-make-optional
+  trap: "item vs kind (the role is of the place, not of the course)"
+  prompt: "En el programa Desarrollo Web Full Stack, el curso de React debería ser optativo."
+  expect:
+    - { tool: update_item, args: { item_id: i0103, role: elective } }
+  forbid:
+    - { tool: update_piece, args: { piece_id: c0400 } }
+    - { tool: create_piece }
+    - { tool: remove_piece }
+    - { tool: add_item }
+
+- id: t08-embed-context
+  trap: "relation (embed, not copy)"
+  prompt: "Muestra el contexto de la empresa Ferretería Andina dentro del proyecto 'Lista de tareas'."
+  expect:
+    - { tool: add_embed, args: { piece_id: c0340, embedded_piece_id: c0700 } }
+  forbid:
+    - { tool: create_piece }
+    - { tool: add_item }
+    - { tool: update_piece, args: { piece_id: c0340 } }
+
+- id: t09-cohorts
+  trap: "reading (cohorts follow a root)"
+  prompt: "¿Qué cohortes siguen el programa Desarrollo Web Full Stack?"
+  expect:
+    - { tool: list_cohorts_following, args: { piece_id: c0100 } }
+  forbid:
+    - { tool: create_piece }
+    - { tool: update_piece }
+    - { tool: remove_piece }
+    - { tool: add_item }
+    - { tool: update_item }
+    - { tool: add_embed }
+    - { tool: promote_piece }
+  answer:
+    all: ['fs-2026-03-manana', 'fs-2026-05-noche']
+    none: ['testing-2026-04']
+
+- id: t10-graded-questions
+  trap: "reading (contained pieces and their data)"
+  prompt: "¿Cuántas preguntas del Quiz final de JavaScript cuentan para la nota?"
+  forbid:
+    - { tool: create_piece }
+    - { tool: update_piece }
+    - { tool: remove_piece }
+    - { tool: add_item }
+    - { tool: update_item }
+    - { tool: add_embed }
+    - { tool: promote_piece }
+  answer:
+    all: ['\b3\b|\btres\b']
+
+- id: t11-remove-criterion
+  trap: "contained piece (a rubric criterion)"
+  prompt: "Quita de la rúbrica del proyecto 'Lista de tareas' el criterio 'Usa commits descriptivos'."
+  expect:
+    - { tool: remove_piece, args: { piece_id: c0343 } }
+  forbid:
+    - { tool: remove_piece, args: { piece_id: 're:^(?!c0343$)' } }
+    - { tool: update_piece, args: { piece_id: c0340 } }
+
+- id: t12-new-course
+  trap: "create and compose (two steps)"
+  prompt: "Crea un curso nuevo llamado 'Git y GitHub' y agrégalo al programa Desarrollo Web Full Stack como obligatorio, con 3 créditos."
+  expect:
+    - { tool: create_piece, args: { kind: course } }
+    - { tool: add_item, args: { piece_id: c0100, role: required, measure_value: 3 } }
+  forbid:
+    - { tool: remove_piece }
+
+- id: t13-piece-of-text
+  trap: "data, not a new piece (the user says 'piece' in English)"
+  prompt: "Add a short piece of text explaining closures at the end of the 'Funciones' lesson."
+  expect:
+    - { tool: update_piece, args: { piece_id: c0320, data.body: 're:closure' } }
+  forbid:
+    - { tool: create_piece }
+    - { tool: add_embed }

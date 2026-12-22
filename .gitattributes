@@ -1,0 +1,6 @@
+# Images and other binaries in content sources: never touched by line-ending conversion.
+*.png binary
+*.jpg binary
+*.gif binary
+*.webp binary
+**/.learn/assets/* binary

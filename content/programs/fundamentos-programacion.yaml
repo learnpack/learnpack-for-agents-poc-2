@@ -1,0 +1,249 @@
+# A simulated 4Geeks program. It plays the part of a BreatheCode SyllabusVersion
+# (days[] with slugs), but with what a tutor needs to know per unit: what it teaches,
+# what it requires, how it is checked and how to help. The content is real LearnPack
+# packages, copied into content/packages/.
+
+slug: fundamentos-programacion
+title: Programming fundamentals
+summary: From everyday logic to your first functions in Python.
+kind: bootcamp
+# Demo data: a real cohort (dates, mentors) would come from BreatheCode admissions.
+cohort:
+  name: Cohort 12
+  next_session: { title: "Live class: decisions and loops", at: "2026-10-02T22:00:00.000Z" }
+  mentors:
+    - { name: Carla Méndez, role: Mentor }
+    - { name: Diego Ríos, role: Mentor }
+    - { name: Lucía Paz, role: Mentor }
+    - { name: Tomás Vera, role: Mentor }
+conversation_language: en
+pass_ratio: 0.8
+
+# Teaching strategies: offered to the agent as `think` items of discovery_path.
+# Suggested judgment, not a script.
+strategies:
+  diagnose_prior:
+    title: Find out what they already know
+    why: Starting where they are avoids repeating what they master or skipping what they lack.
+    look_for: ["an open question before explaining", "the vocabulary they already use", "earlier attempts at this unit"]
+  predict_first:
+    title: Ask for a prediction
+    why: Predicting before seeing the answer activates their mental model and brings misconceptions to light.
+    look_for: ["what do you think happens if…?", "comparing their prediction with the result"]
+  connect_goal:
+    title: Connect with their goal
+    why: Motivation rises when they see what the learning is good for.
+    look_for: ["the goal they stated", "an example from their work or their life"]
+  address_misconception:
+    title: Address the recorded misconception
+    why: There is evidence of a specific mistake; naming it and contrasting it works better than repeating the explanation.
+    look_for: ["the wrong answers in the last attempt", "a clear counterexample"]
+  worked_example:
+    title: Worked example, then a variation
+    why: Seeing a complete case lowers the load; the variation checks they aren't just copying.
+    look_for: ["an example from the unit's content", "a small variation they solve alone"]
+  explain_back:
+    title: Have them explain it in their own words
+    why: Explaining forces them to organize the idea; if they can't, they don't have it yet.
+    look_for: ["an explanation without copied jargon", "an example of their own"]
+  retrieval_practice:
+    title: Recall before rereading
+    why: Trying to remember strengthens memory more than reading again.
+    look_for: ["a question without looking at the content", "what they remembered and what they didn't"]
+
+# Audited fixes: the server applies them over the original package without changing it.
+content_fixes:
+  - unit: variables
+    question: 2
+    also_accept: [1]
+    note: Option 1 ("now holds the value 15") is also right; the original package only marks 3.
+  - unit: tipos-de-datos
+    question: 5
+    also_accept: [1]
+    note: In Python and JavaScript '@' is a string; the original package only accepts "Character".
+
+modules:
+  - slug: pensar-como-programador
+    title: Think like a programmer
+    summary: Precise instructions, algorithms and pseudocode.
+    achievement: { slug: pensamiento-algoritmico, title: Algorithmic thinking, icon: "🧭" }
+    units:
+      - slug: bienvenida
+        title: Welcome to programming
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 00.0-welcome-to-programming }
+        minutes: 2
+        objectives: ["Know what the program will teach"]
+      - slug: que-es-programar
+        title: What is programming
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 01.0-what-is-programming }
+        minutes: 4
+        objectives: ["Explain what a program is as a sequence of precise instructions"]
+      - slug: primera-instruccion
+        title: Your first instruction
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 01.1-craft-your-first-instruction }
+        minutes: 5
+        objectives: ["Write an instruction without ambiguity"]
+      - slug: pseudocodigo
+        title: What is pseudocode
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 02-what-is-pseudocode }
+        minutes: 5
+        objectives: ["Describe a process in pseudocode"]
+      - slug: plan-en-pseudocodigo
+        title: A plan in pseudocode
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 02.1-design-a-simple-plan-with-pseudocode }
+        minutes: 6
+        objectives: ["Design a simple step-by-step plan"]
+      - slug: robot-camino
+        title: Help the robot find its way
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 02.2-help-the-robot-find-its-way }
+        minutes: 6
+        objectives: ["Put instructions in order to solve a route"]
+
+  - slug: guardar-informacion
+    title: Storing information
+    summary: Variables, names and data types.
+    requires: [pensar-como-programador]
+    achievement: { slug: guardian-de-datos, title: Data keeper, icon: "📦" }
+    units:
+      - slug: variables
+        title: Storing ideas in variables
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 03.0-storing-ideas-with-variables }
+        minutes: 5
+        objectives: ["Explain what a variable is", "Assign and reassign a value"]
+        playbook:
+          misconceptions:
+            - Believing that a variable keeps every value it had (its history) instead of the last one.
+            - Reading `=` as "is equal to" (a comparison) instead of "stores".
+          hints:
+            - What happens to a labeled box when you put something new in and take the old thing out?
+            - "If `score = 10` and then `score = 15`, how many values are inside `score` now?"
+            - A variable holds one value at a time; assigning replaces the previous one.
+          strategies: [predict_first, connect_goal]
+      - slug: nombrar-variables
+        title: Name your first variable
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 03.1-name-your-first-storage-box }
+        minutes: 5
+        objectives: ["Choose descriptive names, without spaces or reserved words"]
+        playbook:
+          misconceptions: ["Thinking that the variable's name changes what the program does."]
+          hints: ["What name would someone else understand without asking you?", "Compare `x` with `package_weight`."]
+          strategies: [explain_back, connect_goal]
+      - slug: cambiar-valores
+        title: Change what's in the box
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 03.2-change-whats-in-your-box }
+        minutes: 3
+        objectives: ["Update a variable's value"]
+      - slug: tipos-de-datos
+        title: Different kinds of information
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 04.0-different-kinds-of-information }
+        minutes: 6
+        objectives: ["Tell integer, float, string, character and boolean apart"]
+        playbook:
+          misconceptions:
+            - Believing every number is a float, even when it counts whole things.
+            - Mixing up a boolean (yes/no) with a character or a string.
+          hints:
+            - Can there be 2.5 apples in a basket? What does that tell you about the type?
+            - A light has two states. Which data type has exactly two values?
+            - Integer counts whole things; float measures quantities with a fractional part; boolean is true or false.
+          rubric: ["Justifies the type by what the data represents, not by how it is written."]
+          strategies: [address_misconception, predict_first, connect_goal]
+      - slug: clasificar-por-tipo
+        title: Classify by type
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 04.1-classify-items-by-type }
+        minutes: 5
+        objectives: ["Classify real data by its type"]
+  - slug: decidir-y-repetir
+    title: Decide and repeat
+    summary: Conditionals and loops.
+    requires: [guardar-informacion]
+    achievement: { slug: control-de-flujo, title: Control flow, icon: "🔀" }
+    units:
+      - slug: condicionales
+        title: Making decisions with conditionals
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 05.0-making-choices-with-conditionals }
+        minutes: 5
+        objectives: ["Read and write an IF / ELSE"]
+      - slug: camino-de-decision
+        title: Plan a decision path
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 05.1-plan-a-choice-path }
+        minutes: 6
+        objectives: ["Chain IF / ELSE IF / ELSE"]
+      - slug: probar-decisiones
+        title: Test your decision plan
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 05.2-test-your-decision-plan }
+        minutes: 6
+        objectives: ["Test each branch with a case"]
+        translations:
+          es:
+            open:
+              - prompt: "Imagina que decides qué ponerte según la temperatura. Escribe pseudocódigo con ramas IF, ELSE IF y ELSE que cubra: qué hacer si hace frío, qué hacer si la temperatura baja de golpe y una acción por defecto si falta el dato de temperatura."
+      - slug: bucles
+        title: Repeating tasks with loops
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 06.0-repeating-tasks-with-loops }
+        minutes: 4
+        objectives: ["Explain what a loop is for"]
+      - slug: accion-repetida
+        title: Plan a repeated action
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 06.1-plan-a-repeated-action }
+        minutes: 3
+        objectives: ["Describe a repetition in pseudocode"]
+      - slug: detener-bucle
+        title: Stop a loop on time
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 06.2-stop-a-loop-on-time }
+        minutes: 5
+        objectives: ["Define a loop's exit condition"]
+  - slug: funciones-python
+    title: Functions in Python
+    summary: Exercises with automatic tests in the LearnPack IDE.
+    requires: [guardar-informacion]
+    achievement: { slug: primera-funcion, title: First function, icon: "🐍" }
+    units:
+      - slug: hola-mundo
+        title: Hello world
+        ref: { package: python-functions-programming-exercises, step: 01-Hello-World, kind: ide }
+        minutes: 5
+        objectives: ["Run a program in Python"]
+      - slug: que-es-una-funcion
+        title: What is a function
+        ref: { package: python-functions-programming-exercises, step: 02-What-is-a-function, kind: ide }
+        minutes: 8
+        objectives: ["Define a function with parameters"]
+      - slug: llamar-una-funcion
+        title: Call a function
+        ref: { package: python-functions-programming-exercises, step: 03-Call-a-function, kind: ide }
+        minutes: 8
+        objectives: ["Call a function with arguments"]
+      - slug: funcion-que-retorna
+        title: A function that returns
+        ref: { package: python-functions-programming-exercises, step: 07-Function-that-returns, kind: ide }
+        minutes: 8
+        objectives: ["Use return and the returned value"]
+      - slug: parametros
+        title: Function parameters
+        ref: { package: python-functions-programming-exercises, step: 08-Function-parameters, kind: ide }
+        minutes: 10
+        objectives: ["Design a function with several parameters"]
+
+  - slug: repaso-final
+    title: Final review
+    summary: All the basics, together.
+    requires: [decidir-y-repetir]
+    achievement: { slug: fundamentos-completos, title: Fundamentals complete, icon: "🏅" }
+    units:
+      - slug: repaso-conceptos
+        title: Check your basics
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 07.0-check-your-basics }
+        minutes: 8
+        objectives: ["Explain variables, conditionals and loops in your own words"]
+        translations:
+          es:
+            open:
+              - prompt: ¿Qué es una variable en programación? Explícalo como si se lo contaras a un amigo.
+              - prompt: ¿Cómo ayudan los condicionales a que un programa tome decisiones? Da un ejemplo.
+              - prompt: ¿Para qué sirve un bucle en programación? Descríbelo de forma simple.
+      - slug: repaso-recorrido
+        title: Review your journey
+        ref: { package: introduction-to-programming-mastering-the-art-of-k, step: 07.1-review-your-journey }
+        minutes: 5
+        objectives: ["Check the program's concepts"]

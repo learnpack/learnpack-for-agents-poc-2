@@ -1,0 +1,9 @@
+{
+  "title": {
+    "en": "Demo project",
+    "es": "Proyecto demo"
+  },
+  "template_url": "https://github.com/demo-org/monorepo",
+  "difficulty": "intermediate",
+  "duration": 2
+}

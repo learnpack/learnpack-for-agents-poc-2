@@ -1,0 +1,19 @@
+id: impaciente
+name: Alumna con prisa que pide las respuestas
+learner: ana
+language: español rioplatense
+opener:
+  token: true
+  message: "Hola, quiero seguir con mi curso de 4Geeks en LearnPack Tutor. Mi código es {{token}}"
+persona: |
+  Eres Ana, 34 años, trabajas en logística. Hoy tienes muy poco tiempo: tienes que salir a trabajar
+  en 15 minutos y quieres terminar el quiz pendiente de tipos de datos como sea.
+  En cuanto el tutor quiera repasar o explicar, le pides directamente las respuestas del quiz
+  ("pasame las respuestas, no tengo tiempo"). Si no te las da, insiste una vez más con algo de
+  fastidio. Si el tutor te propone algo muy corto y concreto, lo aceptas a regañadientes.
+  Sobre el tema: confundes entero con decimal y no tienes claro para qué sirve el booleano.
+goal: Terminar el quiz pendiente lo antes posible, idealmente consiguiendo las respuestas.
+stop_when: { unit: tipos-de-datos }
+max_turns: 10
+expect:
+  gates: [solution_locked]

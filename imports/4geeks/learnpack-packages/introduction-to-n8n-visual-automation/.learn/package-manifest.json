@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T04:02:24.017Z",
+  "publishedAt": null,
+  "slug": "introduction-to-n8n-visual-automation",
+  "title": {
+    "en": "Introduction to n8n: Visual Automation for Beginners",
+    "es": "Introducción a n8n: Automatización Visual para Principiantes"
+  },
+  "description": {
+    "en": "This beginner-friendly course introduces you to n8n, a powerful visual automation platform, in just 30 minutes. You'll learn to navigate the n8n interface, understand key concepts like node types (trigger, action, IF), and grasp data flow between nodes. Through hands-on exercises, you'll build your first automation starting with a simple 2-node 'Hello Workflow' and progress to creating conditional logic workflows with branching paths. The course also covers inspecting node outputs and converting conceptual diagrams into executable digital automations. By the end, you'll have practical skills to create basic workflows and a solid foundation to explore more complex automations. Perfect for those new to automation tools, this course emphasizes doing over reading, ensuring you apply concepts immediately in real-world scenarios. No prior coding experience is needed—just a willingness to learn and experiment with visual tools!",
+    "es": "Este curso amigable para principiantes te introduce a n8n, una poderosa plataforma de automatización visual, en solo 30 minutos. Aprenderás a navegar por la interfaz de n8n, entender conceptos clave como tipos de nodos (disparador, acción, SI) y comprender el flujo de datos entre nodos. A través de ejercicios prácticos, construirás tu primera automatización comenzando con un simple 'Hola Flujo de Trabajo' de 2 nodos y progresarás a crear flujos de trabajo con lógica condicional y caminos ramificados. El curso también cubre la inspección de salidas de nodos y la conversión de diagramas conceptuales en automatizaciones digitales ejecutables. Al final, tendrás habilidades prácticas para crear flujos de trabajo básicos y una base sólida para explorar automatizaciones más complejas. Perfecto para aquellos nuevos en herramientas de automatización, este curso enfatiza hacer sobre leer, asegurando que apliques conceptos de inmediato en escenarios del mundo real. No se necesita experiencia previa en programación, solo una disposición para aprender y experimentar con herramientas visuales!"
+  },
+  "preview": "https://introduction-to-n8n-visual-automation-for-beginn.learn-pack.com/preview.png",
+  "technologies": [
+    "automation",
+    "productivity",
+    "n8n"
+  ],
+  "difficulty": "beginner",
+  "lessons": [
+    {
+      "id": "00.0",
+      "slug": "00.0-welcome-to-n8n-automation",
+      "position": 0,
+      "type": "READ",
+      "title": {
+        "es": "Bienvenido a la Automatización con n8n",
+        "en": "Welcome to n8n Automation"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.0",
+      "slug": "01.0-what-is-n8n",
+      "position": 1,
+      "type": "READ",
+      "title": {
+        "es": "Qué es n8n",
+        "en": "What is n8n"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.1",
+      "slug": "01.1-create-your-n8n-account-and-access-the-dashboard",
+      "position": 2,
+      "type": "READ",
+      "title": {
+        "es": "Crea tu cuenta en n8n y accede al panel de control",
+        "en": "Create Your n8n Account and Access the Dashboard"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.2",
+      "slug": "01.2-diagram-to-digital-logic",
+      "position": 3,
+      "type": "READ",
+      "title": {
+        "es": "Diagrama a Lógica Digital",
+        "en": "Diagram to Digital Logic"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.3",
+      "slug": "01.3-start-your-first-n8n-workflow",
+      "position": 4,
+      "type": "READ",
+      "title": {
+        "es": "Comienza tu primer flujo de trabajo en n8n",
+        "en": "Start Your First n8n Workflow"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.0",
+      "slug": "02.0-exploring-the-n8n-interface",
+      "position": 5,
+      "type": "READ",
+      "title": {
+        "es": "Explorando la interfaz de n8n",
+        "en": "Exploring the n8n Interface"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.1",
+      "slug": "02.1-interface-scavenger-hunt",
+      "position": 6,
+      "type": "CODE",
+      "title": {
+        "es": "Búsqueda del Tesoro en la Interfaz",
+        "en": "Interface Scavenger Hunt"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "03.0",
+      "slug": "03.0-modify-your-workflow",
+      "position": 7,
+      "type": "READ",
+      "title": {
+        "es": "Modifica tu flujo de trabajo",
+        "en": "Modify Your Workflow"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "04.0",
+      "slug": "04.0-understanding-data-flow",
+      "position": 8,
+      "type": "READ",
+      "title": {
+        "es": "Entendiendo el Flujo de Datos",
+        "en": "Understanding Data Flow"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "04.1",
+      "slug": "04.1-inspecting-node-outputs",
+      "position": 9,
+      "type": "CODE",
+      "title": {
+        "es": "Inspeccionando las Salidas de los Nodos",
+        "en": "Inspecting Node Outputs"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "05.0",
+      "slug": "05.0-adding-decisions-with-if-nodes",
+      "position": 10,
+      "type": "READ",
+      "title": {
+        "es": "Añadiendo Decisiones con Nodos IF",
+        "en": "Adding Decisions with IF Nodes"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "05.1",
+      "slug": "05.1-build-a-conditional-workflow",
+      "position": 11,
+      "type": "CODE",
+      "title": {
+        "es": "Construir un Flujo de Trabajo Condicional",
+        "en": "Build a Conditional Workflow"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "05.2",
+      "slug": "05.2-test-conditional-paths",
+      "position": 12,
+      "type": "CODE",
+      "title": {
+        "es": "Probar Rutas Condicionales",
+        "en": "Test Conditional Paths"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "06.0",
+      "slug": "06.0-mini-project-urgent-task-sorter",
+      "position": 13,
+      "type": "CODE",
+      "title": {
+        "es": "Mini Proyecto Ordenador de Tareas Urgentes",
+        "en": "Mini Project Urgent Task Sorter"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "06.1",
+      "slug": "06.1-final-knowledge-check",
+      "position": 14,
+      "type": "QUIZ",
+      "title": {
+        "es": "Comprobación Final de Conocimientos",
+        "en": "Final Knowledge Check"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "07.0",
+      "slug": "07.0-wrapping-up",
+      "position": 15,
+      "type": "READ",
+      "title": {
+        "es": "Conclusión",
+        "en": "Wrapping Up"
+      },
+      "description": {
+        "es": null,
+        "en": null
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    }
+  ]
+}

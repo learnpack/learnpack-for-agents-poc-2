@@ -1,0 +1,19 @@
+{
+    "slug": "how-to-consume-an-api-in-python",
+    "title": "How to consume an API in Python?",
+    "asset_type": "lesson",
+    "lang": "us",
+    "readme_url": "https://github.com/breatheco-de/content/blob/master/src/content/lesson/how-to-consume-an-api-in-python.md",
+    "learnpack_deploy_url": "",
+    "template_url": "",
+    "solution_url": "",
+    "config": null,
+    "all_translations": {
+        "es": "como-consumir-una-api-en-python",
+        "us": "how-to-consume-an-api-in-python"
+    },
+    "intro_video_url": "",
+    "delivery_instructions": "",
+    "delivery_formats": "url",
+    "delivery_regex_url": ""
+}

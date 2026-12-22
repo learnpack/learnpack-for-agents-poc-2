@@ -1,0 +1,22 @@
+{
+    "title": {
+        "us": "Learn Python Best Practices",
+        "es": "Aprende las Mejores Prácticas de Python"
+    },
+    "slug": "python-best-practices",
+    "duration": 8,
+    "description": {
+        "us": "Master Python best practices through hands-on exercises covering clean code, testing, error handling, and code organization. Perfect for developers looking to write more maintainable and professional Python code.",
+        "es": "Domina las mejores prácticas de Python a través de ejercicios prácticos que cubren código limpio, pruebas, manejo de errores y organización de código. Perfecto para desarrolladores que buscan escribir código Python más mantenible y profesional."
+    },
+    "preview": "https://github.com/breatheco-de/python-best-practices-tutorial/blob/main/assets/preview.jpg?raw=true",
+    "technologies": ["Python", "Exception Handling", "Code Organization", "manejo de excepciones", "clean code", "organizacion de codigo", "codigo limpio"],
+    "difficulty": "easy",
+    "projectType": "tutorial",
+    "config": {
+        "editor": {
+            "version": "5.0",
+            "agent": "vscode"
+        }
+    }
+}

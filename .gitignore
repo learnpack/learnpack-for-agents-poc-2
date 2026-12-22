@@ -1,0 +1,16 @@
+notes/
+node_modules/
+dist/
+data/
+*.log
+bench/runs/
+bench/site/
+
+# Local secrets (never commit)
+.env
+.env.*
+!.env.example
+bench/runs-backup-*/
+
+# Written by `npm run import:snapshot`
+imports/4geeks/AUDIT.md

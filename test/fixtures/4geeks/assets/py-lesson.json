@@ -1,0 +1,9 @@
+{
+  "slug": "py-lesson",
+  "asset_type": "lesson",
+  "readme_url": "https://github.com/demo-org/content/blob/master/lessons/py-lesson.md",
+  "all_translations": {
+    "es": "py-leccion",
+    "us": "py-lesson"
+  }
+}

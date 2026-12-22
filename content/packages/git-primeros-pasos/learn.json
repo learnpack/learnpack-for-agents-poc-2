@@ -1,0 +1,14 @@
+{
+  "slug": "git-primeros-pasos",
+  "title": {
+    "en": "Git: your first steps",
+    "es": "Git: tus primeros pasos"
+  },
+  "description": {
+    "en": "Keep your code's history with Git: what a repository and a commit are, and why messages matter.",
+    "es": "Guarda la historia de tu código con Git: qué es un repositorio, un commit y por qué importan los mensajes."
+  },
+  "duration": 1,
+  "difficulty": "easy",
+  "projectType": "tutorial"
+}

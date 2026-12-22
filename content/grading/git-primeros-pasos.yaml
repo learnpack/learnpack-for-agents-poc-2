@@ -1,0 +1,20 @@
+# How the simulated grader corrects this package's open questions (a stand-in for Rigobot). The format
+# is described in introduction-to-programming-mastering-the-art-of-k.yaml. Server-only.
+
+04-explica-un-commit:
+  - n: 1
+    ideas:
+      - label: you explained that a commit saves the project's state
+        any: [guard, foto, estado, captura, version, snapshot, registr, "punto de", "momento", save, photo, picture, state, record, captur, "point in"]
+        hint: What is saved when you make a commit? Think of a photo.
+      - label: that the message helps to understand later what changed
+        any: [mensaje, nota, "que cambi", "por que", entend, record, historial, "despues", message, note, "what changed", "i changed", "you changed", why, understand, remember, histor]
+        hint: What is the message for when you come back to the project weeks later?
+      - label: you gave an example of your own
+        any: ["por ejemplo", ejemplo, "en mi trabajo", "como cuando", "en el trabajo", "yo ", example, "for instance", "at work", "my job", "my work", "like when", "i "]
+        hint: an example from your life or your work completes it (the question asks for one).
+        optional: true
+    sample: >-
+      A commit is like taking a photo of the project at a moment, with a note of what I changed. The message
+      helps to understand later what changed and why. For example, at my job: "Fix the weight calculation
+      when the shipment is empty".

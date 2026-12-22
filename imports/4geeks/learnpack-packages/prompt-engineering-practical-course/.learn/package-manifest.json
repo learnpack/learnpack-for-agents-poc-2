@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T04:01:49.133Z",
+  "publishedAt": null,
+  "slug": "prompt-engineering-practical-course",
+  "title": {
+    "en": "Practical Prompt Engineering Mastery",
+    "es": "Dominio Práctico de la Ingeniería de Prompts"
+  },
+  "description": {
+    "en": "This beginner-friendly, 30-minute course dives into the art of prompt engineering to effectively communicate with AI models like LLMs. Learn to craft clear, impactful prompts using best practices such as providing context, using delimiters, incorporating examples, and leveraging chain of thought techniques. Through concise theory and hands-on CODE exercises, you'll master designing prompts for storytelling, expert roles, and structured tasks. Ideal for anyone eager to enhance AI interactions, this course equips you with practical skills for real-world applications, ensuring precise and relevant AI responses across diverse scenarios. Start your journey to prompt mastery today and unlock the full potential of AI communication with interactive, actionable learning!",
+    "es": "Este curso de 30 minutos, apto para principiantes, se adentra en el arte de la ingeniería de prompts para comunicarse de manera efectiva con modelos de IA como los LLMs. Aprenderás a crear prompts claros e impactantes utilizando las mejores prácticas, como proporcionar contexto, usar delimitadores, incorporar ejemplos y aprovechar las técnicas de cadena de pensamiento. A través de teoría concisa y ejercicios prácticos de CÓDIGO, dominarás el diseño de prompts para narración, roles de expertos y tareas estructuradas. Ideal para cualquier persona que desee mejorar las interacciones con la IA, este curso te proporciona habilidades prácticas para aplicaciones del mundo real, asegurando respuestas precisas y relevantes de la IA en diversos escenarios. Comienza tu viaje hacia el dominio de los prompts hoy y desbloquea todo el potencial de la comunicación con IA con un aprendizaje interactivo y práctico!"
+  },
+  "preview": "https://prompt-engineering-practical-course.learn-pack.com/preview.png",
+  "technologies": [
+    "artificial-intelligence",
+    "llms",
+    "prompting"
+  ],
+  "difficulty": "beginner",
+  "lessons": [
+    {
+      "id": "00.0",
+      "slug": "00.0-welcome-to-prompt-engineering",
+      "position": 0,
+      "type": "READ",
+      "title": {
+        "es": "**00.0 - Bienvenido a la Ingeniería de Prompts**",
+        "en": "**00.0 - Welcome to Prompt Engineering**"
+      },
+      "description": {
+        "es": "Descubre qué es la ingeniería de prompts y cómo te permite guiar a la IA para obtener resultados precisos en tus proyectos.",
+        "en": "Get an overview of prompt engineering, its core principles, and how this course will help you guide AI with precision."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.0",
+      "slug": "01.0-what-is-prompt-engineering",
+      "position": 1,
+      "type": "READ",
+      "title": {
+        "es": "**01.0 - ¿Qué es la Ingeniería de Prompts?**",
+        "en": "**01.0 - What is Prompt Engineering?**"
+      },
+      "description": {
+        "es": "Aprende qué es la ingeniería de prompts y por qué es crucial para guiar modelos de IA hacia respuestas precisas y útiles.",
+        "en": "Learn what prompt engineering is and why it matters for guiding AI models to produce accurate and useful responses."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.1",
+      "slug": "01.1-what-is-a-prompt",
+      "position": 2,
+      "type": "READ",
+      "title": {
+        "es": "**01.1 - ¿Qué es un Prompt?**",
+        "en": "**01.1 - What is a Prompt?**"
+      },
+      "description": {
+        "es": "Aprende qué es un prompt, explora sus distintas formas y descubre cómo guía las respuestas de la IA en esta lección fundamental.",
+        "en": "Learn what a prompt is, explore its various forms, and understand how it shapes AI responses in this foundational lesson."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.0",
+      "slug": "02.0-core-principles-of-prompting",
+      "position": 3,
+      "type": "READ",
+      "title": {
+        "es": "**02.0 - Principios Fundamentales del Prompting**",
+        "en": "**02.0 - Core Principles of Prompting**"
+      },
+      "description": {
+        "es": "Aprende a redactar indicaciones claras, específicas, contextuales y estructuradas para obtener los mejores resultados de los modelos de IA.",
+        "en": "Learn how to craft clear, specific, contextual, and structured prompts to get the best results from AI models."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.1",
+      "slug": "02.1-test-your-basics",
+      "position": 4,
+      "type": "QUIZ",
+      "title": {
+        "es": "**02.1 - Pon a Prueba tus Conocimientos Básicos**",
+        "en": "**02.1 - Test Your Basics**"
+      },
+      "description": {
+        "es": "Pon a prueba tu comprensión de los fundamentos de la ingeniería de prompts con un breve cuestionario y un mini desafío para mejorar prompts débiles.",
+        "en": "Test your understanding of prompt engineering basics with a short quiz and a mini challenge to improve weak prompts."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "03.0",
+      "slug": "03.0-write-a-detailed-prompt-for-storytelling",
+      "position": 5,
+      "type": "CODE",
+      "title": {
+        "es": "**03.0 - Escribe un Prompt Detallado para Narración de Historias**",
+        "en": "**03.0 - Write a Detailed Prompt for Storytelling**"
+      },
+      "description": {
+        "es": "Practica la creación de un prompt detallado para contar historias, incluyendo personajes, escenario, trama y tono específicos.",
+        "en": "Practice writing a detailed storytelling prompt by defining characters, setting, a plot detail, and the desired tone for the AI."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "04.0",
+      "slug": "04.0-ask-ai-to-be-an-expert",
+      "position": 6,
+      "type": "CODE",
+      "title": {
+        "es": "**04.0 - Pide a la IA que Sea una Experta**",
+        "en": "**04.0 - Ask AI to Be an Expert**"
+      },
+      "description": {
+        "es": "Aprende a indicar a una IA que adopte un rol experto y redacta un prompt detallado para obtener respuestas especializadas.",
+        "en": "Learn how to instruct an AI to adopt a specific expert role and craft a detailed prompt for specialized responses."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "05.0",
+      "slug": "05.0-using-delimiters-for-structured-prompts",
+      "position": 7,
+      "type": "READ",
+      "title": {
+        "es": "**05.0 - Usando Delimitadores para Prompts Estructurados**",
+        "en": "**05.0 - Using Delimiters for Structured Prompts**"
+      },
+      "description": {
+        "es": "Practica estructurar prompts con delimitadores para separar instrucciones del contenido y aplícalos en tareas de traducción y extracción de datos.",
+        "en": "Practice structuring prompts with delimiters to separate instructions from content, then apply them to translation and data extraction tasks."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "05.1",
+      "slug": "05.1-practice-delimiters-in-translation",
+      "position": 8,
+      "type": "CODE",
+      "title": {
+        "es": "`05.1` - Practica los Delimitadores en Traducción",
+        "en": "`05.1` - Practice Delimiters in Translation"
+      },
+      "description": {
+        "es": "Practica el uso de delimitadores para separar instrucciones del texto a traducir y lograr traducciones más precisas con IA.",
+        "en": "Practice using delimiters to separate instructions from text in a translation prompt, ensuring accurate AI translations."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "06.0",
+      "slug": "06.0-prompts-with-examples-shots",
+      "position": 9,
+      "type": "READ",
+      "title": {
+        "es": "`06.0` - Prompts con Ejemplos (Shots)",
+        "en": "`06.0` - Prompts with Examples (Shots)"
+      },
+      "description": {
+        "es": "Aprende a usar el prompting con cero, uno y varios ejemplos para guiar a la IA y obtener respuestas más precisas y ajustadas a tu estilo.",
+        "en": "Learn how to use zero-shot, one-shot, and few-shot prompting to guide AI with examples and achieve more accurate, tailored responses."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "06.1",
+      "slug": "06.1-create-a-few-shot-prompt",
+      "position": 10,
+      "type": "CODE",
+      "title": {
+        "es": "`06.1` - Crea un Prompt de Few-Shot",
+        "en": "`06.1` - Create a Few-Shot Prompt"
+      },
+      "description": {
+        "es": "Practica creando un prompt de pocos ejemplos escribiendo tres leyendas de ejemplo y pidiendo una nueva sobre un día soleado en la playa.",
+        "en": "Practice crafting a few-shot prompt by writing three example captions and asking for a new one about a sunny beach day."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "07.0",
+      "slug": "07.0-chain-of-thought-prompting",
+      "position": 11,
+      "type": "READ",
+      "title": {
+        "es": "`07.0` - Encadenamiento de Pensamiento en Prompts",
+        "en": "`07.0` - Chain of Thought Prompting"
+      },
+      "description": {
+        "es": "Aprende a guiar a la IA para que descomponga problemas complejos en pasos lógicos y claros usando la técnica Chain of Thought.",
+        "en": "Learn how to use Chain of Thought Prompting to help AI break down its reasoning into clear, step-by-step processes for solving complex problems."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "07.1",
+      "slug": "07.1-practice-chain-of-thought-prompt",
+      "position": 12,
+      "type": "CODE",
+      "title": {
+        "es": "`07.1` - Práctica de Prompts de Cadena de Pensamiento",
+        "en": "`07.1` - Practice Chain of Thought Prompt"
+      },
+      "description": {
+        "es": "Practica la técnica de Cadena de Pensamiento escribiendo un prompt que guíe a la IA a resolver un problema lógico paso a paso.",
+        "en": "Practice Chain of Thought prompting by writing a prompt that guides an AI to solve a logic problem step by step."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    }
+  ]
+}

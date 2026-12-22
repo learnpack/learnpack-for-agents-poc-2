@@ -1,0 +1,132 @@
+# A real 4Geeks package (python-beginner-programming-exercises, commit 5c2550e), imported so search has real volume.
+slug: python-principiantes
+title: "Python from scratch"
+summary: "Your first programs in Python: console, variables, inputs and decisions."
+kind: course
+conversation_language: en
+pass_ratio: 0.8
+
+modules:
+  - slug: parte-1
+    title: Part 1
+    summary: "From «Welcome to Python» to «Create a basic HTML»."
+    units:
+      - slug: bienvenida-a-python
+        title: "Welcome to Python"
+        ref: { package: python-beginner-programming-exercises, step: 00-Welcome }
+        minutes: 3
+        objectives: []
+      - slug: la-consola
+        title: "The console"
+        ref: { package: python-beginner-programming-exercises, step: 01-Console, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: declarar-variables
+        title: "Declare variables"
+        ref: { package: python-beginner-programming-exercises, step: 02-Declare-Variables, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: imprimir-variables-en-la-consola
+        title: "Print variables in the console"
+        ref: { package: python-beginner-programming-exercises, step: 03-Print-Variables-In-The-Console, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: multiplicar-dos-valores
+        title: "Multiply two values"
+        ref: { package: python-beginner-programming-exercises, step: 04-Multiply-Two-Values, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: valores-que-ingresa-el-usuario
+        title: "Values the user enters"
+        ref: { package: python-beginner-programming-exercises, step: 05-User-Inputed-Values, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: concatenar-strings
+        title: "Concatenate strings"
+        ref: { package: python-beginner-programming-exercises, step: 06-String-Concatenation, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: crear-un-html-basico
+        title: "Create a basic HTML"
+        ref: { package: python-beginner-programming-exercises, step: 07-Create-a-Basic-HTML, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-2
+    title: Part 2
+    summary: "From «Your first if» to «Your first loop»."
+    units:
+      - slug: tu-primer-if
+        title: "Your first if"
+        ref: { package: python-beginner-programming-exercises, step: 08.1-Your-First-If, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: cuanto-cuesta-la-boda-if-else
+        title: "How much does the wedding cost? (if...else)"
+        ref: { package: python-beginner-programming-exercises, step: 08.2-How-Much-The-Wedding-Costs, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: numeros-aleatorios
+        title: "Random numbers"
+        ref: { package: python-beginner-programming-exercises, step: 09-Random-Numbers, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: llamar-a-tu-primera-funcion
+        title: "Call your first function"
+        ref: { package: python-beginner-programming-exercises, step: 10-Calling-Your-First-Function, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: crear-tu-primera-funcion
+        title: "Create your first function"
+        ref: { package: python-beginner-programming-exercises, step: 10.1-Creating-Your-First-Function, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: crear-una-funcion-nueva
+        title: "Create a new function"
+        ref: { package: python-beginner-programming-exercises, step: 11-Create-A-New-Function, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: un-numero-aleatorio-del-1-al-12
+        title: "A random number from 1 to 12"
+        ref: { package: python-beginner-programming-exercises, step: 12-Rand-From-One-to-Twelve, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: tu-primer-bucle
+        title: "Your first loop"
+        ref: { package: python-beginner-programming-exercises, step: 13-Your-First-Loop, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-3
+    title: Part 3
+    summary: "From «Create a for loop» to «Bottles of milk»."
+    achievement: { slug: python-principiantes-completo, title: "Python from scratch", icon: "🐣" }
+    units:
+      - slug: crear-un-bucle-for
+        title: "Create a for loop"
+        ref: { package: python-beginner-programming-exercises, step: 14-Create-A-For-Loop, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: fizzbuzz-con-un-bucle
+        title: "FizzBuzz with a loop"
+        ref: { package: python-beginner-programming-exercises, step: 15-Looping-With-FizzBuzz, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: colores-aleatorios-con-un-bucle
+        title: "Random colors with a loop"
+        ref: { package: python-beginner-programming-exercises, step: 16-Random-Colors-Loop, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: ruleta-rusa
+        title: "Russian roulette"
+        ref: { package: python-beginner-programming-exercises, step: 17-Russian-Roulette, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: the-beatles
+        title: "The Beatles"
+        ref: { package: python-beginner-programming-exercises, step: 18-The-Beatles, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: botellas-de-leche
+        title: "Bottles of milk"
+        ref: { package: python-beginner-programming-exercises, step: 19-Bottles-Of-Milk, kind: ide }
+        minutes: 8
+        objectives: []

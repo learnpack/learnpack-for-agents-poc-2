@@ -1,0 +1,29 @@
+.route-block { display: grid; gap: 8px; }
+.route {
+  display: flex;
+  gap: 4px;
+  height: 10px;
+}
+.seg {
+  position: relative;
+  flex-basis: 0;
+  border-radius: 999px;
+  background: var(--line);
+  cursor: default;
+}
+.seg .fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: inherit;
+  background: var(--route);
+}
+.seg.completed .fill { background: var(--done); }
+.key.not_started { background: var(--line); }
+.seg.current { box-shadow: 0 0 0 2px color-mix(in srgb, var(--route) 30%, transparent); }
+
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend .hint { margin-left: auto; }
+.key { display: inline-block; width: 16px; height: 8px; border-radius: 999px; }
+.key.completed { background: var(--done); }
+.key.in_progress { background: var(--route); }

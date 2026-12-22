@@ -1,0 +1,5 @@
+# Write your few-shot prompt below to guide an AI in creating social media captions with a fun, casual tone.
+# Include 3 examples of captions (input-output pairs) to set the pattern.
+# Then, request a new caption for 'a sunny beach day.'
+# Keep the tone playful and engaging!
+

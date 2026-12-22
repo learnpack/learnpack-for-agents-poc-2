@@ -1,0 +1,2182 @@
+{
+    "days": [
+        {
+            "id": 1,
+            "label": {
+                "en": "Developing interfaces with HTML & CSS, accessible and applying SEO/GEO",
+                "es": "Desarrollando interfaces con HTML y CSS, accessibles y aplicando SEO/GEO"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3230,
+                    "slug": "html-fundamentals-building-web-structure-en",
+                    "title": "HTML Fundamentals: Building Web Structure",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "fundamentos-de-html-construyendo-la-estructura--es",
+                            "title": "Fundamentos de HTML: Construyendo la Estructura Web"
+                        },
+                        "us": {
+                            "slug": "html-fundamentals-building-web-structure-en",
+                            "title": "HTML Fundamentals: Building Web Structure"
+                        }
+                    }
+                },
+                {
+                    "id": 3012,
+                    "slug": "css-mastery-from-scratch-en",
+                    "title": "CSS Mastery from Scratch",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "dominio-de-css-desde-cero-es",
+                            "title": "Dominio de CSS desde Cero"
+                        },
+                        "us": {
+                            "slug": "css-mastery-from-scratch-en",
+                            "title": "CSS Mastery from Scratch"
+                        }
+                    }
+                },
+                {
+                    "id": 3232,
+                    "slug": "seo-and-geo-making-your-website-discoverable-en",
+                    "title": "SEO and GEO - Making Your Website Discoverable",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "seo-y-geo-haciendo-que-tu-sitio-web-sea-descubr-es",
+                            "title": "SEO y GEO - Haciendo que tu sitio web sea descubrible"
+                        },
+                        "us": {
+                            "slug": "seo-and-geo-making-your-website-discoverable-en",
+                            "title": "SEO and GEO - Making Your Website Discoverable"
+                        }
+                    }
+                },
+                {
+                    "id": 3233,
+                    "slug": "web-accessibility-fundamentals-en",
+                    "title": "Web Accessibility Fundamentals",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "fundamentos-de-accesibilidad-web-es",
+                            "title": "Fundamentos de Accesibilidad Web"
+                        },
+                        "us": {
+                            "slug": "web-accessibility-fundamentals-en",
+                            "title": "Web Accessibility Fundamentals"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 1,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 3239,
+                    "slug": "html-css-artist-landing-seo-access",
+                    "title": "Showcase your friend's artist talent with a website",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "html-css-artist-landing-seo-access-es",
+                            "title": "Muestra el talento de tu amigo artista con un website"
+                        },
+                        "us": {
+                            "slug": "html-css-artist-landing-seo-access",
+                            "title": "Showcase your friend's artist talent with a website"
+                        }
+                    }
+                }
+            ],
+            "description": {
+                "es": "En esta skill vas a aprender a **construir interfaces web sencillas pero bien hechas**, usando **HTML semántico**, **CSS**, criterios básicos de **accesibilidad** y nociones de **SEO/GEO**. Empezarás repasando las **etiquetas principales de HTML**, cómo usarlas de forma **semántica y contextual** (section, header, footer, etc.), y verás cómo organizar el contenido en **cajas** para poder maquetar mejor. \nTrabajarás con **CSS moderno** (especialmente Flexbox), evitando repetir código innecesario (**DRY en CSS**) y usando selectores más avanzados para tener estilos limpios y mantenibles. También verás los **principios de accesibilidad web** (uso de `alt`, `aria-label`, `role`) y problemas típicos, junto con una introducción a **SEO/GEO con Schema.org**. Al final deberías sentirte capaz de **dividir una interfaz en secciones claras, maquetarla con Flexbox y aplicar buenas prácticas de accesibilidad y SEO básico**, incluso sin usar JavaScript ni backend.",
+                "us": "In this skill you will learn how to **build simple but well‑crafted web interfaces** using **semantic HTML**, **CSS**, basic **accessibility** principles and **SEO/GEO** concepts. You will start by reviewing the **main HTML tags**, how to use them in a **semantic and contextual** way (section, header, footer, etc.), and how to break a page into **boxes** so you can structure your layout more easily. \nYou will work with **modern CSS** (especially Flexbox), avoiding unnecessary repetition (**DRY in CSS**) and using more advanced selectors to keep your styles clean and maintainable. You will also learn the **principles of web accessibility** (using `alt`, `aria-label`, `role`) and common issues, plus an introduction to **SEO/GEO with Schema.org**. By the end, you should feel able to **split an interface into clear sections, lay it out with Flexbox, and apply basic accessibility and SEO best practices**, even without JavaScript or any backend.\n"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "html-css",
+                    "title": "HTML and CSS"
+                },
+                {
+                    "slug": "accessibility",
+                    "title": "accessibility"
+                },
+                {
+                    "slug": "seo",
+                    "title": "seo"
+                },
+                {
+                    "slug": "web-design",
+                    "title": "Web Design"
+                },
+                {
+                    "slug": "front-end",
+                    "title": "Front End"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": "\n\n### Español\nEn esta skill de **interfaces con HTML y CSS**, enfoca la teoría en: \n- **HTML semántico y contextual**: repaso de etiquetas principales y uso correcto de `section`, `header`, `footer`, `head`, `body`, atributos como `alt`, etc. \n- **CSS moderno**: Flexbox como patrón principal de layout, selectores avanzados y aplicación del principio **DRY** en estilos. \n- **Accesibilidad web básica**: principios generales, uso de `alt`, `aria-label`, `role` y principales problemas de accesibilidad en interfaces sencillas. \n- **SEO/GEO introductorio**: qué es **Schema.org** y cómo se relaciona con la estructura del HTML.\nEn la práctica, plantea ejercicios donde el alumnado: \n- **Reconozca una interfaz** (por ejemplo, una landing sencilla) y la divida rápidamente en **cajas/secciones** antes de escribir código. \n- Implemente esa estructura con **HTML semántico**, evitando patrones antiguos como `display: inline-block` o `float` para layout. \n- Use **Flexbox** para organizar el contenido y adapte la interfaz pensando en **Mobile First**. \n- Aplique detalles de accesibilidad (labels correctos, `alt` apropiados, roles cuando haga falta) y añada al menos un ejemplo simple de **Schema.org**.\nInsiste en las **buenas prácticas** del syllabus (uso de tags generales, DRY, HTML contextual, SEO/GEO básico, accesibilidad) y marca claramente los **anti‑patrones**: depender de `inline-block` y `float` para maquetar, ignorar `alt` o `aria-*`, crear estructuras sin sentido semántico. Recuérdales las **constraints**: no hay backend ni JavaScript y se debe evitar pedir a la IA plantillas completas; el objetivo es que piensen y diseñen la estructura.\n\n---\n\n### English\nFor this **HTML/CSS interface** skill, focus the theory on: \n- **Semantic and contextual HTML**: reviewing main tags and using `section`, `header`, `footer`, `head`, `body`, and attributes like `alt` correctly. \n- **Modern CSS**: Flexbox as the primary layout pattern, advanced selectors, and applying the **DRY** principle to styles. \n- **Basic web accessibility**: core principles, using `alt`, `aria-label`, `role`, and understanding the most common accessibility issues in simple interfaces. \n- **Introductory SEO/GEO**: what **Schema.org** is and how it relates to the structure of the HTML.\nIn practice, design activities where students: \n- **Analyze a UI** (e.g., a simple landing page) and quickly break it into **boxes/sections** before writing any code. \n- Implement that structure with **semantic HTML**, avoiding old layout tricks like `display: inline-block` and `float`. \n- Use **Flexbox** to organize content and adapt the interface with a **Mobile First** mindset. \n- Apply accessibility details (proper labels, good `alt` text, roles when needed) and add at least one simple **Schema.org** example.\nReinforce the syllabus **best practices** (general tags, DRY CSS, contextual HTML, basic SEO/GEO, accessibility) and clearly highlight **anti‑patterns**: relying on `inline-block` or `float` for layout, ignoring `alt`/`aria-*`, and building structures with no semantic meaning. Remind them of the **constraints**: there is no backend or JavaScript in this stage, and they should avoid asking AI for full templates; the goal is for them to think about and design the structure themselves.\n\n"
+        },
+        {
+            "id": 2,
+            "label": {
+                "en": "Developing interfaces with common visual components using Tailwind CSS",
+                "es": "Desarrollando interfaces con componentes visuales comunes using Tailwind CSS"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3074,
+                    "slug": "mastering-web-layout-architecture-for-full-stac-en",
+                    "title": "Mastering Web Layout Architecture for Full-Stack Developers",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "dominando-la-arquitectura-de-diseno-web-para-de-es",
+                            "title": "Dominando la Arquitectura de Diseño Web para Desarrolladores Full-Stack"
+                        },
+                        "us": {
+                            "slug": "mastering-web-layout-architecture-for-full-stac-en",
+                            "title": "Mastering Web Layout Architecture for Full-Stack Developers"
+                        }
+                    }
+                },
+                {
+                    "id": 3079,
+                    "slug": "web-component-recognition-and-structure-en",
+                    "title": "Web Component Recognition and Structure",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "reconocimiento-y-estructura-de-componentes-web-es",
+                            "title": "Reconocimiento y Estructura de Componentes Web"
+                        },
+                        "us": {
+                            "slug": "web-component-recognition-and-structure-en",
+                            "title": "Web Component Recognition and Structure"
+                        }
+                    }
+                },
+                {
+                    "id": 3211,
+                    "slug": "responsive-web-design-en",
+                    "title": "Responsive Web Design",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "diseno-web-responsivo-es",
+                            "title": "Diseño Web Responsivo"
+                        },
+                        "us": {
+                            "slug": "responsive-web-design-en",
+                            "title": "Responsive Web Design"
+                        }
+                    }
+                },
+                {
+                    "id": 3120,
+                    "slug": "tailwind-css-fundamentals-for-full-stack-develo-en",
+                    "title": "Tailwind CSS Fundamentals for Full-Stack Developers",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "fundamentos-de-tailwind-css-para-desarrolladore-es",
+                            "title": "Fundamentos de Tailwind CSS para Desarrolladores Full-Stack"
+                        },
+                        "us": {
+                            "slug": "tailwind-css-fundamentals-for-full-stack-develo-en",
+                            "title": "Tailwind CSS Fundamentals for Full-Stack Developers"
+                        }
+                    }
+                },
+                {
+                    "id": 3301,
+                    "slug": "tailwind-exercises",
+                    "title": "Learn Tailwind CSS from Zero",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "tailwind-exercises-es",
+                            "title": "Tutorial para Aprender Tailwind CSS desde Cero"
+                        },
+                        "us": {
+                            "slug": "tailwind-exercises",
+                            "title": "Learn Tailwind CSS from Zero"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 2,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 3258,
+                    "slug": "simple-dashboard-tailwind-css",
+                    "title": "A simple Dashboard with Tailwind CSS",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "simple-dashboard-tailwind-css-es",
+                            "title": "Un dashboard sencillo en Tailwind CSS"
+                        },
+                        "us": {
+                            "slug": "simple-dashboard-tailwind-css",
+                            "title": "A simple Dashboard with Tailwind CSS"
+                        }
+                    }
+                }
+            ],
+            "description": {
+                "es": "En esta skill vas a aprender a **construir interfaces más complejas** utilizando **librerías de CSS** (en lugar de escribir todo el CSS a mano) y a **reconocer los componentes más comunes** que aparecen en casi cualquier web o web app. Empezarás entendiendo qué es un **layout de aplicación web**, los distintos tipos de navegación (**sidebar, topbar, bottombar**, etc.) y las formas de **diagramar vistas y contenido** dentro de una sola página. \nTambién verás una introducción al **diseño compuesto (antiguo “atomic design”)** aplicado a la web: **átomos, moléculas, organismos, plantillas y páginas**, y cómo se conectan con componentes reales como **cards, modals, toggles, dropdowns**, tablas, acordeones, listas de cards y widgets. Al final deberías sentirte capaz de **elegir y combinar componentes de una librería de CSS para crear layouts completos**, manteniendo una estructura coherente y reutilizable, en vez de diseñar cada pantalla desde cero.\n",
+                "us": "In this skill you will learn how to **build more complex interfaces** using **CSS libraries** (instead of writing all the CSS by hand) and how to **recognize the most common components** that appear in almost any website or web app. You’ll start by understanding what a **web app layout** is, the different navigation patterns (**sidebar, topbar, bottombar**, etc.), and the ways to **diagram views and content** within a single page. \nYou will also see an introduction to **compositional design (old “atomic design”)** applied to the web: **atoms, molecules, organisms, templates and pages**, and how they map to real components like **cards, modals, toggles, dropdowns**, tables, accordions, card lists and widget boxes. By the end, you should feel able to **select and combine components from a CSS library to build full layouts**, keeping a consistent and reusable structure instead of designing every screen from scratch.\n"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "html-css",
+                    "title": "HTML and CSS"
+                },
+                {
+                    "slug": "accessibility",
+                    "title": "accessibility"
+                },
+                {
+                    "slug": "tailwind-css",
+                    "title": "tailwind-css"
+                },
+                {
+                    "slug": "html",
+                    "title": "HTML"
+                },
+                {
+                    "slug": "css",
+                    "title": "css"
+                },
+                {
+                    "slug": "web-design",
+                    "title": "Web Design"
+                },
+                {
+                    "slug": "web-development",
+                    "title": "web-development"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": "### Español\nEn esta skill de **interfaces complejas con librerías de CSS**, enfoca la teoría en: \n- **Layouts de aplicaciones web**: qué es un layout, diferencias entre layouts clásicos de página y layouts de app, y **patrones de navegación** (sidebar, topbar, bottombar, etc.). \n- **Diagramación de vistas y contenido**: cómo distribuir zonas (navegación, contenido principal, paneles laterales, footers) dentro de una sola página. \n- **Diseño compuesto / atomic design**: explicar átomos, moléculas, organismos, plantillas y páginas, y relacionarlos con componentes concretos. \n- **Catálogo de componentes web comunes**: cards, modals, toggles, dropdowns, tablas, acordeones, listas de cards, widgets, etc.\nEn la práctica, propone ejercicios donde el estudiantado: \n- Analice interfaces existentes y **dibuje el layout** identificando zonas y patrones de navegación. \n- Use una librería de CSS (p.ej. Tailwind + componentes, o similar) para **recomponer esos layouts** combinando componentes estándar en lugar de escribir todo desde cero. \n- Diseñe una vista compleja (dashboard simple, listado con filtros, página con sidebar y contenido) aplicando la lógica de **átomos → moléculas → organismos → plantilla**. \n- Justifique qué componente usa en cada caso y cómo mejora la **coherencia y reutilización** frente a soluciones ad‑hoc.\nAunque el Thinking Framework no está detallado en el learnpack, puedes introducir buenas prácticas implícitas: reutilizar componentes en vez de duplicar HTML, mantener layouts consistentes entre vistas, y evitar mezclar demasiados patrones de navegación en la misma UI. Evalúa que el resultado tenga **estructura clara, uso razonable de componentes de la librería y un layout comprensible**, más que la “originalidad visual”.\n---\n### English\nFor this **complex interfaces with CSS libraries** skill, focus the theory on: \n- **Web app layouts**: what a layout is, how app layouts differ from classic page layouts, and **navigation patterns** (sidebar, topbar, bottombar, etc.). \n- **View and content diagramming**: how to split a single page into regions (navigation, main content, side panels, footers). \n- **Compositional / atomic design**: explaining atoms, molecules, organisms, templates and pages, and mapping them to concrete components. \n- **Catalog of common web components**: cards, modals, toggles, dropdowns, tables, accordions, card lists, widget boxes, and so on.\nIn practice, design exercises where students: \n- Analyze existing interfaces and **sketch the layout**, identifying regions and navigation patterns. \n- Use a CSS library (e.g. Tailwind + components or similar) to **rebuild those layouts** by combining standard components instead of hand‑coding everything. \n- Design a more complex view (simple dashboard, list with filters, page with sidebar + content) using the logic of **atoms → molecules → organisms → template**. \n- Justify which component they use in each place and how it improves **consistency and reusability** compared to ad‑hoc HTML.\nEven though the Thinking Framework is not fully specified for this skill, you can implicitly introduce good practices: reuse components instead of duplicating HTML, keep layouts consistent across views, and avoid mixing too many navigation patterns in a single UI. Evaluate whether the final result has a **clear structure, sensible use of library components and an understandable layout**, rather than focusing only on visual originality."
+        },
+        {
+            "id": 3,
+            "label": {
+                "en": "Developing forms using simple CSS and JavaScript",
+                "es": "Desarrollando formularios usando CSS y JavaScript sencillo"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3155,
+                    "slug": "building-professional-web-forms-en",
+                    "title": "Building Professional Web Forms",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "construyendo-formularios-web-profesionales-es",
+                            "title": "Construyendo Formularios Web Profesionales"
+                        },
+                        "us": {
+                            "slug": "building-professional-web-forms-en",
+                            "title": "Building Professional Web Forms"
+                        }
+                    }
+                },
+                {
+                    "id": 3160,
+                    "slug": "styling-forms-with-tailwind-css-en",
+                    "title": "Styling Forms with Tailwind CSS",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "estilizando-formularios-con-tailwind-css-es",
+                            "title": "Estilizando formularios con Tailwind CSS"
+                        },
+                        "us": {
+                            "slug": "styling-forms-with-tailwind-css-en",
+                            "title": "Styling Forms with Tailwind CSS"
+                        }
+                    }
+                },
+                {
+                    "id": 3162,
+                    "slug": "building-effective-forms-keep-it-simple-en",
+                    "title": "Building Effective Forms: Keep It Simple",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "construyendo-formularios-efectivos-mantenlo-sim-es",
+                            "title": "Construyendo Formularios Efectivos: Mantenlo Simple"
+                        },
+                        "us": {
+                            "slug": "building-effective-forms-keep-it-simple-en",
+                            "title": "Building Effective Forms: Keep It Simple"
+                        }
+                    }
+                },
+                {
+                    "id": 3161,
+                    "slug": "dynamic-forms-with-vanilla-javascript-en",
+                    "title": "Dynamic Forms with Vanilla JavaScript",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "formularios-dinamicos-con-javascript-vanilla-es",
+                            "title": "Formularios Dinámicos con JavaScript Vanilla"
+                        },
+                        "us": {
+                            "slug": "dynamic-forms-with-vanilla-javascript-en",
+                            "title": "Dynamic Forms with Vanilla JavaScript"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 3,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 3318,
+                    "slug": "ai-eng-milestone-web-fundamentals",
+                    "title": "Milestone 1 — Your Company's Public Website",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "ai-eng-milestone-web-fundamentals-es",
+                            "title": "Hito — Sitio web público de tu empresa"
+                        },
+                        "us": {
+                            "slug": "ai-eng-milestone-web-fundamentals",
+                            "title": "Milestone — Your Company's Public Website"
+                        }
+                    }
+                }
+            ],
+            "description": {
+                "es": "En esta skill vas a aprender a **diseñar y construir formularios efectivos** usando HTML, los atributos correctos y un poco de **Tailwind CSS** y **JavaScript muy sencillo**. El foco está en dominar los **inputs principales** (texto, email, numéricos, fechas, selects, checkboxes, radios, textarea, botones), aprender a **agrupar y etiquetar bien los campos** (labels, placeholders, fieldsets) y aprovechar la **validación del navegador** sin complicarte todavía con lógica avanzada. \nTambién verás cómo hacer formularios **claros y cortos** (login, contacto, búsqueda, registro, compra), evitando pedir datos innecesarios. Practicarás distintos **layouts con Tailwind** (formularios de login, en línea, en grid) y casos comunes como mostrar errores y mensajes de feedback. Al final deberías sentirte capaz de **diseñar formularios limpios, usables y coherentes**, listos para conectarse más adelante con lógica y servicios reales.\n",
+                "us": "In this skill you will learn how to **design and build effective forms** using HTML, the right attributes, and a bit of **Tailwind CSS** and **very simple JavaScript**. The focus is on mastering the **main input types** (text, email, numeric, dates, selects, checkboxes, radios, textarea, buttons), learning how to **group and label fields properly** (labels, placeholders, fieldsets), and taking advantage of **built‑in browser validation** without diving into advanced logic yet. \nYou will also learn to create **clear and short forms** (login, contact, search, signup, checkout), avoiding unnecessary fields. You’ll practice different **layouts with Tailwind** (login forms, inline forms, grid‑based forms) and common situations like showing errors and feedback messages. By the end, you should feel able to **design clean, usable and consistent forms**, ready to be connected later to real logic and services.\n"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "html-css",
+                    "title": "HTML and CSS"
+                },
+                {
+                    "slug": "javascript",
+                    "title": "Javascript"
+                },
+                {
+                    "slug": "tailwind-css",
+                    "title": "tailwind-css"
+                },
+                {
+                    "slug": "accessibility",
+                    "title": "accessibility"
+                },
+                {
+                    "slug": "schema-org",
+                    "title": "schema-org"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": "### Español\n\nEn esta skill de **formularios**, enfoca la teoría en: \n- **Etiquetas e inputs básicos**: elección del `input type` correcto (`text`, `email`, numéricos, fechas, `checkbox`, `radio`, `select`, `textarea`, `button` vs `input type=\"submit\"`). \n- **Estructura y accesibilidad mínima**: uso de `label` + `for`, `placeholder`, `fieldset` y `legend` para agrupar campos relacionados. \n- **Validación nativa del navegador**: atributos como `required`, `disabled`, `readonly` y mensajes de error por defecto. \n- **Diseño de formularios con Tailwind**: layouts típicos (login, inline, grid), espaciado, señalización de errores y consistencia visual.\n\nEn la práctica, prioriza ejercicios cortos donde el alumnado: \n- Elija el **tipo de input adecuado**, etiquete correctamente y agrupe campos con sentido. \n- Modele formularios típicos (login, contacto, búsqueda, registro, compra) manteniéndolos **cortos y relevantes**, discutiendo qué campos sobran o son redundantes. \n- Aplique **patrones** del syllabus: utility‑first, validación inmediata, componentes de campos de entrada y contenedores de grupos, así como mensajes de alerta/feedback.\n\nConecta todo con los proyectos web iniciales (landing pública + formularios de aplicación/registro): evalúa **claridad y brevedad del formulario, uso correcto de tipos y labels, diagramación y responsividad básica**, y señala explícitamente los anti‑patrones definidos en el syllabus (sin label o label confuso, usar `text` para todo, formularios largos, campos innecesarios, ocultar errores hasta el final, no responsive).\n\n---\n\n### English\n\nFor this **forms** skill, focus the theory on: \n- **Core tags and input types**: choosing the right `input type` (`text`, `email`, numeric, dates, `checkbox`, `radio`, `select`, `textarea`, `button` vs `input type=\"submit\"`). \n- **Basic structure and accessibility**: using `label` + `for`, `placeholder`, `fieldset` and `legend` to group related fields. \n- **Built‑in browser validation**: attributes like `required`, `disabled`, `readonly` and default error messages. \n- **Form design with Tailwind**: common layouts (login, inline, grid), spacing, error highlighting and overall visual consistency.\n\nIn practice, prioritize small, observable exercises where students: \n- Pick the **correct input type**, label fields properly, and group them logically. \n- Design typical forms (login, contact, search, signup, checkout) and discuss which fields are **unnecessary, redundant or better requested later**. \n- Apply **patterns** from the syllabus: utility‑first styling, immediate validation, input field components, grouped containers and clear alert/feedback messages.\n\nConnect this with the early web projects (public website plus application/registration forms): evaluate **clarity and brevity of the form, correct use of input types and labels, layout and basic responsiveness**, and explicitly call out the anti‑patterns listed in the syllabus (no label or confusing labels, using `text` for everything, long forms, unnecessary fields, hiding errors until the end, non‑responsive layouts)."
+        },
+        {
+            "id": 4,
+            "label": {
+                "en": "Using the command line",
+                "es": "Utilizar la línea de comandos"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3164,
+                    "slug": "understanding-file-system-hierarchy-en",
+                    "title": "Understanding File System Hierarchy",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "entendiendo-la-jerarquia-del-sistema-de-archivo-es",
+                            "title": "Entendiendo la jerarquía del sistema de archivos"
+                        },
+                        "us": {
+                            "slug": "understanding-file-system-hierarchy-en",
+                            "title": "Understanding File System Hierarchy"
+                        }
+                    }
+                },
+                {
+                    "id": 3165,
+                    "slug": "command-line-fundamentals-for-developers-en",
+                    "title": "Command Line Fundamentals for Developers",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "fundamentos-de-la-linea-de-comandos-para-desarr-es",
+                            "title": "Fundamentos de la Línea de Comandos para Desarrolladores"
+                        },
+                        "us": {
+                            "slug": "command-line-fundamentals-for-developers-en",
+                            "title": "Command Line Fundamentals for Developers"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 4,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 208,
+                    "slug": "exercise-terminal-challenge",
+                    "title": "Command Line Challenge",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "exercise-terminal-challenge-es",
+                            "title": "El reto de la terminal"
+                        },
+                        "us": {
+                            "slug": "exercise-terminal-challenge",
+                            "title": "Command Line Challenge"
+                        }
+                    }
+                }
+            ],
+            "description": {
+                "es": "En esta skill vas a aprender a **moverte con soltura en la línea de comando** para las tareas básicas del día a día como desarrollador. Te vas a familiarizar con la **jerarquía del sistema de archivos**, entendiendo la diferencia entre **rutas relativas y absolutas** y qué es un *entry point*. \nPracticarás los **10 comandos más usados** por un programador (incluyendo herramientas como `grep`), y conocerás editores de texto en terminal como **`vi` y `nano`** para hacer cambios rápidos en archivos (abrir, editar, guardar, salir). También verás cómo se usan las **conexiones SSH** para acceder a servidores remotos. Al terminar, deberías sentir que puedes **navegar proyectos desde la terminal, inspeccionar archivos y ejecutar comandos básicos** sin depender siempre de la interfaz gráfica.\n",
+                "us": "In this skill you will learn how to **use the command line confidently** for everyday developer tasks. You’ll get familiar with the **file system hierarchy**, understanding the difference between **relative and absolute paths** and what an *entry point* is. \nYou will practice the **10 most commonly used commands** for programmers (including tools like `grep`), and you’ll get to know terminal text editors such as **`vi` and `nano`** to make quick changes to files (open, edit, save, exit). You will also see how **SSH connections** are used to access remote servers. By the end, you should feel able to **navigate projects from the terminal, inspect files and run basic commands** without always relying on a graphical interface.\n"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "back-end",
+                    "title": "Back End"
+                },
+                {
+                    "slug": "command-line",
+                    "title": "The Command Line"
+                },
+                {
+                    "slug": "bash",
+                    "title": "Bash"
+                },
+                {
+                    "slug": "cybersecurity",
+                    "title": "cybersecurity"
+                },
+                {
+                    "slug": "servers",
+                    "title": "servers"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": "### Español\n\nEn esta skill de **línea de comando**, enfoca la teoría en tres bloques: \n- **Sistema de archivos**: jerarquía básica, diferencia entre **rutas relativas y absolutas** y concepto de *entry point* de un proyecto. \n- **Terminal y comandos esenciales**: al menos los **10 comandos más usados** en la práctica diaria, incluyendo navegación, inspección de archivos y búsqueda con `grep`. \n- **Edición y acceso remoto**: uso muy básico de **`vi` y `nano`** (abrir, editar, guardar, salir) y la idea de **conexiones SSH** para trabajar en máquinas remotas.\n\nEn la práctica, prioriza ejercicios donde el estudiantado: \n- Navegue un proyecto solo con comandos (moverse por carpetas, listar archivos, ver contenido puntual). \n- Use `grep` (u otra herramienta equivalente) para **buscar texto en archivos** y entender cómo encontrar cosas en un código existente. \n- Edite un archivo sencillo con `vi` o `nano` y compruebe los cambios desde la terminal. \n- Realice al menos una conexión SSH simulada o real (si es posible) para ver el flujo completo de trabajo remoto.\n\nEvalúa principalmente **la capacidad de ejecutar con seguridad comandos básicos sin romper nada**, el entendimiento de rutas relativas/absolutas y la confianza para entrar, modificar y salir de un editor en terminal. No busques dominar todos los flags avanzados; el objetivo es que lo vean como una **herramienta diaria cómoda y no intimidante**.\n\n---\n\n### English\n\nFor this **command line** skill, focus the theory on three main blocks: \n- **File system**: basic hierarchy, the difference between **relative and absolute paths**, and the concept of a project *entry point*. \n- **Terminal and essential commands**: at least the **10 most common commands** used in daily work, including navigation, file inspection and searching with `grep`. \n- **Editing and remote access**: very basic use of **`vi` and `nano`** (open, edit, save, exit) and the idea of **SSH connections** to work on remote machines.\n\nIn practice, prioritize exercises where students: \n- Navigate a project using only commands (moving between folders, listing files, viewing file contents). \n- Use `grep` (or an equivalent tool) to **search text inside files** and understand how to find things in an existing codebase. \n- Edit a simple file with `vi` or `nano` and verify the changes from the terminal. \n- Perform at least one SSH connection (real or simulated, if possible) to experience the full remote workflow.\n\nEvaluate mainly **their ability to safely run basic commands without breaking things**, their understanding of relative vs absolute paths, and their confidence entering, modifying and exiting a terminal editor. Do not aim for mastery of every advanced flag; the goal is for them to see the command line as a **comfortable everyday tool, not something intimidating**."
+        },
+        {
+            "id": 5,
+            "label": {
+                "en": "Learning how to collaborate and manage digital product versions",
+                "es": "Aprender a colaborar y gestionar versiones en productos digitales"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3167,
+                    "slug": "git-for-developers-version-control-fundamentals-en",
+                    "title": "Git for Developers: Version Control Fundamentals",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "git-para-desarrolladores-fundamentos-del-contro-es",
+                            "title": "Git para Desarrolladores: Fundamentos del Control de Versiones"
+                        },
+                        "us": {
+                            "slug": "git-for-developers-version-control-fundamentals-en",
+                            "title": "Git for Developers: Version Control Fundamentals"
+                        }
+                    }
+                },
+                {
+                    "id": 3168,
+                    "slug": "github-for-team-collaboration-en",
+                    "title": "GitHub for Team Collaboration",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "github-para-la-colaboracion-en-equipo-es",
+                            "title": "GitHub para la colaboración en equipo"
+                        },
+                        "us": {
+                            "slug": "github-for-team-collaboration-en",
+                            "title": "GitHub for Team Collaboration"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 5,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 3260,
+                    "slug": "first-collaborative-project-tailwind-css",
+                    "title": "My first collaborative professional project",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "first-collaborative-project-tailwind-css-es",
+                            "title": "Mi primer proyecto profesional colaborativo"
+                        },
+                        "us": {
+                            "slug": "first-collaborative-project-tailwind-css",
+                            "title": "My first collaborative professional project"
+                        }
+                    }
+                }
+            ],
+            "description": {
+                "es": "En esta skill vas a aprender a usar **Git y GitHub** como lo hace un/a desarrollador/a profesional: para **organizar tu trabajo, colaborar con otras personas y reducir riesgos**, incluso cuando usas una IA para ayudarte a escribir código. Verás cómo funciona Git, cómo saber **en qué punto del proyecto estás** (concepto de `HEAD` y ramas), y practicarás los **comandos principales** (`git status`, `git add`, `git commit`, `git pull`, `git push`, `git remote`) y algunos más avanzados (`git merge`, `git log`, `git revert`, `git stash`, `git reset`). \nTambién aprenderás a trabajar con **ramas y un Gitflow simplificado** (main, dev, feature/, bugfix/), a crear y revisar **Pull Requests en GitHub**, y a entender la diferencia entre **forks y templates**. Al final deberías sentirte capaz de **relacionar cada commit con una funcionalidad**, moverte entre ramas sin miedo, colaborar mediante PR y evitar errores típicos como “romper main” o subir configuraciones sensibles al repo.\n",
+                "us": "In this skill you will learn how to use **Git and GitHub** like a professional developer: to **organize your work, collaborate with others and reduce risk**, even when you use AI to help you write code. You’ll see how Git works, how to know **where you are in the project** (the idea of `HEAD` and branches), and you’ll practice the **main commands** (`git status`, `git add`, `git commit`, `git pull`, `git push`, `git remote`) plus some more advanced ones (`git merge`, `git log`, `git revert`, `git stash`, `git reset`). \nYou will also learn to work with **branches and a simplified Gitflow** (main, dev, feature/, bugfix/), to create and review **Pull Requests in GitHub**, and to understand the difference between **forks and templates**. By the end, you should feel able to **link each commit to a specific feature**, move between branches confidently, collaborate via PRs, and avoid common mistakes like breaking `main` or pushing sensitive config files to the repo."
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "html-css",
+                    "title": "HTML and CSS"
+                },
+                {
+                    "slug": "accessibility",
+                    "title": "accessibility"
+                },
+                {
+                    "slug": "tailwind-css",
+                    "title": "tailwind-css"
+                },
+                {
+                    "slug": "git",
+                    "title": "git"
+                },
+                {
+                    "slug": "schema-org",
+                    "title": "schema-org"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": "\n\n### Español\n\nEn esta skill de **Git + GitHub**, enfoca la teoría en: \n- **Modelo mental de Git**: qué es un repositorio, cómo se representa el historial, qué significa `HEAD` y cómo se relaciona con ramas y commits. \n- **Comandos clave**: `git status`, `git add`, `git commit`, `git pull`, `git push`, `git remote`, más una introducción guiada a `git log`, `git merge`, `git revert`, `git stash`, `git reset`. \n- **Ramas y flujo de trabajo**: Gitflow simplificado (`main`, `dev`, `feature/`, `bugfix/`), uso de `git branch`, `git switch` vs `git checkout -b`, diferencias entre `git merge` y `git rebase` (sin entrar en demasiada complejidad). \n- **GitHub como plataforma de colaboración**: qué es GitHub, uso básico de **Issues**, **Forks vs Templates** y **Pull Requests** (entre ramas y entre repos), más buenas prácticas.\n\nEn la práctica, prioriza actividades donde el estudiantado: \n- Cree y cambie de rama para cada **feature o vista**, haciendo commits pequeños y descriptivos. \n- Use el IDE y la línea de comando para ver el estado del repo, relacionar **commits con funcionalidades** y entender qué se va a subir antes de hacer `git push`. \n- Abra y revise **Pull Requests** como mecanismo estándar para incorporar cambios, trabajando siempre desde ramas y no directamente en `main`. \n- Experimente escenarios controlados de **deshacer cambios** (`git revert`, `git stash`, `git reset` ligero) para quitar el miedo a equivocarse.\n\nRefuerza las buenas prácticas del syllabus: selección cuidadosa de archivos en cada commit, una característica por rama, limpieza de ramas, configuraciones y claves fuera del repo. Señala explícitamente los **anti‑patrones**: `git add .` por defecto, trabajar en `main`, commits enormes y sin descripción, `--force` sin entender el impacto, subir `.env` y configuraciones, PR sin revisión o ignorar feedback.\n\n---\n\n### English\n\nFor this **Git + GitHub** skill, focus the theory on: \n- **Git mental model**: what a repository is, how history is represented, what `HEAD` means and how it relates to branches and commits. \n- **Key commands**: `git status`, `git add`, `git commit`, `git pull`, `git push`, `git remote`, plus an introductory tour of `git log`, `git merge`, `git revert`, `git stash`, `git reset`. \n- **Branches and workflow**: simplified Gitflow (`main`, `dev`, `feature/`, `bugfix/`), using `git branch`, `git switch` vs `git checkout -b`, and the difference between `git merge` and `git rebase` (without going too deep). \n- **GitHub as a collaboration platform**: what GitHub is, basic use of **Issues**, **Forks vs Templates**, and **Pull Requests** (between branches and between repos), plus good practices.\n\nIn practice, prioritize activities where students: \n- Create and switch branches for each **feature or view**, making small, descriptive commits. \n- Use both the IDE and the command line to check repo status, map **commits to features**, and understand exactly what will be pushed before running `git push`. \n- Open and review **Pull Requests** as the default way to integrate changes, always working from branches instead of directly on `main`. \n- Go through controlled scenarios of **undoing changes** (`git revert`, light `git reset`, `git stash`) so they lose the fear of making mistakes.\n\nReinforce the syllabus **best practices**: carefully selecting files for each commit, one feature per branch, keeping branches clean, keeping configs and keys out of the repo. Explicitly call out the **anti‑patterns**: blindly using `git add .`, working on `main`, huge and poorly described commits, using `--force` without understanding, pushing `.env` or secrets, and creating PRs without reviews or ignoring PR feedback.```"
+        },
+        {
+            "id": 6,
+            "label": {
+                "en": "Representing and structuring the logic of a system",
+                "es": "Representar y estructurar la lógica de un sistema"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3212,
+                    "slug": "javascript-and-typescript-fundamentals-en",
+                    "title": "JavaScript and TypeScript Fundamentals",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "fundamentos-de-javascript-y-typescript-es",
+                            "title": "Fundamentos de JavaScript y TypeScript"
+                        },
+                        "us": {
+                            "slug": "javascript-and-typescript-fundamentals-en",
+                            "title": "JavaScript and TypeScript Fundamentals"
+                        }
+                    }
+                },
+                {
+                    "id": 3213,
+                    "slug": "data-types-and-basic-operators-in-typescript-en",
+                    "title": "Data Types and Basic Operators in TypeScript",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "tipos-de-datos-y-operadores-basicos-en-typescri-es",
+                            "title": "Tipos de Datos y Operadores Básicos en TypeScript"
+                        },
+                        "us": {
+                            "slug": "data-types-and-basic-operators-in-typescript-en",
+                            "title": "Data Types and Basic Operators in TypeScript"
+                        }
+                    }
+                },
+                {
+                    "id": 3214,
+                    "slug": "mastering-control-flow-in-typescript-en",
+                    "title": "Mastering Control Flow in TypeScript",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "dominando-el-flujo-de-control-en-typescript-es",
+                            "title": "Dominando el flujo de control en TypeScript"
+                        },
+                        "us": {
+                            "slug": "mastering-control-flow-in-typescript-en",
+                            "title": "Mastering Control Flow in TypeScript"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 6,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "En esta skill vas a aprender qué significa realmente **programar**: darle instrucciones claras a una máquina para que resuelva un problema de forma **determinista**. Empezarás por el **pensamiento algorítmico**, escribiendo soluciones en **tu idioma y en pseudocódigo**, y luego verás las piezas básicas de cualquier programa: **variables, direcciones de memoria**, tipos de datos **primitivos** (character, integer, float, boolean) y una primera mirada a tipos estructurados (cadenas, arrays, objetos). \nDespués te concentrarás en la **lógica de programación y el control de ejecución**: condicionales, bucles (`for`, `while`), **control flow vs state flow**, contexto/scope, flujos anidados y la idea de **flujos reutilizables (funciones)**. También aprenderás a identificar **casos borde o límite** y a diseñar algoritmos usando patrones como **Input–Process–Output (sándwich)**, **salida única** y **centinelas** para bucles. Al final deberías sentirte capaz de **describir un problema en pasos claros, prever cómo cambiará el estado de tu programa paso a paso y evitar errores típicos como bucles infinitos o “pasos milagro”**.\n\n",
+                "us": "In this skill you will learn what it really means to **program**: giving clear instructions to a machine so it can solve a problem in a **deterministic** way. You’ll start with **algorithmic thinking**, writing solutions in **your own language and in pseudocode**, and then explore the basic building blocks of any program: **variables, memory addresses**, **primitive data types** (character, integer, float, boolean) and a first look at structured types (strings, arrays, objects). \nNext, you’ll focus on **program logic and execution control**: conditionals, loops (`for`, `while`), **control flow vs state flow**, scope/context, nested flows and the idea of **reusable flows (functions)**. You will also learn to identify **edge/boundary cases** and to design algorithms using patterns like **Input–Process–Output (sandwich)**, **single exit point** and **sentinel-controlled loops**. By the end, you should feel able to **describe a problem in clear steps, predict how your program’s state changes step by step, and avoid typical mistakes like infinite loops or “miracle steps”**.\n"
+            },
+            "key-concepts": [],
+            "technologies": [],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": "### Español\nEn esta skill de **lógica de programación y flujos secuenciales**, enfoca la teoría en: \n- **Fundamentos de programación**: “darle instrucciones a una máquina”, variables, direcciones de memoria, tipos de datos primitivos y mención ligera a tipos estructurados (cadenas, colecciones, objetos). \n- **Control de flujo y estado**: condicionales, bucles (`for`, `while`), diferencia clara entre **control flow** y **state flow**, scope/contexto, flujos anidados y la idea de funciones como **flujos reutilizables**. \n- **Patrones de diseño de algoritmos**: \n - Patrón **“Sándwich” (IPO: Input–Process–Output)**. \n - Patrón de **“Salida Única” (Single Exit Point)**. \n - Patrón del **“Centinela”** para bucles. \n - **Modularización**: sub‑procesos / procesos predefinidos cuando el flujo se hace muy largo.\nEn la práctica, prioriza actividades donde el alumnado: \n- Plantee primero la solución **en lenguaje natural**, luego en **pseudocódigo**, y solo después piense en sintaxis de un lenguaje real. \n- Dibuje o trace **diagramas de flujo** identificando entradas, procesos, salidas y puntos de decisión, cuidando que haya un único punto de inicio y de fin. \n- Analice y corrija **casos borde** y detecte anti‑patrones del syllabus: flujo espagueti (saltos arbitrarios), pasos milagro, bucles infinitos sin cambio de condición, código muerto. \n- Ejecute algoritmos “en frío” (a mano), prediciendo **state flow** para distintos inputs.\nSubraya las ideas de **pensamiento lógico/matemático**, ir de lo específico a lo general (empezar por excepciones), reducir condicionales al mínimo y aceptar la existencia de **cajas negras** (no hace falta entender toda la implementación para usar un bloque). Recuerda la constraint: **no IA** en esta skill; el objetivo es que el estudiante entrene su propia capacidad de razonar y estructurar procesos.\n---\n### English\nFor this **programming logic and sequential flows** skill, focus the theory on: \n- **Programming fundamentals**: “giving instructions to a machine”, variables, memory addresses, primitive data types and a light mention of structured types (strings, collections, objects). \n- **Flow and state control**: conditionals, loops (`for`, `while`), a clear distinction between **control flow** and **state flow**, scope/context, nested flows and the idea of functions as **reusable flows**. \n- **Algorithm design patterns**: \n - **“Sandwich” pattern (IPO: Input–Process–Output)**. \n - **“Single Exit Point”** pattern. \n - **Sentinel** pattern for loops. \n - **Modularization**: sub‑processes / predefined processes when the flow gets too long.\nIn practice, prioritize activities where students: \n- First express the solution **in natural language**, then in **pseudocode**, and only afterwards think about the syntax of a real language. \n- Draw or trace **flowcharts** identifying inputs, processes, outputs and decision points, ensuring there is a single entry and a single exit. \n- Analyze and fix **edge/boundary cases** and detect the anti‑patterns from the syllabus: spaghetti flow (unstructured jumps), miracle steps, infinite loops without changing the condition, dead/unreachable code. \n- Run algorithms “by hand” (cold execution), predicting **state flow** for different inputs.\nEmphasize **logical/mathematical thinking**, going from specific to general (starting from exceptions), reducing the number of conditionals whenever possible, and accepting the existence of **black boxes** (you don’t need full internal understanding to use a block). Remind them of the constraint: **no AI** in this skill; the goal is for students to train their own reasoning and process‑structuring abilities."
+        },
+        {
+            "id": 7,
+            "label": {
+                "en": "Learning to name/label and reuse flows with functions",
+                "es": "Aprender a nombrar/etiquetar y reutilizar los flujos with functions"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3215,
+                    "slug": "functions-in-javascript-and-typescript-en",
+                    "title": "Functions in JavaScript and TypeScript",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "funciones-en-javascript-y-typescript-es",
+                            "title": "Funciones en JavaScript y TypeScript"
+                        },
+                        "us": {
+                            "slug": "functions-in-javascript-and-typescript-en",
+                            "title": "Functions in JavaScript and TypeScript"
+                        }
+                    }
+                },
+                {
+                    "id": 3322,
+                    "slug": "master-typescript-programming-exercises",
+                    "title": "Master TypeScript Skills",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "master-typescript-programming-exercises-es",
+                            "title": "Domina Skills de TypeScript Practicando"
+                        },
+                        "us": {
+                            "slug": "master-typescript-programming-exercises",
+                            "title": "Master TypeScript Skills Practicing"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 7,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vienes aprendiendo los fundamentos de programación con Typescript. En los próximos días adquirirás habilidades que te permitirán realizar los más de 150 ejercicios con los que empezarás a practicar a partir de hoy para convertirte en un/a Typescript Master."
+            },
+            "key-concepts": [],
+            "technologies": [],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 8,
+            "label": {
+                "en": "Manipulating, ordering and searching into data collections",
+                "es": "Manipular, ordenar y buscar en colecciones de datos"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3250,
+                    "slug": "mastering-arrays-in-typescript-en",
+                    "title": "Mastering Arrays in TypeScript",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "dominando-arrays-en-typescript-es",
+                            "title": "Dominando Arrays en TypeScript"
+                        },
+                        "us": {
+                            "slug": "mastering-arrays-in-typescript-en",
+                            "title": "Mastering Arrays in TypeScript"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 8,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 3320,
+                    "slug": "typescript-cinema-seat-manager",
+                    "title": "Cinema Seat Manager in TypeScript",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "typescript-cinema-seat-manager-es",
+                            "title": "Cinema Seat Manager en TypeScript"
+                        },
+                        "us": {
+                            "slug": "typescript-cinema-seat-manager",
+                            "title": "Cinema Seat Manager in TypeScript"
+                        }
+                    }
+                }
+            ],
+            "description": {
+                "us": ""
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "typescript",
+                    "title": "Typescript"
+                },
+                {
+                    "slug": "javascript",
+                    "title": "Javascript"
+                },
+                {
+                    "slug": "arrays",
+                    "title": "Arrays"
+                },
+                {
+                    "slug": "algorithms",
+                    "title": "Algorithms"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": "### Español\n\nEn el proyecto (Cinema Seat Manager), evalúa sobre todo:\n- Correctitud de la lógica (reserva, conteo, búsqueda de asientos contiguos).\n- Manejo de casos límite.\n- Claridad del código (nombres, división en funciones).\n\n---\n\n### English \n\nIn the project (e.g., Cinema Seat Manager), evaluate above all:\n- Correctness of logic (reservation, counting, search for adjacent seats).\n- Handling of edge cases.\n- Clarity of code (names, division into functions)."
+        },
+        {
+            "id": 9,
+            "label": {
+                "en": "Modeling life with objects",
+                "es": "Modelar la vida real mediante objetos"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3251,
+                    "slug": "understanding-objects-models-properties-and-dat-en",
+                    "title": "Understanding Objects: Models, Properties, and Data Structures",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "entendiendo-objetos-modelos-propiedades-y-estru-es",
+                            "title": "Entendiendo Objetos: Modelos, Propiedades y Estructuras de Datos"
+                        },
+                        "us": {
+                            "slug": "understanding-objects-models-properties-and-dat-en",
+                            "title": "Understanding Objects: Models, Properties, and Data Structures"
+                        }
+                    }
+                },
+                {
+                    "id": 3247,
+                    "slug": "object-modeling-through-class-diagrams-en",
+                    "title": "Object Modeling Through Class Diagrams",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "modelado-de-objetos-a-traves-de-diagramas-de-cl-es",
+                            "title": "Modelado de Objetos a Través de Diagramas de Clases"
+                        },
+                        "us": {
+                            "slug": "object-modeling-through-class-diagrams-en",
+                            "title": "Object Modeling Through Class Diagrams"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 9,
+            "profiles": [],
+            "assignments": [],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "uml",
+                    "title": "UML"
+                },
+                {
+                    "slug": "data-modeling",
+                    "title": "Data Modeling"
+                },
+                {
+                    "slug": "software-architecture",
+                    "title": "software-architecture"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 10,
+            "label": {
+                "en": "Working wth objects on Typescript",
+                "es": "Trabajar con objetos en Typescript"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3248,
+                    "slug": "object-representation-in-typescript-from-syntax-en",
+                    "title": "Object Representation in TypeScript: From Syntax to Advanced Patterns",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "representacion-de-objetos-en-typescript-de-la-s-es",
+                            "title": "Representación de Objetos en TypeScript: De la Sintaxis a Patrones Avanzados"
+                        },
+                        "us": {
+                            "slug": "object-representation-in-typescript-from-syntax-en",
+                            "title": "Object Representation in TypeScript: From Syntax to Advanced Patterns"
+                        }
+                    }
+                },
+                {
+                    "id": 3249,
+                    "slug": "understanding-mutability-in-typescript-en",
+                    "title": "Understanding Mutability in TypeScript",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "entendiendo-la-mutabilidad-en-typescript-es",
+                            "title": "Entendiendo la Mutabilidad en TypeScript"
+                        },
+                        "us": {
+                            "slug": "understanding-mutability-in-typescript-en",
+                            "title": "Understanding Mutability in TypeScript"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 10,
+            "profiles": [],
+            "assignments": [],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 11,
+            "label": {
+                "en": "Coding in backend with Python",
+                "es": "Programando en backend con Python"
+            },
+            "lessons": [
+                {
+                    "id": 34,
+                    "slug": "learning-to-code-with-python",
+                    "title": "Learning to program with Python",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "aprendiendo-a-programar-con-python",
+                            "title": "Aprendiendo a programar con Python"
+                        },
+                        "us": {
+                            "slug": "learning-to-code-with-python",
+                            "title": "Learning to program with Python"
+                        }
+                    }
+                },
+                {
+                    "id": 18,
+                    "slug": "conditionals-in-programing-python",
+                    "title": "Logical conditions in Python explained",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "condicionales-en-programacion-python",
+                            "title": "Condicionales en la programación en Python"
+                        },
+                        "us": {
+                            "slug": "conditionals-in-programing-python",
+                            "title": "Logical conditions in Python explained"
+                        }
+                    }
+                },
+                {
+                    "id": 70,
+                    "slug": "working-with-functions-python",
+                    "title": "Working with Functions in Python",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "trabajando-con-funciones-en-python",
+                            "title": "Trabajando con Funciones"
+                        },
+                        "us": {
+                            "slug": "working-with-functions-python",
+                            "title": "Working with Functions in Python"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 145,
+                    "slug": "python-beginner-exercises",
+                    "title": "Learn Python Interactively (beginner)",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "python-beginner-exercises-es",
+                            "title": "Aprende Python Interactivamente (Principiante)"
+                        },
+                        "us": {
+                            "slug": "python-beginner-exercises",
+                            "title": "Learn Python Interactively (beginner)"
+                        }
+                    }
+                },
+                {
+                    "id": 147,
+                    "slug": "python-function-exercises",
+                    "title": "Learn Python Functions Interactively",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "python-function-exercises-es",
+                            "title": "Aprende las funciones de Python Interactivamente"
+                        },
+                        "us": {
+                            "slug": "python-function-exercises",
+                            "title": "Learn Python Functions Interactively"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 11,
+            "profiles": [],
+            "assignments": [],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "python-functions",
+                    "title": "python-functions"
+                },
+                {
+                    "slug": "funciones-de-python",
+                    "title": "funciones-de-python"
+                },
+                {
+                    "slug": "Conditions",
+                    "title": "Conditions"
+                },
+                {
+                    "slug": "logical-operators",
+                    "title": "Logical Operators"
+                },
+                {
+                    "slug": "Condicionales",
+                    "title": "condicionales"
+                },
+                {
+                    "slug": "operaciones-logicas",
+                    "title": "Operaciones lógicas"
+                },
+                {
+                    "slug": "condicion",
+                    "title": "Condicion"
+                },
+                {
+                    "slug": "strings",
+                    "title": "strings"
+                },
+                {
+                    "slug": "variables",
+                    "title": "variables"
+                },
+                {
+                    "slug": "functions",
+                    "title": "Functions"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 12,
+            "label": {
+                "en": "Working with lists and dictionaries in pyhon",
+                "es": "Trabajar con listas y diccionarios en python"
+            },
+            "lessons": [
+                {
+                    "id": 52,
+                    "slug": "what-is-a-python-list",
+                    "title": "Working with Lists in Python",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "que-es-una-lista-de-python",
+                            "title": "Trabajando con listas en Python"
+                        },
+                        "us": {
+                            "slug": "what-is-a-python-list",
+                            "title": "Working with Lists in Python"
+                        }
+                    }
+                },
+                {
+                    "id": 1321,
+                    "slug": "what-are-python-dictionaries",
+                    "title": "Introduction to dictionaries in Python: Key-value structures for organizing and accessing data.",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "que-son-los-diccionarios-en-python",
+                            "title": "Introducción a los diccionarios en Python"
+                        },
+                        "us": {
+                            "slug": "what-are-python-dictionaries",
+                            "title": "Introduction to dictionaries in Python"
+                        }
+                    }
+                },
+                {
+                    "id": 1307,
+                    "slug": "sorting-and-search-algorithms-in-python",
+                    "title": "Sorting and Searching Algorithms in Python: Optimizing Data Management",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "algoritmos-de-ordenamiento-y-busqueda-en-python",
+                            "title": "Algoritmos de Ordenamiento y Búsqueda en Python: Optimizando la Gestión de Datos"
+                        },
+                        "us": {
+                            "slug": "sorting-and-search-algorithms-in-python",
+                            "title": "Sorting and Searching Algorithms in Python: Optimizing Data Management"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 148,
+                    "slug": "python-loops-lists-exercises",
+                    "title": "Learn Python Loops and lists Interactively",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "python-loops-lists-exercises-es",
+                            "title": "Aprende listas y bucles de Python Interactivamente"
+                        },
+                        "us": {
+                            "slug": "python-loops-lists-exercises",
+                            "title": "Learn Python Loops and lists Interactively"
+                        }
+                    }
+                },
+                {
+                    "id": 146,
+                    "slug": "master-python-exercises",
+                    "title": "Master Python by practice (interactive)",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "master-python-exercises-es",
+                            "title": "Domina Python Practicando (interactivo)"
+                        },
+                        "us": {
+                            "slug": "master-python-exercises",
+                            "title": "Master Python by practice (interactive)"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 12,
+            "profiles": [],
+            "assignments": [],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "list",
+                    "title": "List"
+                },
+                {
+                    "slug": "arrays",
+                    "title": "Arrays"
+                },
+                {
+                    "slug": "loops",
+                    "title": "Loops"
+                },
+                {
+                    "slug": "data-science",
+                    "title": "Data Science"
+                },
+                {
+                    "slug": "git",
+                    "title": "git"
+                },
+                {
+                    "slug": "algoritmos",
+                    "title": "Algoritmos"
+                },
+                {
+                    "slug": "algoritmos-de-busqueda",
+                    "title": "Algoritmos de Búsqueda"
+                },
+                {
+                    "slug": "algorithms",
+                    "title": "Algorithms"
+                },
+                {
+                    "slug": "conditions",
+                    "title": "Conditions"
+                },
+                {
+                    "slug": "functions",
+                    "title": "Functions"
+                },
+                {
+                    "slug": "conditionals",
+                    "title": "Conditionals"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 13,
+            "label": {
+                "en": "Organizing code with functions and dictionaries",
+                "es": "Organizar el código con funciones y diccionarios"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 2177,
+                    "slug": "python-best-practices-tutorial",
+                    "title": "Learn Python Best Practices",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "aprende-las-mejores-practicas-de-python",
+                            "title": "Aprende las Mejores Prácticas de Python"
+                        },
+                        "us": {
+                            "slug": "python-best-practices-tutorial",
+                            "title": "Learn Python Best Practices"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 13,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 158,
+                    "slug": "todo-list-cli-python",
+                    "title": "Todo List CLI with Python",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "todo-list-cli-python-es",
+                            "title": "Todo List CLI con Python"
+                        },
+                        "us": {
+                            "slug": "todo-list-cli-python",
+                            "title": "Todo List CLI with Python"
+                        }
+                    }
+                }
+            ],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "command-line",
+                    "title": "The Command Line"
+                },
+                {
+                    "slug": "csv",
+                    "title": "csv"
+                },
+                {
+                    "slug": "static-file-storage",
+                    "title": "Static File Storage"
+                },
+                {
+                    "slug": "exception-handling",
+                    "title": "Exception Handling"
+                },
+                {
+                    "slug": "clean-code",
+                    "title": "clean code"
+                },
+                {
+                    "slug": "manejo-de-excepciones",
+                    "title": "manejo de excepciones"
+                },
+                {
+                    "slug": "codigo-limpio",
+                    "title": "codigo limpio"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 14,
+            "label": {
+                "en": "Designing the backend architecture",
+                "es": "Diseñar la arquitectura del backend"
+            },
+            "lessons": [
+                {
+                    "id": 2166,
+                    "slug": "python-modules-organizing-and-reusing-code-like-an-expert",
+                    "title": "Python Modules: Organizing and Reusing Code like an Expert.",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "modulos-python",
+                            "title": "Módulos en Python: Organizando y Reutilizando Código como un Experto"
+                        },
+                        "us": {
+                            "slug": "python-modules-organizing-and-reusing-code-like-an-expert",
+                            "title": "Python Modules: Organizing and Reusing Code like an Expert."
+                        }
+                    }
+                },
+                {
+                    "id": 1328,
+                    "slug": "what-are-third-party-libraries",
+                    "title": "What Are Third-Party Libraries Used for in Python?",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "que-son-las-librerias-de-terceros",
+                            "title": "¿Para qué sirven las librerías de terceros en Python?"
+                        },
+                        "us": {
+                            "slug": "what-are-third-party-libraries",
+                            "title": "What Are Third-Party Libraries Used for in Python?"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 2180,
+                    "slug": "python-modules-tutorial",
+                    "title": "Python Modules Tutorial",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "guia-completa-de-como-organizar-tu-codigo-usando-modulos-de-python",
+                            "title": "Guía Completa de cómo organizar tu código usando módulos de python"
+                        },
+                        "us": {
+                            "slug": "python-modules-tutorial",
+                            "title": "Python Modules Tutorial"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 14,
+            "profiles": [],
+            "assignments": [],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "pandas",
+                    "title": "Pandas"
+                },
+                {
+                    "slug": "numpy",
+                    "title": "Numpy"
+                },
+                {
+                    "slug": "matplotlib",
+                    "title": "matplotlib"
+                },
+                {
+                    "slug": "modules",
+                    "title": "modules"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 15,
+            "label": {
+                "en": "Answering frontend requests with APIs",
+                "es": "Responder solicitudes de frontend con APIs"
+            },
+            "lessons": [
+                {
+                    "id": 49,
+                    "slug": "understanding-rest-apis",
+                    "title": "Understanding REST APIs",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "comprendiendo-rest-apis",
+                            "title": "Entendiendo las REST APIs"
+                        },
+                        "us": {
+                            "slug": "understanding-rest-apis",
+                            "title": "Understanding REST APIs"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [],
+            "homework": "",
+            "position": 15,
+            "profiles": [],
+            "assignments": [],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "REST",
+                    "title": "REST"
+                },
+                {
+                    "slug": "apis",
+                    "title": "APIs"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 16,
+            "label": {
+                "en": "Creating basic Agents integrating LLMs using APIs",
+                "es": "Crear agentes básicos integrando LLMs usando APIs"
+            },
+            "lessons": [
+                {
+                    "id": 1329,
+                    "slug": "how-to-consume-an-api-in-python",
+                    "title": "How to consume an API in Python?",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "como-consumir-una-api-en-python",
+                            "title": "¿Cómo consumir una API en Python?"
+                        },
+                        "us": {
+                            "slug": "how-to-consume-an-api-in-python",
+                            "title": "How to consume an API in Python?"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 1111,
+                    "slug": "python-http-requests-api-tutorial-exercises",
+                    "title": "Learn how to build HTTP requests with Python",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "python-http-requests-api-tutorial-ejercicio",
+                            "title": "Aprende a hacer requests HTTP con Python"
+                        },
+                        "us": {
+                            "slug": "python-http-requests-api-tutorial-exercises",
+                            "title": "Learn how to build HTTP requests with Python"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 16,
+            "profiles": [],
+            "assignments": [],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "apis",
+                    "title": "APIs"
+                },
+                {
+                    "slug": "http-requests",
+                    "title": "http requests"
+                },
+                {
+                    "slug": "flask",
+                    "title": "Flask"
+                },
+                {
+                    "slug": "HTTP",
+                    "title": "HTTP"
+                },
+                {
+                    "slug": "http-request",
+                    "title": "http Request"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 17,
+            "label": {
+                "en": "Storing data from backend",
+                "es": "Almacenar información desde el backend"
+            },
+            "lessons": [
+                {
+                    "id": 1306,
+                    "slug": "how-to-read-a-file-in-python",
+                    "title": "How to read a file in Python?",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "como-leer-un-archivo-en-python",
+                            "title": "¿Cómo leer un archivo en Python?"
+                        },
+                        "us": {
+                            "slug": "how-to-read-a-file-in-python",
+                            "title": "How to read a file in Python?"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [],
+            "homework": "",
+            "position": 17,
+            "profiles": [],
+            "assignments": [],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "programacion-orientada-a-objectos",
+                    "title": "Programacion Orientada a Objectos"
+                },
+                {
+                    "slug": "object-oriented-programming",
+                    "title": "object oriented programming"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 18,
+            "label": {
+                "en": "Managing datasets",
+                "es": "Gestionando datasets"
+            },
+            "lessons": [
+                {
+                    "id": 317,
+                    "slug": "intro-to-numpy",
+                    "title": "Introduction to Numpy",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "introduccion-a-numpy",
+                            "title": "Introduccion a Numpy"
+                        },
+                        "us": {
+                            "slug": "intro-to-numpy",
+                            "title": "Introduction to Numpy"
+                        }
+                    }
+                },
+                {
+                    "id": 319,
+                    "slug": "intro-to-python-pandas",
+                    "title": "Introduction to Python Pandas",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "introduccion-a-pandas-en-python",
+                            "title": "Introduccion a Pandas en Python"
+                        },
+                        "us": {
+                            "slug": "intro-to-python-pandas",
+                            "title": "Introduction to Python Pandas"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [],
+            "homework": "",
+            "position": 18,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": ":warning: Abrir las lecciones en codespaces",
+                "us": ":warning: open the lessons with codespaces"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "numpy",
+                    "title": "Numpy"
+                },
+                {
+                    "slug": "datas-science",
+                    "title": "Data Science"
+                },
+                {
+                    "slug": "machine-learning",
+                    "title": "Machine Learning"
+                },
+                {
+                    "slug": "pandas",
+                    "title": "Pandas"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 19,
+            "label": {
+                "en": "New Module",
+                "es": "New Module",
+                "us": "New Module"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [],
+            "homework": "",
+            "position": 19,
+            "profiles": [],
+            "assignments": [],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        },
+        {
+            "id": 20,
+            "label": {
+                "en": "New Module",
+                "es": "New Module",
+                "us": "New Module"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [],
+            "homework": "",
+            "position": 20,
+            "profiles": [],
+            "assignments": [],
+            "description": {},
+            "key-concepts": [],
+            "technologies": [],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": ""
+        }
+    ],
+    "slug": "ai-engineering-for-devs",
+    "status": "PUBLISHED",
+    "profile": "ai-engineering-for-devs",
+    "version": 2,
+    "academy_author": 47,
+    "duration_in_days": 42,
+    "duration_in_hours": 250,
+    "7:data-pipelines.v2": {
+        "days": [
+            {
+                "assignments": [
+                    {
+                        "status": "DELETED"
+                    },
+                    {
+                        "id": 3685,
+                        "slug": "ai-eng-data-pipeline-design",
+                        "title": "Company's Data Pipeline Design",
+                        "mandatory": true
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3687,
+                        "slug": "ai-eng-data-pipeline-build",
+                        "title": "Implementing a Resilient Data Pipeline",
+                        "mandatory": true
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3693,
+                        "slug": "ai-eng-milestone-data-pipeline-enhancement",
+                        "title": "Milestone 6 — Company's Data Pipeline Enhancement: Subflows and Tests (3/3)",
+                        "mandatory": true
+                    }
+                ]
+            }
+        ]
+    },
+    "11:agentic-workflows.v2": {
+        "days": [
+            {
+                "assignments": [
+                    {
+                        "id": 3843,
+                        "slug": "ai-eng-milestone-agentic-workflows-orchestrate",
+                        "title": "Milestone 9 — Agentic Workflow Generation (Part 1 of 3): RFP Intake & Routing",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-milestone-agentic-workflows-orchestrate-es",
+                            "us": "ai-eng-milestone-agentic-workflows-orchestrate"
+                        }
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3841,
+                        "slug": "ai-eng-milestone-agentic-workflows-evaluate",
+                        "title": "Milestone 9 — Agentic Workflow Generation (Part 2 of 3): RFP Response Generation",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-milestone-agentic-workflows-evaluate-es",
+                            "us": "ai-eng-milestone-agentic-workflows-evaluate"
+                        }
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3839,
+                        "slug": "ai-eng-milestone-agentic-workflows-produce",
+                        "title": "Milestone 9 — Agentic Workflow Generation (Part 3 of 3): Approval & Document Completion",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-milestone-agentic-workflows-produce-es",
+                            "us": "ai-eng-milestone-agentic-workflows-produce"
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "9:models-training-rag.v2": {
+        "days": [
+            {},
+            {},
+            {},
+            {
+                "assignments": [
+                    {
+                        "id": 3773,
+                        "slug": "ai-eng-sales-forecasting-regression",
+                        "title": "Sales Forecasting with a Regression Model",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-sales-forecasting-regression-es",
+                            "us": "ai-eng-sales-forecasting-regression"
+                        }
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3778,
+                        "slug": "ai-eng-evaluating-regression-model",
+                        "title": "Evaluating a Regression Model",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-evaluating-regression-model-es",
+                            "us": "ai-eng-evaluating-regression-model"
+                        }
+                    }
+                ]
+            },
+            {},
+            {},
+            {
+                "assignments": [
+                    {
+                        "id": 3784,
+                        "slug": "ai-eng-milestone-rag-knowledge-base",
+                        "title": "Milestone 7 — RAG & Knowledge Base",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-milestone-rag-knowledge-base-es",
+                            "us": "ai-eng-milestone-rag-knowledge-base"
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "10:agentic-engineering.v2": {
+        "days": [
+            {
+                "assignments": [
+                    {
+                        "id": 3796,
+                        "slug": "ai-eng-langgraph-agent-base",
+                        "title": "Support Agent with LangGraph — Part 1 of 2: Migration and Agent Flow",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-langgraph-agent-base-es",
+                            "us": "ai-eng-langgraph-agent-base"
+                        }
+                    },
+                    {
+                        "id": 3798,
+                        "slug": "ai-eng-langgraph-agent-tools",
+                        "title": "Support Agent with LangGraph — Part 2 of 2: Tools Outside the RAG",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-langgraph-agent-tools-es",
+                            "us": "ai-eng-langgraph-agent-tools"
+                        }
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3832,
+                        "slug": "ai-eng-mcp-company-tools",
+                        "title": "MCP Server: Connecting Your Agent to the Company's Tools",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-mcp-company-tools-es",
+                            "us": "ai-eng-mcp-company-tools"
+                        }
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3834,
+                        "slug": "ai-eng-agent-harness",
+                        "title": "Securing Agents: Harness and Guardrails",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-agent-harness-es",
+                            "us": "ai-eng-agent-harness"
+                        }
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3836,
+                        "slug": "ai-eng-milestone-agentic-engineering",
+                        "title": "Milestone 8 — Agent Memory and Self-Improvement",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-milestone-agentic-engineering-es",
+                            "us": "ai-eng-milestone-agentic-engineering"
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "6:application-telemetry.v2": {
+        "days": [
+            {
+                "assignments": [
+                    {
+                        "id": 3666,
+                        "slug": "ai-eng-telemetry-plan",
+                        "title": "Company's Telemetry plan design",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-plan-de-telemetria",
+                            "us": "ai-eng-telemetry-plan"
+                        }
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3668,
+                        "slug": "ai-eng-telemetry-capture",
+                        "title": "Telemetry – Frontend capture",
+                        "mandatory": true
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3670,
+                        "slug": "ai-eng-telemetry-storage",
+                        "title": "Company's Telemetry – Storage",
+                        "mandatory": true
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3672,
+                        "slug": "ai-eng-telemetry-report",
+                        "title": "Company's Telemetry – Report",
+                        "mandatory": true
+                    }
+                ]
+            }
+        ]
+    },
+    "0:intro-to-4geeks-method.v2": {
+        "days": [
+            {
+                "student_instructions": {
+                    "es": "Si esta es tu primera vez en 4geeks, en este módulo aprenderás más sobre cómo funciona el proceso de aprendizaje de 4Geeks y las herramientas que debes usar.\n\nIMPORTANTE: Para tu primer día de clases debes preparar el módulo que sigue a este.",
+                    "us": "If this is your first time at 4Geeks, in this module you will learn more about how the 4Geeks' learning process works and the tools you must use.\n\nIMPORTANT: For your first day of class, you must prepare the module that follows this one."
+                },
+                "extended_instructions": {
+                    "es": "Salta este módulo. Sólo verifica en clases que no hay dudas respecto al método 4Geeks y sus herramientas.",
+                    "us": "Skip this module. Just make sure in class that there are no questions about the 4Geeks method and its tools."
+                }
+            }
+        ]
+    },
+    "13:secure-ai-applications.v2": {
+        "days": [
+            {
+                "assignments": [
+                    {
+                        "id": 3909,
+                        "slug": "ai-eng-cybersecurity-vulnerabilities",
+                        "title": "Web Vulnerability Audit and Remediation (OWASP Top 10)",
+                        "mandatory": true
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3907,
+                        "slug": "ai-eng-cybersecurity-practices",
+                        "title": "Secure Practices for AI Integration in Systems",
+                        "mandatory": true
+                    }
+                ]
+            }
+        ]
+    },
+    "12:real-time-communication.v2": {
+        "days": [
+            {
+                "assignments": [
+                    {
+                        "id": 3903,
+                        "slug": "ai-eng-milestone-real-time-notification",
+                        "title": "Milestone 10 — Real-Time Systems: SSE Notifications",
+                        "mandatory": true
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3905,
+                        "slug": "ai-eng-milestone-real-time-communication",
+                        "title": "Milestone 10 — Real-Time Systems: WebSocket Chat Streaming",
+                        "mandatory": true
+                    }
+                ]
+            }
+        ]
+    },
+    "5:architecture-optimization.v2": {
+        "days": [
+            {
+                "assignments": [
+                    {
+                        "id": 3645,
+                        "slug": "ai-eng-performance-web-vitals",
+                        "title": "Frontend Performance Audit",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-performance-web-vitals-es",
+                            "us": "ai-eng-performance-web-vitals"
+                        }
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3652,
+                        "slug": "ai-eng-backend-serialization",
+                        "title": "Backend Serialization Audit",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-backend-serialization-es",
+                            "us": "ai-eng-backend-serialization"
+                        }
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "id": 3654,
+                        "slug": "ai-eng-application-caching",
+                        "title": "Performance Optimisation: Caching",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-application-caching-es",
+                            "us": "ai-eng-application-caching"
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "1:working-with-ai-coding-agents.v3": {
+        "days": [
+            {
+                "assignments": [
+                    {
+                        "id": 3373,
+                        "slug": "ai-eng-milestone-choose-company",
+                        "title": "Milestone — Choose Your Company",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-milestone-choose-company-es",
+                            "us": "ai-eng-milestone-choose-company"
+                        }
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {},
+                    {
+                        "id": 3937,
+                        "slug": "ai-eng-incident-manager-for-devs",
+                        "title": "Operations Backoffice – Incident Manager",
+                        "mandatory": true
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "status": "DELETED"
+                    },
+                    {
+                        "id": 3935,
+                        "slug": "ai-eng-inventory-manager-for-devs",
+                        "title": "Operations Backoffice – Inventory Manager",
+                        "mandatory": true
+                    }
+                ]
+            },
+            {
+                "assignments": [
+                    {
+                        "status": "DELETED"
+                    },
+                    {
+                        "id": 3458,
+                        "slug": "ai-eng-milestone-ai-driven-engineering",
+                        "title": "Milestone — AI-driven Engineering",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-ingenieria-impulsada-por-ia",
+                            "us": "ai-eng-milestone-ai-driven-engineering"
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "2:personal-assistants-with-openclaw.v2": {
+        "days": []
+    },
+    "4:container-applications-with-docker.v2": {
+        "days": [
+            {
+                "assignments": [
+                    {
+                        "status": "DELETED"
+                    },
+                    {
+                        "id": 3625,
+                        "slug": "ai-eng-company-monorepo-container",
+                        "title": "Company Monorepo Containerization",
+                        "mandatory": true
+                    }
+                ]
+            }
+        ]
+    },
+    "8:asynchronous-processing-and-offloading.v2": {
+        "days": [
+            {
+                "assignments": [
+                    {
+                        "id": 3720,
+                        "slug": "ai-eng-cronjobs",
+                        "title": "Background Processes",
+                        "mandatory": true,
+                        "translations": {
+                            "es": "ai-eng-cronjobs-es",
+                            "us": "ai-eng-cronjobs"
+                        }
+                    }
+                ]
+            },
+            {},
+            {
+                "assignments": [
+                    {
+                        "id": 3726,
+                        "slug": "ai-eng-message-queue",
+                        "title": "Message Queues and Async Tasks",
+                        "mandatory": true
+                    }
+                ]
+            }
+        ]
+    },
+    "3:advanced-personal-assistants-with-openclaw.v2": {
+        "days": [
+            {},
+            {},
+            {
+                "replits": [
+                    {
+                        "status": "DELETED"
+                    },
+                    {
+                        "status": "DELETED"
+                    },
+                    {
+                        "status": "DELETED"
+                    }
+                ],
+                "assignments": [
+                    {
+                        "status": "DELETED"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,224 @@
+# How the simulated grader corrects this package's open questions (a stand-in for Rigobot, which grades
+# them in 4Geeks). Keyed by step, then question number. Server-only, like the answer key: none of this
+# leaves the server except the feedback it produces.
+#
+# Each question:
+#   ideas     what a passing answer shows. An idea is met when the answer contains any of its terms
+#             (lowercase, accents ignored; a term matches the start of a word, "x$" a whole word, and a
+#             term with spaces matches as written), or `repeat` terms at least `n` times. The terms are in
+#             English and Spanish: a learner may answer in either.
+#             label  what the learner did well, for "Good: …"
+#             hint   where to look when it's missing; it guides, it never gives the answer
+#             optional  not needed to pass; when missing, it becomes "To round it off: <hint>"
+#   min_words the shortest real answer (8 when absent)
+#   pass      the feedback when there are no ideas to check
+#   sample    a passing answer, in the learner's voice: seeds the demo and the tests
+
+01.0-what-is-programming:
+  - n: 1
+    ideas:
+      - label: you explained that programming is giving instructions to a machine
+        any: [instruc, orden, indicac, comand, "paso a paso", "decirle", "le dices", instruct, command, order, "step by step", "tell a", "tell the", telling]
+        hint: What do you give the computer when you program?
+      - label: why precision matters
+        any: [precis, exact, ambig, literal, "al pie de la letra", adivin, "solo hace", "lo que le dices", malentend, confund, vag, guess, misunderst, specific, unclear, confus, "only does", "what you tell", "what you say"]
+        hint: Think about what happens if the instruction is vague. Can the machine guess what you meant?
+    sample: >-
+      Programming is giving a computer instructions, step by step. Precision matters because the machine
+      does exactly what you tell it: it doesn't guess what you meant, and a vague instruction ends in an
+      error.
+
+01.1-craft-your-first-instruction:
+  - n: 1
+    min_words: 2
+    ideas: []
+    pass: Good, it is a short instruction without details. In the next question you will make it precise.
+    sample: Make a sandwich.
+  - n: 2
+    min_words: 4
+    ideas:
+      - label: you added measurable details
+        any: ["#num", minut, gramo, " ml", litro, cucharad, taza, rebanad, hora, grado, "%", "por ciento", gram, cup, spoon, slice, liter, hour, degree, percent]
+        hint: How much, how many or for how long? A machine needs quantities, not "a bit".
+      - label: you said where or when
+        any: ["en la ", "en el ", "antes de", "despues de", "durante", "a las ", cocina, sala, dormitorio, "in the ", "on the ", "at the ", before, after, during, until]
+        hint: saying where or when makes it even clearer.
+        optional: true
+    sample: Make a turkey sandwich with 2 slices of bread, 3 of turkey and a lettuce leaf, in the kitchen, before 13:00.
+
+02-what-is-pseudocode:
+  - n: 1
+    ideas:
+      - label: you explained that it is written in simple words
+        any: [simple, sencill, cotidian, "palabras normales", "lenguaje normal", "lenguaje natural", "espanol", "sin codigo", "no es codigo", "cualquiera", plain, everyday, "normal words", "own words", "natural language", "human language", english, "without code", "not code", "not real code", anyone]
+        hint: What kind of language is pseudocode written in? Do you need to know how to program to read it?
+      - label: that the steps go in order
+        any: [orden, secuencia, "uno por uno", "uno detras", "paso por paso", "paso a paso", primero, "despues", "luego", order, sequence, "one by one", "one after", "step by step", first, then$, next$]
+        hint: What is the difference between a list of loose ideas and a recipe?
+      - label: that it is useful for planning
+        any: [planific, "plan", organiz, "antes de programar", "antes de escribir", organi, "before coding", "before programming", "before writing"]
+        hint: saying what it is for (before writing code) rounds it off.
+        optional: true
+    sample: >-
+      Pseudocode is writing the steps of a task in simple words, one after another and in order, like a
+      recipe. Unlike noting down loose ideas, each step follows the previous one, and it helps to plan
+      before programming.
+
+02.1-design-a-simple-plan-with-pseudocode:
+  - n: 1
+    min_words: 4
+    ideas:
+      - label: you started with START
+        any: [start$, inicio$, comienzo$]
+        hint: Which word does a pseudocode plan start with?
+      - label: you finished with END
+        any: [end$, fin$]
+        hint: And which one does it end with?
+      - label: each step has an action word
+        any: []
+        repeat:
+          any: [get$, move$, put$, add$, take$, pour$, give$, open$, wait$, pick$, tomar, poner, mover, agregar, servir, abrir, llenar, buscar, hervir, calentar, dar$, esperar, coger, fill$, boil$, heat$, turn$, place$, stir$, grab$, bring$, wash$, cut$, make$, close$]
+          n: 2
+        hint: Start each step with an action verb (GET, PUT, MOVE…), like an order.
+    sample: "START\n  GET a cup\n  PUT the tea bag in the cup\n  ADD hot water\n  WAIT 3 minutes\nEND"
+
+02.2-help-the-robot-find-its-way:
+  - n: 1
+    min_words: 3
+    ideas:
+      - label: you started with START
+        any: [start$, inicio$, comienzo$]
+        hint: Which word does a pseudocode plan start with?
+      - label: you finished with END
+        any: [end$, fin$]
+        hint: And which one does it end with?
+      - label: the robot reaches the square
+        any: ["right 4", "derecha 4", "4 pasos", "4 veces", "4 steps", "4 times", "cuatro", "four"]
+        repeat:
+          any: [right$, derecha$]
+          n: 4
+        hint: Count the squares up to the mark. How many times does the robot have to move?
+    sample: "START\n  MOVE right\n  MOVE right\n  MOVE right\n  MOVE right\nEND"
+  - n: 2
+    min_words: 3
+    ideas:
+      - label: you started with START
+        any: [start$, inicio$, comienzo$]
+        hint: Which word does a pseudocode plan start with?
+      - label: you finished with END
+        any: [end$, fin$]
+        hint: And which one does it end with?
+      - label: you moved right as far as needed
+        any: ["right 4", "derecha 4", "4 pasos", "4 veces", "4 steps", "4 times", "cuatro", "four"]
+        repeat:
+          any: [right$, derecha$]
+          n: 4
+        hint: First, how many squares are there to the right?
+      - label: you moved down to the mark
+        any: ["down 2", "abajo 2", "2 pasos abajo", "2 veces", "2 steps", "2 times", "dos", "two"]
+        repeat:
+          any: [down$, abajo$]
+          n: 2
+        hint: After going right, how many squares does it have to go down?
+    sample: "START\n  MOVE right 4 steps\n  MOVE down 2 steps\nEND"
+
+03.1-name-your-first-storage-box:
+  - n: 1
+    ideas:
+      - label: you explained that the name has to say what it holds
+        any: [descript, describ, "que guarda", "que contiene", "que hay", significad, "se entienda", entender, "dice que", "claro que", "what it holds", "what it stores", "what it contains", "what is inside", "what s inside", meaning, understand, "tells you", "says what"]
+        hint: Imagine reading your code in a month. What does a name like "x" tell you?
+      - label: you mentioned rules for writing it
+        any: [espacio, "guion bajo", "_", reservad, minuscul, "sin tilde", "sin acento", "con un numero", "no empie", space, underscore, reserved, lowercase, accent, "with a number"]
+        hint: mentioning a rule (spaces, reserved words) completes it.
+        optional: true
+    sample: >-
+      A good name says what the variable holds, like shipping_price instead of x, so that the code is easy to
+      understand. I write it without spaces, with an underscore, and I avoid the language's reserved words.
+
+04.1-classify-items-by-type:
+  - n: 1
+    ideas:
+      - label: you explained that this way the computer knows what to do with each piece of data
+        any: [operac, "que hacer", "que puede hacer", tratar, proces, calcul, cuenta, sumar, manej, "como usar", "como usarlo", entiend, error, fall, confund, incorrect, operat, "what to do", "what it can do", process, treat, math, adding, handl, "how to use", understand, mistake, wrong, correct]
+        hint: What can the computer do with a number that it can't do with a text?
+      - label: you gave an example
+        any: ["por ejemplo", ejemplo, "como cuando", "como un", "como una", example, "for instance", "such as", "like when", "like a"]
+        hint: an example from your day makes it clearer.
+        optional: true
+    sample: >-
+      Because that way the computer knows what it can do with each piece of data: it can do math with numbers
+      and not with text. For example, if I add a shipment ID that is really text, I get an error.
+
+05.1-plan-a-choice-path:
+  - n: 1
+    ideas:
+      - label: you explained that the conditions are checked in order
+        any: [orden, primero, primera, "una por una", secuencia, siguiente, "despues", luego, "si no se cumple", "si la primera no", order, first, "one by one", sequence, next, then$, "if not"]
+        hint: When the first condition isn't met, what happens with the next one?
+      - label: that ELSE covers everything else
+        any: [ningun, "por defecto", resto, "los demas", "lo demas", "si nada", "cualquier otro", "otro caso", "todos los otros", "en otro caso", none, default, rest$, "else handle", "all possible", "everything else", "anything else", "all other", otherwise, "if nothing"]
+        hint: What does ELSE do when none of the earlier ones was met?
+      - label: that this way the program chooses a single action
+        any: [decid, elig, "una accion", "un camino", "que hacer", rama, choos, pick, "one action", "one path", "what to do", branch]
+        hint: saying what the program gains (choosing a single action) rounds it off.
+        optional: true
+    sample: >-
+      IF checks the first condition; if it isn't met, ELSE IF tries the next one, in order. If none is met,
+      ELSE is the default action. That way the program chooses a single path depending on what happens.
+
+05.2-test-your-decision-plan:
+  - n: 1
+    ideas:
+      - label: you used IF
+        any: [if$, si$]
+        hint: Your plan needs a first condition with IF.
+      - label: you added ELSE IF
+        any: ["else if", "sino si", "si no si", "elif"]
+        hint: A second condition with ELSE IF.
+      - label: you closed with ELSE
+        any: [else$, sino$, "en otro caso", "en cualquier otro caso"]
+        hint: The default action, with ELSE.
+      - label: you covered the cold
+        any: [frio, cold, menor, "menos de", "bajo cero", grados, "less than", below, freez, degree]
+        hint: What do you wear if it's cold?
+      - label: you covered the sudden drop
+        any: [golpe, "baja de", "cae", drop, repent, "de pronto", "de repente", brusc, sudden, unexpected]
+        hint: What if the temperature drops suddenly?
+      - label: you covered the missing information
+        any: [falta, "no hay", "sin dato", "sin el dato", missing, desconoc, "no se sabe", vacio, "no tengo el dato", "por las dudas", unavailable, unknown, "no data", "not available", "no information", "just in case", "to be safe"]
+        hint: What do you do if you don't have the temperature?
+    sample: "IF the temperature is below 12 degrees THEN\n  wear a coat\nELSE IF the temperature drops suddenly THEN\n  take an extra jacket\nELSE\n  if the temperature is missing, take a jacket just in case\nEND IF"
+
+07.0-check-your-basics:
+  - n: 1
+    ideas:
+      - label: you explained that a variable stores information
+        any: [guard, almacen, contien, "tiene un valor", valor, dato, informac, caja, stor, hold, contain, keep, save, value, data, inform, box]
+        hint: What does a variable do with information? Think of a box.
+      - label: you said it has a name to find it by
+        any: [nombre, etiquet, "se llama", rotul, name, label, called]
+        hint: saying that it has a name to find it by completes it.
+        optional: true
+    sample: A variable is like a box with a label where you store information to use later, and you find it by its name.
+  - n: 2
+    ideas:
+      - label: you explained that the program decides based on a condition
+        any: [decid, elig, segun, condic, dependiendo, "depende", "si se cumple", "que hacer", choos, condition, depend, "what to do", "based on"]
+        hint: What does the program do with the condition? Does it always do the same?
+      - label: you gave an example
+        any: ["por ejemplo", ejemplo, "como cuando", "imagina", "si llueve", "si hace", "si el ", "si la ", "if ", example, "for instance", "such as", "like when"]
+        hint: The question asks for an example. Think of a decision in your day.
+    sample: >-
+      Conditionals make the program decide what to do based on a condition. For example: if it rains, I take
+      an umbrella; if not, I go out without it.
+  - n: 3
+    ideas:
+      - label: you explained that a loop repeats actions
+        any: [repit, repet, "otra vez", "varias veces", "muchas veces", "una y otra", "una vez por", "cada uno", "cada una", repeat, again, "many times", "several times", "multiple times", "over and over", "once per", "once for"]
+        hint: What does a loop do with an action? Think of something you do many times.
+      - label: you said until when it repeats
+        any: ["hasta que", mientras, "hasta", "cuantas veces", "un numero de veces", until, while$, "as long as", "how many times", "number of times"]
+        hint: saying until when it repeats completes it.
+        optional: true
+    sample: A loop is for repeating an action several times without writing it again, until a condition is met.

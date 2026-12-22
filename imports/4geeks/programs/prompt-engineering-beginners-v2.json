@@ -1,0 +1,365 @@
+{
+    "days": [
+        {
+            "id": 1,
+            "label": {
+                "en": "Intro to Prompt Engineering",
+                "es": "Introducción a la creación de prompts"
+            },
+            "lessons": [
+                {
+                    "id": 2767,
+                    "slug": "prompt-engineering-overview",
+                    "title": "Overview: What to Expect in This Course",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "vista-a-ingenieria-de-prompts",
+                            "title": "Vista General: Qué Esperar en Este Curso"
+                        },
+                        "us": {
+                            "slug": "prompt-engineering-overview",
+                            "title": "Overview: What to Expect in This Course"
+                        }
+                    }
+                },
+                {
+                    "id": 2769,
+                    "slug": "applied-ai-concepts",
+                    "title": "Applied AI concepts",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "concepts-de-ia-aplicada",
+                            "title": "¿Qué es la IA aplicada?"
+                        },
+                        "us": {
+                            "slug": "applied-ai-concepts",
+                            "title": "Applied AI concepts"
+                        }
+                    }
+                },
+                {
+                    "id": 1562,
+                    "slug": "artificial-intelligence-in-simple-terms",
+                    "title": "Artificial Intelligence in Simple Terms",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "que-es-la-inteligencia-artificial-generativa",
+                            "title": "Inteligencia Artificial en Términos Simples"
+                        },
+                        "us": {
+                            "slug": "artificial-intelligence-in-simple-terms",
+                            "title": "🤖 Artificial Intelligence in Simple Terms"
+                        }
+                    }
+                },
+                {
+                    "id": 2771,
+                    "slug": "types-of-ai-models",
+                    "title": "Types of AI Models",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "tipos-de-modelos-de-ia",
+                            "title": "Tipos de Modelos de IA"
+                        },
+                        "us": {
+                            "slug": "types-of-ai-models",
+                            "title": "Types of AI Models"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 2765,
+                    "slug": "ai-concepts-an-exploration-inside-ai",
+                    "title": "AI Concepts: An Exploration Inside AI",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "conceptos-de-ia-una-exploracion-dentro-de-la-ia",
+                            "title": "Conceptos de IA: Una exploración dentro de la IA"
+                        },
+                        "us": {
+                            "slug": "ai-concepts-an-exploration-inside-ai",
+                            "title": "AI Concepts: An Exploration Inside AI"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 1,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Durante este módulo profundizaremos en los conceptos básicos relacionados con la IA, con un enfoque especial en la IA Generativa. Comprenderemos la extensión del curso, las tecnologías que utilizaremos durante el mismo y más.",
+                "us": "During this module we will delve into the basic concepts related to AI, with special focus in Generative AI. We will understand the course extension, which technologies we'll be using during the course and more."
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "prompt-engineering",
+                    "title": "prompt engineering"
+                },
+                {
+                    "slug": "ai",
+                    "title": "AI"
+                },
+                {
+                    "slug": "course-overview",
+                    "title": "Course Overview"
+                },
+                {
+                    "slug": "ingenieria-de-prompts",
+                    "title": "ingenieria-de-prompts"
+                },
+                {
+                    "slug": "ia",
+                    "title": "IA"
+                },
+                {
+                    "slug": "vista-general-del-curso",
+                    "title": "Vista General del Curso"
+                },
+                {
+                    "slug": "generative-ai",
+                    "title": "Generative AI"
+                },
+                {
+                    "slug": "ai-models",
+                    "title": "ai-models"
+                },
+                {
+                    "slug": "neural-networks",
+                    "title": "neural-networks"
+                },
+                {
+                    "slug": "inteligencia-artificial-generativa",
+                    "title": "Inteligencia Artificial Generativa"
+                },
+                {
+                    "slug": "artificial-inteligence",
+                    "title": "Artificial Intelligence"
+                },
+                {
+                    "slug": "ai-types",
+                    "title": "AI Types"
+                },
+                {
+                    "slug": "modelos-de-ia",
+                    "title": "Modelos de IA"
+                },
+                {
+                    "slug": "tipos-de-ia",
+                    "title": "Tipos de IA"
+                },
+                {
+                    "slug": "machine-learning",
+                    "title": "Machine Learning"
+                },
+                {
+                    "slug": "artificial-intelligence",
+                    "title": "artificial intelligence"
+                },
+                {
+                    "slug": "ethics-in-ai",
+                    "title": "Ethics in AI"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": "During this module we will delve into the basic concepts related to AI, with special focus in Generative AI, different types of models, prompts, etc. \n"
+        },
+        {
+            "id": 2,
+            "label": {
+                "es": "Prompteo",
+                "us": "Prompting"
+            },
+            "lessons": [
+                {
+                    "id": 2775,
+                    "slug": "introduction-to-prompting",
+                    "title": "Introduction to Prompt Engineering: What to Expect",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "que-esperar-de-la-ingenieria-de-prompts",
+                            "title": "Introducción a la Ingeniería de Prompts: Qué Esperar"
+                        },
+                        "us": {
+                            "slug": "introduction-to-prompting",
+                            "title": "Introduction to Prompt Engineering: What to Expect"
+                        }
+                    }
+                },
+                {
+                    "id": 2777,
+                    "slug": "why-prompting-matters",
+                    "title": "Why Prompting Matters?",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "por-que-importa-la-ingeniera-de-prompts",
+                            "title": "¿Por Qué Importan los Prompts?"
+                        },
+                        "us": {
+                            "slug": "why-prompting-matters",
+                            "title": "Why Prompting Matters?"
+                        }
+                    }
+                },
+                {
+                    "id": 2779,
+                    "slug": "what-is-a-prompt-in-ai",
+                    "title": "What is a Prompt?",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "que-es-un-prompt-en-ia",
+                            "title": "¿Qué es un Prompt?"
+                        },
+                        "us": {
+                            "slug": "what-is-a-prompt-in-ai",
+                            "title": "What is a Prompt?"
+                        }
+                    }
+                },
+                {
+                    "id": 2088,
+                    "slug": "effective-prompts-guide",
+                    "title": "Effective Prompts Guide",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "guia-para-prompts-efectivos",
+                            "title": "guia para prompts efectivos"
+                        },
+                        "us": {
+                            "slug": "effective-prompts-guide",
+                            "title": "Effective Prompts Guide"
+                        }
+                    }
+                },
+                {
+                    "id": 2092,
+                    "slug": "large-language-models",
+                    "title": "Large Language Models",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "modelos-grandes-de-lenguage",
+                            "title": "Modelos Grandes de Lenguage"
+                        },
+                        "us": {
+                            "slug": "large-language-models",
+                            "title": "Large Language Models"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 2773,
+                    "slug": "practical-prompt-engineering-mastery",
+                    "title": "Practical Prompt Engineering Mastery",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "dominio-practico-de-la-ingenieria-de-prompts",
+                            "title": "Dominio Práctico de la Ingeniería de Prompts"
+                        },
+                        "us": {
+                            "slug": "practical-prompt-engineering-mastery",
+                            "title": "Practical Prompt Engineering Mastery"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 2,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Durante este módulo vamos a aprender cómo hacer prompts que consigan hacer que una IA haga lo que queramos, algunas herramientas de generación de texto populares, y cómo empezar a automatizar flujos de trabajo sin ser un programador.",
+                "us": "During this module, we will learn how to craft prompts that make an AI do what we want, explore some popular text generation tools, and discover how to start automating workflows without being a programmer."
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "prompt-engineering",
+                    "title": "prompt engineering"
+                },
+                {
+                    "slug": "llms",
+                    "title": "LLMs"
+                },
+                {
+                    "slug": "course-overview",
+                    "title": "Course Overview"
+                },
+                {
+                    "slug": "ai-communication",
+                    "title": "AI Communication"
+                },
+                {
+                    "slug": "ingenieria-de-prompts",
+                    "title": "ingenieria-de-prompts"
+                },
+                {
+                    "slug": "vista-general-del-curso",
+                    "title": "Vista General del Curso"
+                },
+                {
+                    "slug": "comunicacion-con-ia",
+                    "title": "Comunicación con IA"
+                },
+                {
+                    "slug": "prompts",
+                    "title": "Prompts"
+                },
+                {
+                    "slug": "generative-ai",
+                    "title": "Generative AI"
+                },
+                {
+                    "slug": "inteligencia-artificial-generativa",
+                    "title": "Inteligencia Artificial Generativa"
+                },
+                {
+                    "slug": "artificial-intelligence",
+                    "title": "artificial intelligence"
+                },
+                {
+                    "slug": "prompting",
+                    "title": "Prompting"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": "Prompting and text Generation"
+        }
+    ],
+    "slug": "prompt-engineering-beginners",
+    "status": "PUBLISHED",
+    "profile": "prompt-engineering-beginners",
+    "version": 2,
+    "academy_author": 47,
+    "duration_in_days": 2,
+    "grading_strategy": {
+        "completion": {
+            "type": "PARTIAL_COMPLETION",
+            "requirements": {
+                "EXERCISE": {
+                    "min_percent": 100
+                }
+            }
+        }
+    },
+    "duration_in_hours": 12
+}

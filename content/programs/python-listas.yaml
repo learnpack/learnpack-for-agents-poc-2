@@ -1,0 +1,264 @@
+# A real 4Geeks package (python-lists-exercises, commit 5f45984), imported so search has real volume.
+slug: python-listas
+title: "Lists and loops in Python"
+summary: "Loop over, filter and transform lists in Python."
+kind: course
+conversation_language: en
+pass_ratio: 0.8
+
+modules:
+  - slug: parte-1
+    title: Part 1
+    summary: "From «Welcome to lists in Python» to «Loop over a list»."
+    units:
+      - slug: bienvenida-a-las-listas-en-python
+        title: "Welcome to lists in Python"
+        ref: { package: python-lists-exercises, step: 00-welcome }
+        minutes: 3
+        objectives: []
+      - slug: hola-mundo
+        title: "Hello world"
+        ref: { package: python-lists-exercises, step: 01-hello-world, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: acceder-y-obtener-elementos
+        title: "Access and retrieve items"
+        ref: { package: python-lists-exercises, step: 01.1-Access-and-Retrieve, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: obtener-elementos
+        title: "Retrieve items"
+        ref: { package: python-lists-exercises, step: 01.2-Retrieve-items, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: imprimir-el-ultimo
+        title: "Print the last one"
+        ref: { package: python-lists-exercises, step: 01.3-Print-the-last-one, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: contar-del-1-al-17
+        title: "Count from 1 to 17"
+        ref: { package: python-lists-exercises, step: 01.4-loop-seventeen, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: agregar-elementos-a-la-lista
+        title: "Add items to the list"
+        ref: { package: python-lists-exercises, step: 01.5-Add-item-to-list, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: recorrer-una-lista
+        title: "Loop over a list"
+        ref: { package: python-lists-exercises, step: 02-Loop-list, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-2
+    title: Part 2
+    summary: "From «Loop from the end» to «Count by type»."
+    units:
+      - slug: recorrer-desde-el-final
+        title: "Loop from the end"
+        ref: { package: python-lists-exercises, step: 02.1-Loop-from-the-top, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: recorrer-de-dos-en-dos
+        title: "Loop two by two"
+        ref: { package: python-lists-exercises, step: 02.2-Loop-adding-two, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: recorrer-desde-la-mitad-hasta-el-final
+        title: "Loop from the middle to the end"
+        ref: { package: python-lists-exercises, step: 02.3-loop-from-the-half-to-the-end, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: un-ultimo-recorrido
+        title: "One last loop"
+        ref: { package: python-lists-exercises, step: 02.4-One_last_looping, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: donde-esta-wally
+        title: "Where's Wally?"
+        ref: { package: python-lists-exercises, step: 02.5-Finding_wally, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: invertir-una-lista
+        title: "Flip a list"
+        ref: { package: python-lists-exercises, step: 03-flip_list, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: una-lista-mixta
+        title: "A mixed list"
+        ref: { package: python-lists-exercises, step: 04-mixed_list, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: contar-por-tipo
+        title: "Count by type"
+        ref: { package: python-lists-exercises, step: 04.1-count_on, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-3
+    title: Part 3
+    summary: "From «Sum all the items» to «Divide and conquer»."
+    units:
+      - slug: sumar-todos-los-elementos
+        title: "Sum all the items"
+        ref: { package: python-lists-exercises, step: 05-Sum_all_items, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: sumar-los-impares
+        title: "Sum the odd numbers"
+        ref: { package: python-lists-exercises, step: 05.1-sum_odd_items, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: imprimir-segun-una-condicion
+        title: "Print by condition"
+        ref: { package: python-lists-exercises, step: 06-Print_by_condition, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: todo-es-genial
+        title: "Everything is awesome"
+        ref: { package: python-lists-exercises, step: 06.1-Everything_is_awesome, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: un-do-while-en-python
+        title: "A do...while in Python"
+        ref: { package: python-lists-exercises, step: 07-Do_while, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: borrar-un-elemento
+        title: "Delete an item"
+        ref: { package: python-lists-exercises, step: 08-Delete_element, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: unir-listas
+        title: "Merge lists"
+        ref: { package: python-lists-exercises, step: 08.1-Merge_list, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: divide-y-venceras
+        title: "Divide and conquer"
+        ref: { package: python-lists-exercises, step: 08.2-Divide_and_conquer, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-4
+    title: Part 4
+    summary: "From «The largest integer in a list» to «map with a function in a variable»."
+    units:
+      - slug: el-entero-mas-grande-de-una-lista
+        title: "The largest integer in a list"
+        ref: { package: python-lists-exercises, step: 09-Max_integer_from_list, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: el-entero-mas-chico
+        title: "The smallest integer"
+        ref: { package: python-lists-exercises, step: 09.1-For_loop_min_value, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: calcular-el-promedio
+        title: "Find the average"
+        ref: { package: python-lists-exercises, step: 10-Find_avg, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: y-uno-y-dos-y-tres
+        title: "And one, and two, and three"
+        ref: { package: python-lists-exercises, step: 10.1-And_One_and_a_Two_and_a_Three, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: listas-anidadas
+        title: "Nested lists"
+        ref: { package: python-lists-exercises, step: 11-Nested_list, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: transformar-una-lista-con-map
+        title: "Transform a list with map"
+        ref: { package: python-lists-exercises, step: 12-Map_a_list, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: mas-map
+        title: "More map"
+        ref: { package: python-lists-exercises, step: 12.1-more_mapping, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: map-con-una-funcion-en-una-variable
+        title: "map with a function in a variable"
+        ref: { package: python-lists-exercises, step: 12.2-Map_function_inside_variable, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-5
+    title: Part 5
+    summary: "From «map and data types» to «Filter a list of strings»."
+    units:
+      - slug: map-y-tipos-de-datos
+        title: "map and data types"
+        ref: { package: python-lists-exercises, step: 12.3-Map_data_types, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: map-sobre-una-lista-de-diccionarios
+        title: "map over a list of dictionaries"
+        ref: { package: python-lists-exercises, step: 12.4-Map_list_of_objects, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: si-y-no
+        title: "Yes and no"
+        ref: { package: python-lists-exercises, step: 12.5-Yes_and_no, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: transformers
+        title: "Transformers"
+        ref: { package: python-lists-exercises, step: 12.6-Transformers, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: filtrar-una-lista
+        title: "Filter a list"
+        ref: { package: python-lists-exercises, step: 13-Filter_list, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: filtrar-con-una-condicion
+        title: "Filter with a condition"
+        ref: { package: python-lists-exercises, step: 13.1-Filter_and_list, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: filtrar-las-tareas-hechas
+        title: "Filter the done tasks"
+        ref: { package: python-lists-exercises, step: 13.2-filter_done_tasks, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: filtrar-una-lista-de-strings
+        title: "Filter a list of strings"
+        ref: { package: python-lists-exercises, step: 13.3-Filter_list_strings, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-6
+    title: Part 6
+    summary: "From «Build HTML with filter and map» to «Techno beat»."
+    achievement: { slug: python-listas-completo, title: "Lists and loops in Python", icon: "🔁" }
+    units:
+      - slug: armar-html-con-filter-y-map
+        title: "Build HTML with filter and map"
+        ref: { package: python-lists-exercises, step: 13.4-Making_HTML_with_filter_and_maP, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: recorrer-un-diccionario
+        title: "Loop over a dictionary"
+        ref: { package: python-lists-exercises, step: 14-Loop-dictionary, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: contador-de-letras
+        title: "Letter counter"
+        ref: { package: python-lists-exercises, step: 14.1-letter_counter, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: construir-una-matriz
+        title: "Build a matrix"
+        ref: { package: python-lists-exercises, step: 15.1-Matrix_Builder, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: el-estacionamiento
+        title: "The parking lot"
+        ref: { package: python-lists-exercises, step: 15.2-Parking_lot_check, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: ritmo-techno
+        title: "Techno beat"
+        ref: { package: python-lists-exercises, step: 16-Techno_beat, kind: ide }
+        minutes: 8
+        objectives: []

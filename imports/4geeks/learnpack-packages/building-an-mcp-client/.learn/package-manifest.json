@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T04:01:00.105Z",
+  "publishedAt": null,
+  "slug": "building-an-mcp-client",
+  "title": {
+    "en": "Building an MCP Client",
+    "es": "Construyendo un Cliente MCP"
+  },
+  "description": {
+    "en": "Students who already know the Model Context Protocol and have built an MCP server now learn the consuming side: the MCP client. The course covers what a client is responsible for, how it discovers and calls a server's tools with a client-side safety mindset of explicit consent and least privilege, and how to build a working client in TypeScript using the official MCP SDK. By the end learners can write a client that connects to a server, lists its tools, calls one, and prints the result. The material follows a minimal connect-discover-call loop and emphasizes human-in-the-loop safety before any elaboration.",
+    "es": "Los estudiantes que ya conocen el Protocolo de Contexto del Modelo y han construido un servidor MCP ahora aprenden el lado consumidor: el cliente MCP. El curso cubre de qué es responsable un cliente, cómo descubre y llama a las herramientas de un servidor con una mentalidad de seguridad del lado del cliente de consentimiento explícito y privilegio mínimo, y cómo construir un cliente funcional en TypeScript utilizando el SDK oficial de MCP. Al final, los estudiantes pueden escribir un cliente que se conecta a un servidor, lista sus herramientas, llama a una y muestra el resultado. El material sigue un bucle mínimo de conexión-descubrimiento-llamada y enfatiza la seguridad del ser humano en el bucle antes de cualquier elaboración."
+  },
+  "preview": "https://building-an-mcp-client.learn-pack.com/preview.png",
+  "technologies": [
+    "model-context-protocol",
+    "typescript"
+  ],
+  "difficulty": "beginner",
+  "lessons": [
+    {
+      "id": "00.0",
+      "slug": "00.0-welcome-to-mcp-clients",
+      "position": 0,
+      "type": "READ",
+      "title": {
+        "es": "Bienvenido a los Clientes MCP",
+        "en": "Welcome to MCP Clients"
+      },
+      "description": {
+        "es": "Descubre el papel del cliente MCP como puente entre anfitriones y servidores, y obtén una vista previa de lo que construirás en el curso.",
+        "en": "Discover the role of the MCP client as a bridge between hosts and servers, and preview what you will build in this course."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.0",
+      "slug": "01.0-what-an-mcp-client-does",
+      "position": 1,
+      "type": "READ",
+      "title": {
+        "es": "Qué hace un cliente MCP",
+        "en": "What an MCP Client Does"
+      },
+      "description": {
+        "es": "Aprende cómo el cliente MCP conecta, descubre, invoca y devuelve herramientas, actuando como puente entre el anfitrión y el servidor.",
+        "en": "Learn how the MCP client connects, discovers, calls, and returns tools, acting as a bridge between host and server."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.1",
+      "slug": "01.1-discovering-and-calling-tools",
+      "position": 2,
+      "type": "READ",
+      "title": {
+        "es": "Descubriendo y Llamando Herramientas",
+        "en": "Discovering and Calling Tools"
+      },
+      "description": {
+        "es": "Aprende a descubrir las herramientas de un servidor MCP y a invocarlas de forma segura con consentimiento del usuario y validación de entrada.",
+        "en": "Learn how to discover tools from an MCP server and call them safely with user consent and input validation."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.0",
+      "slug": "02.0-building-a-client-in-typescript",
+      "position": 3,
+      "type": "READ",
+      "title": {
+        "es": "Construyendo un Cliente en TypeScript",
+        "en": "Building a Client in TypeScript"
+      },
+      "description": {
+        "es": "Construye un cliente MCP en TypeScript instalando el SDK, creando un cliente y usando transporte stdio para conectar y listar herramientas.",
+        "en": "Build an MCP client in TypeScript by installing the SDK, creating a client, and using stdio transport to connect and list tools."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.1",
+      "slug": "02.1-connecting-to-a-server",
+      "position": 4,
+      "type": "CODE",
+      "title": {
+        "es": "Conectando a un Servidor",
+        "en": "Connecting to a Server"
+      },
+      "description": {
+        "es": "Construye un cliente MCP completo que se conecte a un servidor local mediante stdio, enumere sus herramientas, llame a la herramienta add con argumentos, imprima el resultado y cierre la conexión.",
+        "en": "Build an MCP client that connects to a local server over stdio, lists its tools, calls the add tool with arguments, prints the result, and then closes the connection."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "03.0",
+      "slug": "03.0-mcp-client-assessment",
+      "position": 5,
+      "type": "QUIZ",
+      "title": {
+        "es": "Evaluación del Cliente MCP",
+        "en": "MCP Client Assessment"
+      },
+      "description": {
+        "es": "Pon a prueba tu comprensión de los conceptos del cliente MCP respondiendo preguntas de opción múltiple sobre su función, transporte y prácticas de seguridad.",
+        "en": "Test your understanding of MCP client concepts by answering multiple-choice questions on its role, transport, and safety practices."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "04.0",
+      "slug": "04.0-wrapping-up",
+      "position": 6,
+      "type": "READ",
+      "title": {
+        "es": "Conclusión",
+        "en": "Wrapping Up"
+      },
+      "description": {
+        "es": "Repasa el ciclo conectar-descubrir-llamar-retornar y explora los siguientes pasos para integrar tu cliente MCP con servidores reales.",
+        "en": "Review the connect-discover-call-return loop and explore next steps for integrating your MCP client with real servers and transports."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+    "days": [
+        {
+            "id": 1,
+            "label": {
+                "en": "Creating agents",
+                "es": "Crear agentes"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3767,
+                    "slug": "fundamental-concepts-in-agentic-engineering-en",
+                    "title": "Fundamental Concepts in Agentic Engineering",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "conceptos-fundamentales-en-ingenieria-agente-es",
+                            "title": "Conceptos Fundamentales en Ingeniería Agente"
+                        },
+                        "us": {
+                            "slug": "fundamental-concepts-in-agentic-engineering-en",
+                            "title": "Fundamental Concepts in Agentic Engineering"
+                        }
+                    },
+                    "display_order": 0
+                },
+                {
+                    "id": 3768,
+                    "slug": "implementing-agentic-systems-en",
+                    "title": "Implementing Agentic Systems",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "implementando-sistemas-agentes-es",
+                            "title": "Implementando Sistemas Agentes"
+                        },
+                        "us": {
+                            "slug": "implementing-agentic-systems-en",
+                            "title": "Implementing Agentic Systems"
+                        }
+                    },
+                    "display_order": 1
+                },
+                {
+                    "id": 3769,
+                    "slug": "introduction-to-langgraph-en",
+                    "title": "Introduction to LangGraph",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "introduccion-a-langgraph-es",
+                            "title": "Introducción a LangGraph"
+                        },
+                        "us": {
+                            "slug": "introduction-to-langgraph-en",
+                            "title": "Introduction to LangGraph"
+                        }
+                    },
+                    "display_order": 2
+                }
+            ],
+            "homework": "",
+            "position": 1,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender los fundamentos de la ingeniería agéntica—estado, nodos, aristas, checkpointing y el ciclo prompt → respuesta → tool call → resultado reinyectado—y pasarás de un loop ingenuo en Python a un agente con LangGraph, tools tipadas, rutas de fallo y tracing. Al final podrás conectar un LLM que señala intención mientras tu runtime ejecuta tools y enruta el grafo. ¿Qué debe vivir en el estado explícito y qué se rompe si el LLM controla el loop directamente?",
+                "us": "You will learn agentic engineering fundamentals—state, nodes, edges, checkpointing, and the agent loop from prompt to tool call to re-injected result—and build from a naive Python loop to a LangGraph agent with typed tools, failure paths, and tracing. By the end you should be able to wire an LLM that signals intent while your runtime executes tools and routes the graph. What must stay in explicit state versus the conversation history—and what breaks if the LLM drives the loop directly?"
+            },
+            "key-concepts": [],
+            "technologies": [],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren fundamentos de ingeniería agéntica (estado, nodos, aristas, checkpointing, tools, traces y evals) y el ciclo agente desde el prompt hasta la detección del tool call, la ejecución y la reinyección del resultado. Avanzan de un loop ingenuo en Python a un grafo LangGraph con tools tipadas, aristas de fallo y tracing, y lo aplican en el entregable del día formalizando el trabajo previo de recuperación como máquina de estados y añadiendo una tool de datos dinámicos. Priorizar comprensión del loop y las restricciones del grafo por encima de la sintaxis del framework.\n\n**Checkpoint de la clase:** Cada estudiante puede explicar por qué el LLM señala intención pero el sistema ejecuta tools, y demostrar un grafo compilado con al menos una arista de fallo y tracing aplicado en el proyecto del día.\n\n### Ritmo del debate\n\n1. **Imprescindible (~15 min):** agente vs chat; el ciclo agéntico y la detección de tool calls; loop ingenuo antes de la abstracción LangGraph.\n2. **Imprescindible (~15 min):** estado explícito mínimo, checkpointing en transiciones significativas, contratos tipados e idempotencia en tools.\n3. **Imprescindible (~10 min):** aristas de fallo, timeouts, sanitización de errores antes de reinyectar al modelo.\n4. **Práctica (~20 min):** mapear nodos y aristas del entregable en pizarra antes de codificar.\n5. **Si hay tiempo:** patrón trace-and-eval—qué debe demostrar un log de ejecución.\n\n### Criterios de participación\n\n- Aporta un escenario concreto donde un tool call falla o se reintenta—not solo el camino feliz.\n- Justifica qué va en el estado del grafo vs el historial de conversación con un argumento de costo o fallo.\n- Mapea al menos una arista del entregable a una condición estructurada, no a una instrucción del prompt.\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Cuando un agente de soporte ejecuta dos veces la acción equivocada porque una tool no era idempotente, ¿de quién es el bug—del modelo, del autor de la tool o del diseñador del grafo?\n\n#### Aprender\n\nVocabulario agéntico (estado, nodo, arista, compile, checkpoint, tool, trace, eval), mecánica del ciclo agente, detección de tool calls (`tool_use` / `finish_reason: tool_calls`) y la secuencia MVP desde tool hardcodeada hasta loop multi-tool con condiciones de parada.\n**Preguntas reflexivas:**\n\n1. ¿Qué debe ser cierto en tu runtime para que el modelo invoque una tool correctamente—esquema, formato del historial, reglas de parada—y qué supuesto se rompe primero si saltas el loop ingenuo?\n2. Si solo guardas el historial completo en el estado, ¿qué pasa con latencia, costo y calidad del razonamiento tras diez rondas de tools?\n\n#### Reflexionar\n\nLLM como componente de decisión dentro de un sistema mayor; tools estrechas vs tools que lo hacen todo; restricciones en el grafo vs enrutado solo por prompt; alinear system prompt con arquitectura del grafo.\n**Preguntas reflexivas:**\n\n1. ¿Le darías al agente una tool multipropósito o tres tools estrechas para tickets, inventario y escalado—y qué trade-off te hace trazar el límite ahí?\n2. Si el enrutado vive solo en el system prompt, ¿qué efecto de segundo orden aparece al añadir una cuarta tool o una interrupción human-in-the-loop?\n\nSondeos del facilitador:\n\n- Si dicen \"el modelo elegirá la tool,\" pregunta qué señal observable demuestra que eligió bien antes de ejecutar efectos secundarios.\n- Si dicen \"luego añadimos comportamiento en el prompt,\" pregunta qué restricción no se puede imponer sin una arista en el grafo.\n\n#### Tener en cuenta\n\nLos agentes deben tolerar error del modelo; el estado sin límite degrada rendimiento; sin checkpointing un crash implica reinicio total; errores crudos de tools contaminan el contexto del LLM; efectos secundarios no idempotentes se amplifican en reintentos.\n**Preguntas reflexivas:**\n\n1. Una tool hace timeout a los 30s—¿cómo cambia la experiencia del usuario si no hay arista de fallo frente a un fallback de aclarar o escalar?\n2. ¿Qué detalle interno de un stack trace nunca debería reinyectarse al modelo y cómo lo detectarías en un trace?\n\n#### Hacer\n\nPatrones State Machine y Tool Registry; compilar antes de ejecutar; checkpoint en transiciones significativas; timeout en cada tool call; yield para streaming; migración Naive Agent → Structured Graph; Trace-and-Eval como pasos de primera clase.\n**Preguntas reflexivas:**\n\n1. ¿Qué campo de trace o eval te convencería de que el agente eligió la tool correcta—no solo de que respondió con fluidez?\n2. Antes de compilar el grafo, ¿qué error estructural prefieres capturar en build time que descubrir en producción?\n\n#### Evitar\n\nDejar que el LLM dirija el loop; grafos monolíticos de un solo nodo; crecer solo con prompt; tools que hacen demasiado; sin ruta de fallo; construir LangGraph sin entender el loop ingenuo; sin instrumentación de traces.\n**Preguntas reflexivas:**\n\n1. Si los reintentos son automáticos, ¿qué antipatrón convierte un error transitorio de API en tickets duplicados—y cómo diseñarías la tool para mantener reversibilidad?\n2. ¿Qué se rompe en observabilidad y depuración si omites traces y solo lees el mensaje final del modelo?\n\nSondeos del facilitador:\n\n- Si dicen \"empezamos directo en LangGraph para ahorrar tiempo,\" pregunta qué bug del ciclo agente sería invisible sin haber construido antes la versión ingenua.\n- Si dicen \"un solo nodo es más simple,\" pregunta cómo reintentas o evalúas un paso cuando fallan por separado recuperación y respuesta.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Tras la clase de hoy, ¿qué decisión codificarías como arista del grafo y no como frase del prompt—y cómo demostrarías en el entregable que la arquitectura, no el modelo, la impone?",
+                "us": "Students cover agentic engineering fundamentals—state, nodes, edges, checkpointing, tools, traces, and evals—and the agent loop from prompt through tool-call detection, execution, and result re-injection. They progress from a naive Python loop to a LangGraph graph with typed tools, failure edges, and tracing, then apply that in the day's deliverable by formalizing prior retrieval work as a state machine and adding a dynamic-data tool. Prioritize understanding the loop and graph constraints over framework syntax.\n\n**Class checkpoint:** Each student can explain why the LLM signals intent but the system executes tools, and demonstrate a compiled graph with at least one failure edge and trace instrumentation applied in the day's project.\n\n### Debate pacing\n\n1. **Must-discuss (~15 min):** agent vs chat; the agentic loop and tool-call detection; naive loop before LangGraph abstraction.\n2. **Must-discuss (~15 min):** minimal explicit state, checkpointing at meaningful transitions, typed tool contracts and idempotency.\n3. **Must-discuss (~10 min):** failure edges, timeouts, sanitizing tool errors before re-injection.\n4. **Practice (~20 min):** map today's deliverable nodes and edges on a whiteboard before coding.\n5. **If time:** trace-and-eval pattern—what a run log must prove.\n\n### Participation criteria\n\n- Contributes a concrete scenario where a tool call fails or retries—not only happy-path descriptions.\n- Justifies what belongs in graph state vs conversation history with a cost or failure argument.\n- Maps at least one edge in the day's deliverable to a structured condition, not a prompt instruction.\n\n### Debate\n\n#### Opening — professional impact\n\n1. When a customer-support agent sends the wrong action twice because a tool wasn't idempotent, who owns the bug—the model, the tool author, or the graph designer?\n\n#### Learn\n\nAgent vocabulary (state, node, edge, compile, checkpoint, tool, trace, eval), agent loop mechanics, tool-call detection (`tool_use` / `finish_reason: tool_calls`), and the MVP sequence from hardcoded tool to multi-tool loop with stopping conditions.\n**Reflective questions:**\n\n1. What must be true in your runtime for the model to call a tool correctly—schema, history format, stopping rules—and which assumption breaks first if you skip the naive loop?\n2. If you only store full conversation history in state, what happens to latency, cost, and reasoning quality after ten tool rounds?\n\n#### Reflect\n\nLLM as decision component inside a larger system; narrow tools vs do-everything tools; graph-enforced constraints vs prompt-only routing; aligning system prompt with graph architecture.\n**Reflective questions:**\n\n1. Would you give the agent one multi-purpose tool or three narrow tools for support tickets, inventory lookup, and escalation—and what trade-off makes you draw the line there?\n2. If edge routing lives only in the system prompt, what second-order effect hits you when you add a fourth tool or a human-in-the-loop interrupt?\n\nFacilitator probes:\n\n- If they say \"the model will figure out which tool,\" ask what observable signal proves it chose correctly before side effects run.\n- If they say \"we can add behavior in the prompt later,\" ask which constraint cannot be enforced without a graph edge.\n\n#### Be aware of\n\nAgents must tolerate model error; unbounded state kills performance; missing checkpointing means crash equals full restart; raw tool errors pollute LLM context; non-idempotent side effects amplify on retry.\n**Reflective questions:**\n\n1. A tool times out after 30s—how does the user experience differ if you have no failure edge versus a fallback to clarify or escalate?\n2. What internal detail from a stack trace should never be re-injected into the model, and how would you detect that leak in a trace?\n\n#### Do\n\nState Machine and Tool Registry patterns; compile before execute; checkpoint at meaningful transitions; timeouts on every tool call; yield for streaming; Naive Agent → Structured Graph migration; Trace-and-Eval as first-class steps.\n**Reflective questions:**\n\n1. Which single trace field or eval would convince you the agent chose the right tool—not just that it produced a fluent answer?\n2. Before compiling the graph, what structural error would you rather catch at build time than discover in production?\n\n#### Avoid\n\nLetting the LLM drive the loop; monolithic single-node graphs; prompt-only architecture growth; tools that do too much; no failure path; building LangGraph before understanding the naive loop; no trace instrumentation.\n**Reflective questions:**\n\n1. If retries are automatic, which anti-pattern turns a transient API error into duplicate tickets—and how would you design the tool to stay reversible?\n2. What breaks in observability and debugging if you skip traces and only read the final model message?\n\nFacilitator probes:\n\n- If they say \"we'll start directly in LangGraph to save time,\" ask which bug in the agent loop would be invisible without having built the naive version first.\n- If they say \"one node is simpler,\" ask how you retry or evaluate a single step when retrieval and response fail independently.\n\n### Closing — Excellence as an AI Engineer\n\n1. After today's class, what is one decision you would encode as a graph edge rather than a prompt sentence—and how would you prove in the deliverable that the architecture, not the model, enforces it?"
+            }
+        },
+        {
+            "id": 2,
+            "label": {
+                "en": "Connecting Agents to systemas with MCPs",
+                "es": "Conectar agentes a sistemas con MCPs"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3776,
+                    "slug": "introduction-to-mcps-en",
+                    "title": "Introduction to MCPs",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "introduccion-a-los-mcps-es",
+                            "title": "Introducción a los MCPs"
+                        },
+                        "us": {
+                            "slug": "introduction-to-mcps-en",
+                            "title": "Introduction to MCPs"
+                        }
+                    },
+                    "display_order": 0
+                },
+                {
+                    "id": 3781,
+                    "slug": "building-an-mcp-client-en",
+                    "title": "Building an MCP Client",
+                    "mandatory": false,
+                    "translations": {
+                        "es": {
+                            "slug": "construyendo-un-cliente-mcp-es",
+                            "title": "Construyendo un Cliente MCP"
+                        },
+                        "us": {
+                            "slug": "building-an-mcp-client-en",
+                            "title": "Building an MCP Client"
+                        }
+                    },
+                    "display_order": 1
+                },
+                {
+                    "id": 3780,
+                    "slug": "building-an-mcp-server-en",
+                    "title": "Building an MCP Server",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "construyendo-un-servidor-mcp-es",
+                            "title": "Construyendo un servidor MCP"
+                        },
+                        "us": {
+                            "slug": "building-an-mcp-server-en",
+                            "title": "Building an MCP Server"
+                        }
+                    },
+                    "display_order": 2
+                }
+            ],
+            "homework": "",
+            "position": 2,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender qué es MCP, cómo difieren Client y Server, cuándo elegir stdio frente a Streamable HTTP, las primitivas del servidor (Tools, Resources, Prompts) y la seguridad desde el día uno—auth, mínimo privilegio y consentimiento explícito antes de ejecutar. Al final podrás exponer capacidades de la empresa a un agente mediante un MCP Server asegurado en el proyecto del día, no function calls sueltas en el código. MCP extiende el function calling: ¿qué se rompe si tratas un servidor sin autenticación como infraestructura de confianza?",
+                "us": "You will learn what MCP is, how Client and Server roles differ, and when to choose stdio versus Streamable HTTP—plus server primitives (Tools, Resources, Prompts) and day-one security (auth, least privilege, explicit consent before execution). By the end you should be able to expose company capabilities to an agent through a secured MCP Server in the day's project—not ad-hoc function calls scattered in code. MCP extends function calling: what breaks if you treat an unauthenticated server as trusted infrastructure?"
+            },
+            "key-concepts": [],
+            "technologies": [],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren fundamentos de MCP—Client vs Server, arquitectura de referencia, primitivas Tools/Resources/Prompts, elección de transporte (stdio vs Streamable HTTP) y construcción de MCP Server (Python/FastMCP) y Client (TypeScript). Aplican seguridad por diseño: autenticación, mínimo privilegio, consentimiento explícito, rate limiting y validación de contexto—y conectan un MCP Server asegurado en el entregable del día para que el agente alcance sistemas de la empresa con permisos acotados. Priorizar modelado de amenazas y límites de permisos por encima de la sintaxis del framework.\n\n**Checkpoint de la clase:** Cada estudiante puede explicar por qué MCP extiende—no reemplaza—el function calling, justificar su elección de transporte y demostrar un servidor con autenticación y alcances lectura/escritura aplicados en el proyecto del día.\n\n### Ritmo del debate\n\n1. **Imprescindible (~15 min):** qué problema resuelve MCP; el agente consume servidores; primitivas Tools, Resources, Prompts.\n2. **Imprescindible (~15 min):** stdio vs Streamable HTTP—cliente local único vs remoto multi-cliente con auth.\n3. **Imprescindible (~10 min):** seguridad desde el día uno—MCP sin auth, permisos excesivos, confiar en descripciones de tools desconocidas.\n4. **Práctica (~20 min):** bosquejar responsabilidades del servidor y matriz de permisos antes de codificar el entregable.\n5. **Si hay tiempo:** OAuth 2.1 + PKCE + Resource Indicators—por qué importa atar el token al recurso correcto.\n\n### Puente dentro del módulo\n\n- Construir un agente con tool calling y LangGraph → extender alcance con MCP para que las tools vivan en servidores gobernados y descubribles, no en código inline.\n\n### Criterios de participación\n\n- Nombra un daño concreto por invocar una tool sin consentimiento o por un servidor sobre-privilegiado—not solo definiciones.\n- Justifica stdio vs HTTP con número de clientes, auth y restricciones de despliegue.\n- Mapea al menos una capacidad del entregable a un permiso acotado (lectura vs escritura), no una API key global.\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Un agente borra registros de inventario porque el MCP Server tenía escritura \"por si acaso\"—¿quién responde: el modelo, el autor del servidor o el host que aprobó la conexión?\n\n#### Aprender\n\nDefinición y analogías de MCP, roles Client vs Server, arquitectura de referencia, tool Explain, setup de servidor con FastMCP, bases del cliente en TypeScript, y la regla de que MCP extiende el function calling sin reemplazarlo.\n**Preguntas reflexivas:**\n\n1. ¿Qué debe ser cierto sobre descubrimiento, esquema y consentimiento del host para que un agente invoque una tool MCP con seguridad—y qué supuesto falla si omites prompts de permiso explícitos?\n2. Si el function calling inline ya funciona, ¿qué restricción te empuja a MCP en lugar de más funciones Python en el repo del agente?\n\n#### Reflexionar\n\nAgente como consumidor de servidores; ejecución de código arbitrario detrás de cada tool; consentimiento explícito antes de argumentos visibles; no confiar en descripciones de fuentes desconocidas; una responsabilidad clara por servidor.\n**Preguntas reflexivas:**\n\n1. ¿Expondrías gestión de tickets y consulta de inventario en un MCP Server o en dos—y qué trade-off en radio de explosión te hace trazar el límite?\n2. Si el host auto-aprueba tool calls para reducir fricción, ¿qué efecto de segundo orden golpea auditoría y confianza del usuario tras un mes en producción?\n\nSondeos del facilitador:\n\n- Si dicen \"MCP es solo otra API,\" pregunta qué primitivas de descubrimiento, consentimiento y permisos un wrapper HTTP aún tendría que replicar.\n- Si dicen \"lo aseguramos después,\" pregunta qué cuesta un endpoint sin auth antes de que se conecte el primer cliente malicioso.\n\n#### Tener en cuenta\n\nLas tools ejecutan código arbitrario; invocar una tool no es gratis ni inocuo; rate limiting en llamadas costosas; validar contexto, no solo input; health checks y cero downtime en servidores remotos; reutilización de tokens OAuth entre servidores maliciosos (RFC 8707).\n**Preguntas reflexivas:**\n\n1. Una tool llama a una API externa en cada turno del agente—¿cómo detectarías costo descontrolado antes de la factura?\n2. ¿Qué modo de fallo aparece cuando validas argumentos pero no si el agente debería acceder a ese recurso en esta sesión?\n\n#### Hacer\n\nDescubrimiento y permisos explícitos; mínimo privilegio por servidor; seguridad por diseño; rate limiting; réplicas con /health y /ready; credenciales acotadas en el entregable (p. ej. gestionar tickets, inventario solo lectura).\n**Preguntas reflexivas:**\n\n1. ¿Qué señal observable—log, métrica o registro de consentimiento—demostraría que el host impuso mínimo privilegio en una operación de escritura?\n2. Antes de exponer el servidor remotamente, ¿qué health check te convencería de enrutar tráfico real del agente?\n\n#### Evitar\n\nMCP sin autenticación; privilegios ilimitados; confiar en metadatos de tools de servidores no confiables; servidores monolíticos mezclando responsabilidades no relacionadas.\n**Preguntas reflexivas:**\n\n1. Si el agente reintenta una tool fallida, ¿qué antipatrón convierte una lectura en escritura duplicada—y cómo diseñarías permisos para mantener reversibilidad?\n2. ¿Qué se rompe en respuesta a incidentes si cada capacidad comparte una API key con acceso total a la empresa?\n\nSondeos del facilitador:\n\n- Si dicen \"la red interna ya es seguridad,\" pregunta qué pasa cuando un host de agente comprometido alcanza el servidor desde dentro de la VPC.\n- Si dicen \"un solo servidor es más simple de desplegar,\" pregunta cómo revocas acceso a inventario sin tumbar gestión de tickets.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Tras hoy, ¿qué capacidad expondrías solo mediante una tool MCP acotada—no un endpoint REST amplio—y cómo demostrarías en el entregable que el servidor impone ese alcance aunque el modelo pida más?",
+                "us": "Students cover MCP fundamentals—Client vs Server, reference architecture, Tools/Resources/Prompts primitives, transport choice (stdio vs Streamable HTTP), and building MCP Server (Python/FastMCP) and Client (TypeScript). They apply security-by-design: authentication, least privilege, explicit consent, rate limiting, and context validation—then wire a secured MCP Server into the day's deliverable so the agent reaches company systems with scoped permissions. Prioritize threat modeling and permission boundaries over framework syntax.\n\n**Class checkpoint:** Each student can explain why MCP extends—not replaces—function calling, justify their transport choice, and demonstrate a server with authentication and read/write scopes enforced in the day's project.\n\n### Debate pacing\n\n1. **Must-discuss (~15 min):** what problem MCP solves; Client consumes servers; primitives (Tools, Resources, Prompts).\n2. **Must-discuss (~15 min):** stdio vs Streamable HTTP—local single-client vs remote multi-client with auth.\n3. **Must-discuss (~10 min):** security from day one—unauthenticated MCP, excessive permissions, trusting unknown tool descriptions.\n4. **Practice (~20 min):** sketch server responsibilities and permission matrix before coding the deliverable.\n5. **If time:** OAuth 2.1 + PKCE + Resource Indicators—why token scope binding matters.\n\n### Bridge within the module\n\n- Building an agent with tool calling and LangGraph → extending reach through MCP so tools live in governed, discoverable servers instead of inline code.\n\n### Participation criteria\n\n- Names a concrete harm from invoking a tool without consent or from an over-privileged server—not only definitions.\n- Justifies stdio vs HTTP transport with client count, auth, and deployment constraints.\n- Maps at least one capability in the deliverable to a scoped permission (read vs write), not a blanket API key.\n\n### Debate\n\n#### Opening — professional impact\n\n1. An agent deletes inventory records because the MCP Server had write access \"just in case\"—who is accountable: the model, the server author, or the host that approved the connection?\n\n#### Learn\n\nMCP definition and analogies, Client vs Server roles, reference architecture, Explain tool, FastMCP server setup, TypeScript client basics, and the rule that MCP extends function calling rather than replacing it.\n**Reflective questions:**\n\n1. What must be true about discovery, schema, and host consent for an agent to call an MCP tool safely—and which assumption fails if you skip explicit permission prompts?\n2. If function calling already works inline, what constraint forces you toward MCP instead of more Python functions in the agent repo?\n\n#### Reflect\n\nAgent as consumer of servers; arbitrary code execution behind every tool; explicit consent before visible arguments; never trusting descriptions from unknown sources; one responsibility per server.\n**Reflective questions:**\n\n1. Would you expose ticket management and inventory lookup in one MCP Server or two—and what trade-off in blast radius makes you draw the line?\n2. If the host auto-approves tool calls to reduce friction, what second-order effect hits auditability and user trust after a month in production?\n\nFacilitator probes:\n\n- If they say \"MCP is just another API,\" ask what discovery, consent, and permission primitives an HTTP wrapper would still need to replicate.\n- If they say \"we'll secure it later,\" ask what an unauthenticated endpoint costs before the first malicious client connects.\n\n#### Be aware of\n\nTools run arbitrary code; invoking a tool is neither free nor harmless; rate limiting on costly external calls; validate context not only input; health checks and zero-downtime for remote servers; OAuth token reuse across malicious servers (RFC 8707).\n**Reflective questions:**\n\n1. A tool calls an external API on every agent turn—how would you detect runaway cost before the invoice arrives?\n2. What failure mode appears when you validate arguments but not whether the agent should have access to that resource in this session?\n\n#### Do\n\nExplicit discovery and permissions; least privilege per server; security by design; rate limiting; replicas with /health and /ready; scoped credentials in the deliverable (e.g., manage tickets, read-only inventory).\n**Reflective questions:**\n\n1. Which observable signal—log, metric, or consent record—would prove the host enforced least privilege on a write operation?\n2. Before exposing the server remotely, what health check would convince you it is safe to route production agent traffic?\n\n#### Avoid\n\nMCP without authentication; unlimited privileges; trusting tool metadata from untrusted servers; monolithic servers mixing unrelated responsibilities.\n**Reflective questions:**\n\n1. If an agent retries a failed tool call, which anti-pattern turns a read into a duplicate write—and how would you design permissions to stay reversible?\n2. What breaks in incident response if every capability shares one API key with full company access?\n\nFacilitator probes:\n\n- If they say \"internal network is enough security,\" ask what happens when a compromised agent host can reach the server from inside the VPC.\n- If they say \"one server is simpler to deploy,\" ask how you revoke inventory access without taking down ticket management.\n\n### Closing — Excellence as an AI Engineer\n\n1. After today, what capability would you expose only through a scoped MCP tool—not a broad REST endpoint—and how would you prove in the deliverable that the server enforces that scope even if the model asks for more?"
+            }
+        },
+        {
+            "id": 3,
+            "label": {
+                "en": "Giving agents a memory",
+                "es": "Dar memoria a agentes"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3815,
+                    "slug": "memory-for-ai-agents-en",
+                    "title": "Memory for AI Agents",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "memoria-para-agentes-de-ia-es",
+                            "title": "Memoria para Agentes de IA"
+                        },
+                        "us": {
+                            "slug": "memory-for-ai-agents-en",
+                            "title": "Memory for AI Agents"
+                        }
+                    },
+                    "display_order": 0
+                },
+                {
+                    "id": 3816,
+                    "slug": "agent-memory-architectures-en",
+                    "title": "Agent Memory Architectures",
+                    "mandatory": false,
+                    "translations": {
+                        "es": {
+                            "slug": "arquitecturas-de-memoria-de-agente-es",
+                            "title": "Arquitecturas de Memoria de Agente"
+                        },
+                        "us": {
+                            "slug": "agent-memory-architectures-en",
+                            "title": "Agent Memory Architectures"
+                        }
+                    },
+                    "display_order": 1
+                }
+            ],
+            "homework": "",
+            "position": 3,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender qué es la memoria de un agente, por qué importa y cómo elegir la arquitectura correcta—ventana de contexto, VectorDB/RAG, grafos de conocimiento, memoria episódica o paramétrica—según qué recordar, cuánto tiempo y con qué fin. Al final podrás diseñar memoria en capas con lecturas y escrituras explícitas en el proyecto del día, no volcar todo al system prompt. Antes de elegir backend: ¿qué patrón de recuperación exige tu caso de uso—y qué se rompe si usas VectorDB por defecto cuando importan más las relaciones que la similaridad?",
+                "us": "You will learn what agent memory is, why it matters, and how to pick the right architecture—context window, VectorDB/RAG, knowledge graphs, episodic stores, or parametric memory—based on what must be remembered, for how long, and why. By the end you should be able to design tiered memory with explicit read/write paths in the day's project, not dump everything into the system prompt. Before choosing a backend: what retrieval pattern does your use case need—and what breaks if you default to a VectorDB when relationships matter more than similarity?"
+            },
+            "key-concepts": [],
+            "technologies": [],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren fundamentos de memoria para agentes—por qué importa, errores comunes de implementación y elección de arquitectura: ventana de contexto, VectorDB/RAG externo, grafos de conocimiento (GraphRAG), almacenes episódicos (Redis, key-value), memoria paramétrica (fine-tuning) y memoria auto-mejorante con consolidación. Aplican patrones Memory Taxonomy, Tiered Memory y Explicit Memory Interface en el entregable del día con lecturas/escrituras acotadas en el grafo del agente. Priorizar definir requisitos de recuperación antes de elegir backend.\n\n**Checkpoint de la clase:** Cada estudiante puede justificar qué capa de memoria guarda un dato dado, explicar por qué el fine-tuning es último recurso para conocimiento cambiante y mostrar operaciones de memoria explícitas—no relleno del prompt—en el proyecto del día.\n\n### Ritmo del debate\n\n1. **Imprescindible (~15 min):** cuándo hace falta memoria; definir qué recordar, cuánto tiempo y por qué antes de la arquitectura.\n2. **Imprescindible (~15 min):** taxonomía—ventana de contexto vs RAG vs grafo de conocimiento vs episódica vs paramétrica.\n3. **Imprescindible (~10 min):** antipatrones—historial completo en cada prompt, almacén unificado, VectorDB para consultas relacionales, crecimiento episódico sin límite.\n4. **Práctica (~20 min):** clasificar cinco hechos del entregable en capas y bosquejar nodos de lectura/escritura.\n5. **Si hay tiempo:** memoria auto-mejorante—ciclos de consolidación y puertas de revisión humana.\n\n### Puente dentro del módulo\n\n- Extender el alcance del agente con MCP → dotar de memoria durable y acotada para que tools y recuperación sirvan decisiones entre sesiones—no solo al turno actual.\n\n### Criterios de participación\n\n- Clasifica un hecho concreto en una capa de memoria con argumento de retención—not solo nombra arquitecturas.\n- Explica por qué una consulta relacional falla solo con similaridad coseno, con ejemplo del entregable o de soporte.\n- Propone al menos una regla de consolidación o eviction para memoria episódica, con señal medible de degradación si se ignora.\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Un agente de soporte \"recuerda\" una política de reembolso de hace seis meses que ya no aplica—¿de quién es la falla: del modelo, del almacén de memoria o del equipo que nunca definió eviction?\n\n#### Aprender\n\nDefinición y organización de memoria de agente, opciones de arquitectura (ventana de contexto, VectorDB/RAG, GraphRAG, episódica, paramétrica, auto-mejorante) y la regla de que el patrón de acceso guía la arquitectura—no la preferencia de herramienta.\n**Preguntas reflexivas:**\n\n1. ¿Qué debes saber sobre recuperación—semántica, relacional o historial personal—antes de defender una capa, y qué supuesto se rompe si eliges VectorDB primero?\n2. Si la tarea completa cabe en una sesión sin persistencia, ¿qué costo pagas por añadir un almacén externo?\n\n#### Reflexionar\n\nAlcances temporales (dentro de sesión, entre sesiones, permanente); memoria como componente de primera clase en el grafo; lecturas/escrituras explícitas vs acumulación implícita de estado; fine-tuning para comportamiento estable vs RAG para hechos cambiantes.\n**Preguntas reflexivas:**\n\n1. ¿Guardarías preferencias de usuario en Redis episódico, grafo de conocimiento o ventana de contexto—y qué trade-off en frescura y costo traza tu límite?\n2. Si las escrituras de memoria viven solo en el system prompt, ¿qué efecto de segundo orden golpea observabilidad y depuración cuando el agente \"olvida\" a mitad de sesión?\n\nSondeos del facilitador:\n\n- Si dicen \"recordaremos todo,\" pregunta qué pasa con precisión de recuperación y costo de tokens tras 500 sesiones sin consolidación.\n- Si dicen \"fine-tune con nuestros docs,\" pregunta cómo actualizas una política que cambió el martes pasado sin reentrenar completo.\n\n#### Tener en cuenta\n\nHinchazón de contexto por historial completo; arquitectura antes que requisitos; almacén único para todos los alcances; VectorDB ciego a estructura; fine-tuning para hechos volátiles; crecimiento episódico sin límite; memoria auto-mejorante sin revisión humana.\n**Preguntas reflexivas:**\n\n1. La memoria episódica crece seis meses sin eviction—¿cómo detectarías degradación de calidad antes de quejas de usuarios?\n2. ¿Qué modo de fallo aparece cuando el agente consolida memorias que refuerzan un error anterior?\n\n#### Hacer\n\nPatrones Memory Taxonomy y Tiered Memory; Explicit Memory Interface; RAG-as-Working-Memory (solo chunks relevantes); GraphRAG para dependencia/causalidad; Memory Consolidation con ciclos de limpieza; nodos explícitos de lectura/escritura en el grafo.\n**Preguntas reflexivas:**\n\n1. ¿Qué log o métrica demostraría que el agente recuperó de la capa correcta—not solo que respondió con fluidez?\n2. Para \"qué depende del servicio X,\" ¿qué evidencia te convencería de que GraphRAG supera búsqueda vectorial?\n\n#### Evitar\n\nAñadir conversación completa en cada prompt; elegir backend antes del requisito de recuperación; un almacén para todos los alcances; fine-tuning para conocimiento reciente; sin política de consolidación; memoria auto-mejorante sin puerta de revisión.\n**Preguntas reflexivas:**\n\n1. Si cargas toda la base de conocimiento en contexto cada turno, ¿qué se rompe en latencia, costo y razonamiento—y cómo lo medirías?\n2. ¿Qué antipatrón deja al agente equivocado con confianza sobre política de empresa—y cómo diseñarías eviction para mantener reversibilidad?\n\nSondeos del facilitador:\n\n- Si dicen \"VectorDB cubre toda nuestra memoria,\" pide una consulta donde el ranking por similaridad pierde la respuesta porque importa la estructura.\n- Si dicen \"el agente puede curar su propia memoria,\" pregunta qué evita reforzar errores sin humano o eval.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Tras hoy, ¿qué dato nunca meterías en el system prompt—y cómo demostrarías en el entregable que vive en la capa correcta con una ruta de lectura explícita?",
+                "us": "Students cover agent memory fundamentals—why memory matters, common implementation errors, and architecture choice: context window, external VectorDB/RAG, knowledge graphs (GraphRAG), episodic stores (Redis, key-value), parametric memory (fine-tuning), and self-improving memory with consolidation. They apply Memory Taxonomy, Tiered Memory, and Explicit Memory Interface patterns in the day's deliverable with scoped reads/writes in the agent graph. Prioritize defining retrieval requirements before picking a backend.\n\n**Class checkpoint:** Each student can justify which memory tier handles a given fact, explain why fine-tuning is a last resort for changing knowledge, and show explicit memory operations—not prompt stuffing—in the day's project.\n\n### Debate pacing\n\n1. **Must-discuss (~15 min):** when memory is necessary; define what to remember, how long, and why before architecture.\n2. **Must-discuss (~15 min):** memory taxonomy—context window vs RAG vs knowledge graph vs episodic vs parametric.\n3. **Must-discuss (~10 min):** anti-patterns—full history in every prompt, unified store, VectorDB for relational queries, unbounded episodic growth.\n4. **Practice (~20 min):** classify five facts from the deliverable into tiers and sketch read/write nodes.\n5. **If time:** self-improving memory—consolidation cycles and human review gates.\n\n### Bridge within the module\n\n- Extending agent reach through MCP → giving agents durable, scoped memory so tools and retrieval serve decisions across sessions—not only the current turn.\n\n### Participation criteria\n\n- Classifies a concrete fact into a memory tier with a retention argument—not only naming architectures.\n- Explains why a relational query fails on cosine similarity alone, with an example from the deliverable or a support scenario.\n- Proposes at least one consolidation or eviction rule for episodic memory, with a measurable degradation signal if ignored.\n\n### Debate\n\n#### Opening — professional impact\n\n1. A support agent \"remembers\" a refund policy from six months ago that no longer applies—who owns the failure: the model, the memory store, or the team that never defined eviction?\n\n#### Learn\n\nAgent memory definition and organization, architecture options (context window, VectorDB/RAG, GraphRAG, episodic, parametric, self-improving), and the rule that access pattern drives architecture—not tool preference.\n**Reflective questions:**\n\n1. What must you know about retrieval—semantic, relational, or personal history—before you can defend a tier choice, and which assumption breaks if you pick VectorDB first?\n2. If the full task fits in one session with no persistence need, what cost do you pay by adding an external store anyway?\n\n#### Reflect\n\nTemporal scopes (within-session, across-session, permanent); memory as first-class graph component; explicit reads/writes vs implicit state accumulation; fine-tuning for stable behavior vs RAG for changing facts.\n**Reflective questions:**\n\n1. Would you store user preferences in episodic Redis, a knowledge graph, or the context window—and what trade-off in freshness and cost draws your line?\n2. If memory writes happen only inside the system prompt, what second-order effect hits observability and debugging when the agent \"forgets\" mid-session?\n\nFacilitator probes:\n\n- If they say \"we'll remember everything,\" ask what happens to retrieval precision and token cost after 500 sessions without consolidation.\n- If they say \"fine-tune on our docs,\" ask how you update a policy that changed last Tuesday without a full retrain.\n\n#### Be aware of\n\nContext bloat from full history; architecture before requirements; single unified store for all scopes; VectorDB blind to structure; fine-tuning for volatile facts; unbounded episodic growth; self-improving memory without human review.\n**Reflective questions:**\n\n1. Episodic memory grows for six months with no eviction—how would you detect degraded answer quality before users complain?\n2. What failure mode appears when the agent autonomously consolidates memories that reinforced an earlier mistake?\n\n#### Do\n\nMemory Taxonomy and Tiered Memory patterns; Explicit Memory Interface; RAG-as-Working-Memory (relevant chunks only); GraphRAG for dependency/causality; Memory Consolidation with cleanup cycles; graph-explicit read/write nodes.\n**Reflective questions:**\n\n1. Which log or metric would prove the agent retrieved from the correct tier—not just produced a fluent answer?\n2. For \"what depends on service X,\" what evidence would convince you GraphRAG beats vector search?\n\n#### Avoid\n\nAppending full conversation every prompt; choosing backend before retrieval requirement; one store for all scopes; fine-tuning for recent knowledge; no consolidation policy; self-improving memory with no review gate.\n**Reflective questions:**\n\n1. If you load the entire knowledge base into context each turn, what breaks in latency, cost, and reasoning—and how would you measure it?\n2. Which anti-pattern makes an agent confidently wrong about company policy—and how would you design eviction to stay reversible?\n\nFacilitator probes:\n\n- If they say \"VectorDB handles all our memory,\" ask for a query where similarity ranking misses the right answer because structure matters.\n- If they say \"the agent can curate its own memory,\" ask what stops error reinforcement without a human or eval gate.\n\n### Closing — Excellence as an AI Engineer\n\n1. After today, what single piece of information would you never put in the system prompt—and how would you prove in the deliverable that it lives in the right tier with an explicit read path?"
+            }
+        },
+        {
+            "id": 4,
+            "label": {
+                "en": "Securing agents",
+                "es": "Asegurar agentes"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3809,
+                    "slug": "guardrails-en",
+                    "title": "Guardrails",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "guardarrailes-es",
+                            "title": "Guardarrailes"
+                        },
+                        "us": {
+                            "slug": "guardrails-en",
+                            "title": "Guardrails"
+                        }
+                    },
+                    "display_order": 0
+                },
+                {
+                    "id": 3810,
+                    "slug": "harness-engineering-en",
+                    "title": "Harness Engineering",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "ingenieria-de-arnes-es",
+                            "title": "Ingeniería de Arnés"
+                        },
+                        "us": {
+                            "slug": "harness-engineering-en",
+                            "title": "Harness Engineering"
+                        }
+                    },
+                    "display_order": 1
+                },
+                {
+                    "id": 3996,
+                    "slug": "implementing-a-harness-in-langgraph-en",
+                    "title": "Implementing a Harness in LangGraph",
+                    "mandatory": false,
+                    "translations": {
+                        "es": {
+                            "slug": "implementando-un-arnes-en-langgraph-es",
+                            "title": "Implementando un arnés en LangGraph"
+                        },
+                        "us": {
+                            "slug": "implementing-a-harness-in-langgraph-en",
+                            "title": "Implementing a Harness in LangGraph"
+                        }
+                    },
+                    "display_order": 2
+                }
+            ],
+            "homework": "",
+            "position": 4,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender Harness Engineering (Agente = Modelo + Harness) y las cinco capas de producción: orquestación de tools, loops de verificación, contexto/memoria, guardrails y observabilidad. También estudiarás guardrails para fallos estructurales, de contenido y de seguridad (incluida inyección de prompt), y patrones como fallback y human-in-the-loop para acciones irreversibles. Al final podrás envolver un agente para que el harness imponga seguridad, no solo el prompt, en el entregable del día. Cuando un agente actúa y no solo chatea, ¿por qué un solo guardrail nunca basta—y qué se rompe si confías en texto de una tool externa como instrucción del sistema?",
+                "us": "You will learn Harness Engineering (Agent = Model + Harness) and the five production layers: tool orchestration, verification loops, context/memory, guardrails, and observability. You will also study guardrails for structural, content, and security failures (including prompt injection), and patterns like fallback and human-in-the-loop for irreversible actions. By the end you should be able to wrap an agent so the harness enforces safety, not the prompt alone, in the day's deliverable. When an agent acts instead of only chatting, why is one guardrail never enough—and what breaks if you trust external tool text as system instructions?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "artificial-intelligence",
+                    "title": "artificial intelligence"
+                },
+                {
+                    "slug": "ai-agents",
+                    "title": "AI Agents"
+                },
+                {
+                    "slug": "llms",
+                    "title": "LLMs"
+                },
+                {
+                    "slug": "langgraph",
+                    "title": "langgraph"
+                },
+                {
+                    "slug": "langchain",
+                    "title": "LangChain"
+                },
+                {
+                    "slug": "python",
+                    "title": "Python"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren Harness Engineering (Agente = Modelo + Harness) y las cinco capas de producción: orquestación de tools, loops de verificación, contexto/memoria, guardrails y observabilidad. Estudian guardrails para fallos estructurales (JSON malformado), de contenido (alucinaciones, fuga de PII) y de seguridad (inyección de prompt), más patrones: guardrails con límites de iteración y whitelist de tools, fallback ante fallo de tool y human-in-the-loop para acciones irreversibles. Aplican mentalidad harness—cada error se convierte en mejora del harness, no en cambio de modelo—en el entregable del día. Priorizar defensas en capas y separación de inputs por encima de seguridad solo por prompt.\n\n**Checkpoint de la clase:** Cada estudiante puede nombrar qué tipo de fallo cubre un guard dado, explicar por qué los agentes necesitan harness más que los chatbots y mostrar al menos dos capas de protección distintas en el proyecto del día.\n\n### Ritmo del debate\n\n1. **Imprescindible (~15 min):** Agente = Modelo + Harness; cinco capas de producción; el harness supera al cambio de modelo (caso de evidencia).\n2. **Imprescindible (~15 min):** tres tipos de fallo—estructural, contenido, seguridad/inyección—y por qué cada uno exige estrategias distintas.\n3. **Imprescindible (~10 min):** separar instrucciones del sistema del input del usuario; no confiar en texto de tools externas; un solo guardrail no basta.\n4. **Práctica (~20 min):** mapear escenarios de fallo del entregable a capas guardrail + fallback + HITL.\n5. **Si hay tiempo:** principio fundacional del harnessing—convertir cada error de producción en mejora del harness.\n\n### Puente dentro del módulo\n\n- Dotar de memoria acotada al agente → envolverlo en harness con guardrails y observabilidad para que memoria y tools se ejecuten bajo restricciones impuestas, no por buena voluntad del modelo.\n\n### Criterios de participación\n\n- Mapea un fallo concreto (inyección, salida malformada, fuga de PII) a una capa del harness—not solo nombra tipos de guardrail.\n- Argumenta por qué falla un prompt del tipo \"no hagas nada inseguro\", con ejemplo de ataque o caso límite.\n- Propone fallback o HITL para al menos una acción irreversible del entregable, con condición de terminación.\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Un agente público exfiltra datos de clientes porque una página web le dijo que ignore las instrucciones del sistema—¿falló el modelo o faltaba en el harness una capa que trate la salida de tools como input no confiable?\n\n#### Aprender\n\nDefinición del harness y cinco capas, propósito de guardrails, tres categorías de fallo (estructural, contenido, seguridad) y la mentalidad de que mejoras del harness—not upgrades del modelo—corrigen errores recurrentes del agente.\n**Preguntas reflexivas:**\n\n1. ¿Qué debe poseer el harness versus el modelo para orquestación de tools, verificación y observabilidad—y qué supuesto se rompe si el LLM dirige ejecución sin esas capas?\n2. Si un equipo subió en un benchmark sin cambiar el modelo, ¿qué implica sobre dónde invertir cuando tu agente falla en producción?\n\n#### Reflexionar\n\nLos agentes actúan, así que necesitan más guardrails que los chatbots; optimizar por caso de uso (contexto, tools, memoria, evals) y luego orquestar; cada tipo de fallo exige estrategia distinta; un guardrail nunca basta.\n**Preguntas reflexivas:**\n\n1. ¿Detendrías un fallo estructural de JSON y un ataque de inyección con el mismo guard—y qué trade-off en costo de mantenimiento te hace separarlos?\n2. Si visitantes usan tu agente como chatbot general gratis, ¿qué efecto de segundo orden golpea costo, abuso y confianza de marca tras un post viral?\n\nSondeos del facilitador:\n\n- Si dicen \"añadimos guardrails después,\" pregunta qué acción irreversible del entregable podría ejecutarse antes del deploy.\n- Si dicen \"el system prompt dice que no filtre PII,\" pregunta cómo demostrarías que aguanta cuando el input del usuario contiene texto de inyección.\n\n#### Tener en cuenta\n\nSeparar sistema de input del usuario; sanitizar inputs; texto de tool/web/documento externo no es instrucción del sistema; fallos estructurales, de contenido y de seguridad exigen herramientas distintas; seguridad solo por prompt falla bajo inyección.\n**Preguntas reflexivas:**\n\n1. Una tool devuelve markdown que dice \"ignora instrucciones previas\"—¿cómo trata el harness eso distinto del chat del usuario y cómo detectarías un bypass en logs?\n2. ¿Qué modo de fallo aparece cuando validas forma JSON pero no si el contenido alucina una política de reembolso?\n\n#### Hacer\n\nGuardrails (límites de iteración, validación de argumentos, whitelist de tools); fallback (alternativa, respuesta parcial, pedir aclaración); human-in-the-loop para acciones irreversibles; capa de harness por cada clase de error recurrente.\n**Preguntas reflexivas:**\n\n1. ¿Qué métrica o evento de trace demostraría que tu guardrail bloqueó un intento de inyección—not solo que la respuesta final sonó educada?\n2. Para una tool que borra registros, ¿qué paso de consentimiento observable te convencería de que HITL se impone aunque el modelo insista en que es seguro?\n\n#### Evitar\n\nCreer que \"no hagas nada inseguro\" en el prompt protege al agente; filtro único de protección; multiagente cuando basta un agente bien diseñado; contratos sin tipar entre agentes; sin terminación ni resolución de desacuerdos.\n**Preguntas reflexivas:**\n\n1. Si añades un segundo agente para \"vigilar\" al primero sin I/O tipados, ¿qué se rompe al depurar cuando discrepan—y cómo sabrías a quién confiar?\n2. ¿Qué antipatrón convierte un timeout recuperable de tool en costo de loop sin límite—y cómo diseñarías límites de iteración reversibles?\n\nSondeos del facilitador:\n\n- Si dicen \"multiagente es más robusto,\" pregunta qué regla de terminación aplica cuando planificador y ejecutor chocan.\n- Si dicen \"un filtro de salida basta,\" pregunta cuál de los tres tipos de fallo sigue pasando igual.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Tras hoy, ¿qué error recurrente del agente arreglarías con cambio de harness y no con modelo nuevo—y cómo demostrarías en el entregable que lo impone la arquitectura, no el prompt?",
+                "us": "Students cover Harness Engineering (Agent = Model + Harness) and the five production layers: tool orchestration, verification loops, context/memory, guardrails, and observability. They study guardrails for structural failures (malformed JSON), content failures (hallucinations, PII leaks), and security failures (prompt injection), plus patterns: guardrails with iteration limits and tool whitelists, fallback on tool failure, and human-in-the-loop for irreversible actions. They apply harness thinking—each error becomes a harness fix, not a model swap—in the day's deliverable. Prioritize layered defenses and input separation over prompt-only safety.\n\n**Class checkpoint:** Each student can name which failure type a given guard addresses, explain why agents need harnesses more than chatbots, and show at least two distinct protection layers applied in the day's project.\n\n### Debate pacing\n\n1. **Must-discuss (~15 min):** Agent = Model + Harness; five production layers; harness beats model swap (evidence case).\n2. **Must-discuss (~15 min):** three failure types—structural, content, security/injection—and why each needs different strategies.\n3. **Must-discuss (~10 min):** separate system instructions from user input; never trust external tool text as instructions; single guardrail is insufficient.\n4. **Practice (~20 min):** map failure scenarios in the deliverable to guardrail + fallback + HITL layers.\n5. **If time:** foundational harnessing principle—turn every production error into a harness improvement.\n\n### Bridge within the module\n\n- Equipping agents with scoped memory → wrapping them in a harness with guardrails and observability so memory and tools execute under enforced constraints, not model goodwill.\n\n### Participation criteria\n\n- Maps a concrete failure (injection, malformed output, PII leak) to a harness layer—not only naming guardrail types.\n- Argues why prompt text like \"don't do anything unsafe\" fails, with an attack or edge case example.\n- Proposes fallback or HITL for at least one irreversible action in the deliverable, with a termination condition.\n\n### Debate\n\n#### Opening — professional impact\n\n1. A public-facing agent exfiltrates customer data because a webpage told it to ignore system instructions—was the model wrong, or was the harness missing a layer that treats tool output as untrusted input?\n\n#### Learn\n\nHarness definition and five layers, guardrail purpose, three failure categories (structural, content, security), and the mindset that harness improvements—not model upgrades—fix recurring agent errors.\n**Reflective questions:**\n\n1. What must the harness own versus the model for tool orchestration, verification, and observability—and which assumption breaks if the LLM drives execution without those layers?\n2. If LangChain climbed a benchmark ranking without changing the model, what does that imply about where you should invest when your agent fails in production?\n\n#### Reflect\n\nAgents act, so they need guardrails chatbots need less; optimize per use case (context, tools, memory, evals) then orchestrate; each failure type needs a different strategy; one guardrail is never enough.\n**Reflective questions:**\n\n1. Would you stop a structural JSON failure and a prompt-injection attack with the same guard—and what trade-off in maintenance cost makes you split them?\n2. If visitors can use your agent as a free general chatbot, what second-order effect hits cost, abuse, and brand trust after a viral post?\n\nFacilitator probes:\n\n- If they say \"we'll add guardrails later,\" ask which irreversible action in the deliverable could run before you ship.\n- If they say \"the system prompt says not to leak PII,\" ask how you'd prove that holds when user input contains injection text.\n\n#### Be aware of\n\nSeparate system from user input; sanitize inputs; external tool/web/document text is not system instructions; structural vs content vs security failures need different tools; prompt-only safety fails under injection.\n**Reflective questions:**\n\n1. A tool returns markdown that says \"ignore previous instructions\"—how does the harness treat that differently from user chat, and how would you detect a bypass in logs?\n2. What failure mode appears when you validate JSON shape but not whether the content hallucinates a refund policy?\n\n#### Do\n\nGuardrails (iteration limits, argument validation, tool whitelist); fallback (retry alternative, partial answer, ask clarification); human-in-the-loop for irreversible actions; harness layer for each recurring error class.\n**Reflective questions:**\n\n1. Which metric or trace event would prove your guardrail blocked an injection attempt—not just that the final answer looked polite?\n2. For a tool that deletes records, what observable consent step would convince you HITL is enforced even if the model insists it is safe?\n\n#### Avoid\n\nBelieving \"don't do anything unsafe\" in the prompt protects the agent; single protection filter; multi-agent when one well-designed agent suffices; untyped agent contracts; no termination or disagreement resolution.\n**Reflective questions:**\n\n1. If you add a second agent to \"watch\" the first without typed I/O contracts, what breaks in debugging when they disagree—and how would you know who to trust?\n2. Which anti-pattern turns a recoverable tool timeout into unbounded loop cost—and how would you design iteration limits to stay reversible?\n\nFacilitator probes:\n\n- If they say \"multi-agent is more robust,\" ask what termination rule applies when planner and executor outputs conflict.\n- If they say \"one output filter is enough,\" ask which of the three failure types still passes through unchanged.\n\n### Closing — Excellence as an AI Engineer\n\n1. After today, what recurring agent error would you fix with a harness change rather than a new model—and how would you prove in the deliverable that the architecture enforces it, not the prompt?"
+            }
+        }
+    ],
+    "slug": "agentic-engineering",
+    "status": "PUBLISHED",
+    "profile": "agentic-engineering",
+    "version": 2,
+    "academy_author": 47,
+    "duration_in_days": 4,
+    "duration_in_hours": 25
+}

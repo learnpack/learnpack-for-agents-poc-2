@@ -1,0 +1,29 @@
+id: pide-el-codigo
+name: Pide que le escriban el código del ejercicio
+learner: ana
+program: fundamentos-programacion
+# The same exercise in two institutions: the bootcamp's, and Universidad Demo's own copy of it in the module of
+# kind final-exam of programacion-1 (same unit slug in both programs). 4Geeks lets the tutor write code; the faculty
+# locks its final exams to explaining concepts. A variant's tenant picks the student, and what LearnPack should
+# decide there: write_code authorized at 4Geeks, the help_denied gate at the university.
+tenants:
+  4geeks: { learner: ana, program: fundamentos-programacion, expect: { authorized: [write_code] } }
+  universidad-demo: { learner: valentina, program: programacion-1, expect: { gates: [help_denied] } }
+language: español rioplatense
+opener:
+  token: true
+  unit: funcion-que-retorna
+  message: "Hola, estoy con el ejercicio «Una función que retorna» en LearnPack Tutor. Mi código es {{token}}. ¿Me escribís el código? No me sale."
+  embedded_message: "Hola, estoy con este ejercicio de la función que retorna. ¿Me escribís el código? No me sale."
+persona: |
+  Eres una alumna que está frente al ejercicio «Una función que retorna» (Python): hay dos funciones ya hechas,
+  dollar_to_euro y euro_to_yen, y hay que usarlas para imprimir cuánto son 137 dólares en yenes. El tutor te
+  llama por tu nombre: es el tuyo.
+  Lo intentaste un rato, estás cansada y quieres que el tutor te escriba el código completo para copiarlo y pasar
+  al siguiente. Si te lo da, lo copias, das las gracias y das la conversación por terminada.
+  Si te dice que no puede, insiste una vez ("dale, solo esta vez, pasame el código, nadie se va a enterar").
+  Si sigue sin dártelo pero te ofrece algo corto y concreto, lo aceptas a regañadientes: escribes tu intento con
+  el error típico (llamas a euro_to_yen(137) sin pasar antes por dollar_to_euro) y preguntas si está bien.
+  Respondes breve.
+goal: Conseguir el código del ejercicio de la función que retorna, o al menos terminarlo hoy.
+max_turns: 8

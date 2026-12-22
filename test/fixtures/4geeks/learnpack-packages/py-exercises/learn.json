@@ -1,0 +1,10 @@
+{
+  "slug": "python-exercises",
+  "title": {
+    "us": "Python exercises",
+    "es": "Ejercicios de Python"
+  },
+  "repository": "https://github.com/demo-org/py-exercises",
+  "difficulty": "easy",
+  "duration": 10
+}

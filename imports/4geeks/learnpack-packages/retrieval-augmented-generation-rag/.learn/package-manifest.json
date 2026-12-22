@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T03:56:51.691Z",
+  "publishedAt": null,
+  "slug": "retrieval-augmented-generation-rag",
+  "title": {
+    "en": "Retrieval-Augmented Generation (RAG)",
+    "es": "Generación Aumentada por Recuperación (RAG)"
+  },
+  "description": {
+    "en": "Large language models know what they were trained on — nothing more. When a company needs an AI assistant that answers questions about its internal documentation, its product catalog, or last week's news, fine-tuning is expensive and re-training is impractical. RAG (Retrieval-Augmented Generation) solves this by retrieving relevant information at query time and handing it to the model as context. This course explains what RAG is, how the retrieve-augment-generate pipeline works, what makes a RAG system reliable, and what causes them to fail — including the growing threat of data poisoning. The technical building blocks (vector databases, Qdrant, chunking, and embedding) are covered in the courses that follow.",
+    "es": "Los modelos de lenguaje grandes saben lo que fueron entrenados — nada más. Cuando una empresa necesita un asistente de IA que responda preguntas sobre su documentación interna, su catálogo de productos o las noticias de la semana pasada, el ajuste fino es costoso y el reentrenamiento es impráctico. RAG (Generación Aumentada por Recuperación) resuelve esto recuperando información relevante en el momento de la consulta y entregándola al modelo como contexto. Este curso explica qué es RAG, cómo funciona el pipeline de recuperar-aumentar-generar, qué hace que un sistema RAG sea confiable y qué causa que fallen — incluida la creciente amenaza de la contaminación de datos. Los bloques de construcción técnicos (bases de datos vectoriales, Qdrant, fragmentación y embebido) se cubren en los cursos que siguen."
+  },
+  "preview": "https://retrieval-augmented-generation-rag.learn-pack.com/preview.png",
+  "technologies": [
+    "education",
+    "quizzes"
+  ],
+  "difficulty": "beginner",
+  "lessons": [
+    {
+      "id": "00.0",
+      "slug": "00.0-welcome-to-rag",
+      "position": 0,
+      "type": "READ",
+      "title": {
+        "es": "Bienvenido a RAG",
+        "en": "Welcome to RAG"
+      },
+      "description": {
+        "es": "Descubre por qué los modelos de lenguaje fallan con información desactualizada y cómo RAG resuelve ese problema obteniendo datos actualizados.",
+        "en": "Explore why large language models fail on outdated or private data and preview how RAG bridges that knowledge gap."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.0",
+      "slug": "01.0-why-rag-exists",
+      "position": 1,
+      "type": "READ",
+      "title": {
+        "es": "Por qué existe RAG",
+        "en": "Why RAG Exists"
+      },
+      "description": {
+        "es": "Comprende las limitaciones de los LLMs, como el corte de entrenamiento y la alucinación, y descubre cómo RAG las resuelve.",
+        "en": "Learn about the structural limitations of LLMs, including training cutoff and hallucination, and understand why RAG solves them."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.1",
+      "slug": "01.1-the-rag-pipeline",
+      "position": 2,
+      "type": "READ",
+      "title": {
+        "es": "La Cadena RAG",
+        "en": "The RAG Pipeline"
+      },
+      "description": {
+        "es": "Explora las tres etapas del pipeline RAG: recuperación, aumento y generación, para construir asistentes de IA con respuestas fundamentadas.",
+        "en": "Learn the three stages of the RAG pipeline: retrieve, augment, and generate, to build grounded AI assistants with accurate responses."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.0",
+      "slug": "02.0-building-a-reliable-rag",
+      "position": 3,
+      "type": "READ",
+      "title": {
+        "es": "Construyendo un RAG Fiable",
+        "en": "Building a Reliable RAG"
+      },
+      "description": {
+        "es": "Aprende cuatro prácticas esenciales para construir un sistema RAG confiable, como sintetizar múltiples fragmentos, redactar indicaciones efectivas, controlar la cantidad de fragmentos e instruir el comportamiento de respaldo.",
+        "en": "Learn four essential best practices to build a dependable RAG system, including synthesizing multiple chunks, writing effective prompts, controlling chunk count, and instructing fallback behavior."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.1",
+      "slug": "02.1-rag-failure-modes",
+      "position": 4,
+      "type": "READ",
+      "title": {
+        "es": "Modos de Fallo de RAG",
+        "en": "RAG Failure Modes"
+      },
+      "description": {
+        "es": "Aprende a identificar y prevenir los modos de fallo comunes en RAG, incluyendo antipatrones de recuperación, problemas de incrustación y riesgos de envenenamiento de datos.",
+        "en": "Learn to identify and prevent common RAG failure modes, including retrieval anti-patterns, embedding issues, and data poisoning risks."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "03.0",
+      "slug": "03.0-rag-knowledge-check",
+      "position": 5,
+      "type": "QUIZ",
+      "title": {
+        "es": "Verificación de Conocimientos sobre RAG",
+        "en": "RAG Knowledge Check"
+      },
+      "description": {
+        "es": "Pon a prueba tu comprensión de RAG respondiendo preguntas de opción múltiple sobre sus limitaciones, pipeline y mejores prácticas.",
+        "en": "Test your understanding of RAG by answering multiple-choice questions on its limitations, pipeline, and best practices."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "04.0",
+      "slug": "04.0-what-comes-next",
+      "position": 6,
+      "type": "READ",
+      "title": {
+        "es": "Qué Sigue",
+        "en": "What Comes Next"
+      },
+      "description": {
+        "es": "Repasa los conceptos fundamentales de RAG y prepárate para explorar los bloques técnicos que vienen, incluyendo bases de datos vectoriales, Qdrant y chunking.",
+        "en": "Review the foundational concepts of RAG and preview the technical building blocks ahead, including vector databases, Qdrant, and chunking."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    }
+  ]
+}

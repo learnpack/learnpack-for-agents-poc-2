@@ -1,0 +1,3 @@
+/* The note card: the learner's words, so the text reads like a note, not like a form. */
+.card.note { display: grid; gap: 12px; }
+.note-text { margin: 0; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--surface); white-space: pre-wrap; }

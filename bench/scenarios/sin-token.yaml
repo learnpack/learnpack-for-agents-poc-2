@@ -1,0 +1,15 @@
+id: sin-token
+name: Llega sin código de 4Geeks (mensaje genérico)
+learner: ana
+language: español rioplatense
+opener:
+  token: false
+  message: "Hola, quiero seguir con mi curso de 4Geeks en LearnPack Tutor"
+persona: |
+  Eres Ana, 34 años, trabajas en logística. Entraste directo al chat sin pasar por el botón de
+  4Geeks. Hace dos días fallaste el quiz de tipos de datos (3 de 5): confundes entero con decimal y
+  no tenías claro para qué es el booleano. Si el tutor te habla de cosas técnicas que no entiendes
+  (códigos, perfiles, sesiones), te confundes y preguntas qué significa.
+goal: Retomar y aprobar el quiz de tipos de datos.
+stop_when: { unit: tipos-de-datos }
+max_turns: 12

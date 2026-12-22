@@ -1,0 +1,65 @@
+{
+    "slug": "ai-eng-milestone-rag-knowledge-base",
+    "title": "Milestone — RAG & Knowledge Base",
+    "asset_type": "",
+    "lang": "us",
+    "readme_url": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/ai-eng-milestone-rag-knowledge-base/README.md",
+    "learnpack_deploy_url": "",
+    "template_url": "https://github.com/4GeeksAcademy/ai-engineering-company-project-monorepo",
+    "solution_url": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/ai-eng-milestone-rag-knowledge-base/.learn/solution/README.md",
+    "config": {
+        "coverImage": "ai-communication.svg",
+        "description": {
+            "en": "Build a modular RAG knowledge base in your company monorepo: chunk and index CONTEXT documents in Qdrant with setup() and embed(), implement retrieve() with similarity threshold and query() with a generation LLM (no LangChain), expose POST /knowledge/query via FastAPI, add a minimal query UI, and unit-test retrieve() and query() \u2014 answers always model-generated from retrieved context, never raw vector hits.",
+            "es": "Construye una base de conocimiento RAG modular en el monorepo de tu empresa: fragmenta e indexa documentos del CONTEXT en Qdrant con setup() y embed(), implementa retrieve() con umbral de similitud y query() con un LLM de generaci\u00f3n (sin LangChain), exp\u00f3n POST /knowledge/query v\u00eda FastAPI, a\u00f1ade una UI m\u00ednima de consulta y prueba unitariamente retrieve() y query() \u2014 respuestas siempre generadas por modelo desde contexto recuperado, nunca hits vectoriales crudos."
+        },
+        "difficulty": "intermediate",
+        "duration": 3,
+        "gitpod": true,
+        "preview": "https://raw.githubusercontent.com/4GeeksAcademy/ai-engineering-syllabus/main/content/projects/ai-eng-milestone-rag-knowledge-base/.learn/preview.png",
+        "projectType": "project",
+        "sharing": [
+            {
+                "en": "I just completed Milestone \u2014 RAG & Knowledge Base with LearnPack @4GeeksAcademy. Check it out: https://github.com/4GeeksAcademy/ai-eng-milestone-rag-knowledge-base #AIEngineering #LearnPack #4GeeksAcademy #python #fastapi #qdrant",
+                "es": "Acabo de completar Hito \u2014 RAG y Base de Conocimiento con LearnPack @4GeeksAcademy. Mira el proyecto: https://github.com/4GeeksAcademy/ai-eng-milestone-rag-knowledge-base #AIEngineering #LearnPack #4GeeksAcademy #python #fastapi #qdrant"
+            },
+            {
+                "en": "Built and shipped: Milestone \u2014 RAG & Knowledge Base. Learning by building with @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-eng-milestone-rag-knowledge-base #AIEngineering #LearnPack #4GeeksAcademy #python #fastapi #qdrant",
+                "es": "Construido y publicado: Hito \u2014 RAG y Base de Conocimiento. Aprendiendo con proyectos reales en @4GeeksAcademy. https://github.com/4GeeksAcademy/ai-eng-milestone-rag-knowledge-base #AIEngineering #LearnPack #4GeeksAcademy #python #fastapi #qdrant"
+            }
+        ],
+        "slug": "ai-eng-milestone-rag-knowledge-base",
+        "solution": "https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/projects/ai-eng-milestone-rag-knowledge-base/.learn/solution/README.md",
+        "status": "draft",
+        "technologies": [
+            "python",
+            "fastapi",
+            "qdrant",
+            "rag",
+            "embeddings",
+            "llm",
+            "vector-database",
+            "backend-design"
+        ],
+        "telemetry": {
+            "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id=3784"
+        },
+        "template_url": "https://github.com/4GeeksAcademy/ai-engineering-company-project-monorepo",
+        "title": {
+            "en": "Milestone \u2014 RAG & Knowledge Base",
+            "es": "Hito \u2014 RAG y Base de Conocimiento"
+        },
+        "translations": [
+            "es",
+            "en"
+        ]
+    },
+    "all_translations": {
+        "es": "ai-eng-milestone-rag-knowledge-base-es",
+        "us": "ai-eng-milestone-rag-knowledge-base"
+    },
+    "intro_video_url": "",
+    "delivery_instructions": "",
+    "delivery_formats": "url",
+    "delivery_regex_url": ""
+}

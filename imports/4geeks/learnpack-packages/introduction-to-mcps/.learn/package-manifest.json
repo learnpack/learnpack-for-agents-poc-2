@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T04:00:13.653Z",
+  "publishedAt": null,
+  "slug": "introduction-to-mcps",
+  "title": {
+    "en": "Introduction to MCPs",
+    "es": "Introducción a los MCPs"
+  },
+  "description": {
+    "en": "The Model Context Protocol (MCP) is an open standard that lets AI assistants connect to external tools and data in a consistent way. This conceptual course introduces what MCP is, the roles of hosts, clients, and servers, and its core building blocks: Tools, Resources, and Prompts. You will also see how MCP communicates over stdio and Streamable HTTP, and how to think about security and responsible use. It is a reading-based introduction: six short concept lessons and a final multiple-choice assessment, with no coding required.",
+    "es": "El Protocolo de Contexto del Modelo (MCP) es un estándar abierto que permite a los asistentes de IA conectarse a herramientas y datos externos de forma consistente. Este curso conceptual presenta qué es MCP, los roles de host, cliente y servidor, y sus componentes principales: Herramientas, Recursos e Indicaciones. También verás cómo se comunica MCP mediante stdio y Streamable HTTP, y cómo pensar en la seguridad y el uso responsable. Es una introducción teórica: seis lecciones breves de conceptos y una evaluación final de opción múltiple, sin necesidad de programar."
+  },
+  "preview": "https://introduction-to-mcps.learn-pack.com/preview.png",
+  "technologies": [
+    "education",
+    "quizzes"
+  ],
+  "difficulty": "beginner",
+  "lessons": [
+    {
+      "id": "00.0",
+      "slug": "00.0-welcome-to-mcps",
+      "position": 0,
+      "type": "READ",
+      "title": {
+        "es": "Bienvenido a MCPs",
+        "en": "Welcome to MCPs"
+      },
+      "description": {
+        "es": "Descubre el problema de cableado M×N y cómo el Model Context Protocol lo resuelve, obteniendo una visión general de lo que aprenderás en el curso.",
+        "en": "Discover the M×N wiring problem and how the Model Context Protocol solves it, getting an overview of what this course will cover."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.0",
+      "slug": "01.0-what-is-mcp",
+      "position": 1,
+      "type": "READ",
+      "title": {
+        "es": "Qué es MCP",
+        "en": "What Is MCP"
+      },
+      "description": {
+        "es": "Descubre qué es el Protocolo de Contexto de Modelo (MCP) y cómo estandariza la comunicación entre agentes inteligentes y herramientas externas.",
+        "en": "Learn what the Model Context Protocol (MCP) is and how it standardizes communication between intelligent agents and external tools."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.1",
+      "slug": "01.1-clients-and-servers",
+      "position": 2,
+      "type": "READ",
+      "title": {
+        "es": "Clientes y Servidores",
+        "en": "Clients and Servers"
+      },
+      "description": {
+        "es": "Aprende los roles de host, cliente y servidor en MCP, y cómo el cliente conecta al agente con capacidades externas de forma modular.",
+        "en": "Learn the roles of host, client, and server in MCP and how the client bridges the agent to external capabilities in a modular architecture."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.0",
+      "slug": "02.0-mcp-architecture",
+      "position": 3,
+      "type": "READ",
+      "title": {
+        "es": "Arquitectura MCP",
+        "en": "MCP Architecture"
+      },
+      "description": {
+        "es": "Explora los tres primitivos centrales del servidor MCP, el flujo de solicitudes y cómo los clientes descubren las capacidades del servidor.",
+        "en": "Learn the three core server primitives, the request flow, and how clients discover server capabilities in the MCP architecture."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.1",
+      "slug": "02.1-transports",
+      "position": 4,
+      "type": "READ",
+      "title": {
+        "es": "Transportes",
+        "en": "Transports"
+      },
+      "description": {
+        "es": "Aprende a diferenciar los transportes stdio y Streamable HTTP en MCP, comprendiendo cuándo usar cada uno según velocidad, localidad y seguridad.",
+        "en": "Learn to distinguish between stdio and Streamable HTTP transports in MCP, and how to choose the right one for speed, locality, and security."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.2",
+      "slug": "02.2-using-mcp-responsibly",
+      "position": 5,
+      "type": "READ",
+      "title": {
+        "es": "Uso Responsable de MCP",
+        "en": "Using MCP Responsibly"
+      },
+      "description": {
+        "es": "Aprende a usar MCP de forma segura aplicando los hábitos de consentimiento explícito, privilegio mínimo y desconfianza hacia servidores desconocidos.",
+        "en": "Learn to use MCP responsibly by applying key safety habits: explicit consent, least privilege, and distrust of unknown servers."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "03.0",
+      "slug": "03.0-mcp-concepts-assessment",
+      "position": 6,
+      "type": "QUIZ",
+      "title": {
+        "es": "Evaluación de Conceptos MCP",
+        "en": "MCP Concepts Assessment"
+      },
+      "description": {
+        "es": "Pon a prueba tu comprensión de los conceptos de MCP respondiendo preguntas de opción múltiple sobre el protocolo.",
+        "en": "Test your understanding of MCP concepts by answering multiple-choice questions on the protocol's core ideas."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "04.0",
+      "slug": "04.0-wrapping-up",
+      "position": 7,
+      "type": "READ",
+      "title": {
+        "es": "Conclusión",
+        "en": "Wrapping Up"
+      },
+      "description": {
+        "es": "Repasa los conceptos clave de MCP, sus primitivas y transportes, y descubre los siguientes pasos para conectar servidores reales en tu entorno.",
+        "en": "Review the core MCP concepts, primitives, and transports, and see what comes next for connecting real servers in your own environment."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    }
+  ]
+}

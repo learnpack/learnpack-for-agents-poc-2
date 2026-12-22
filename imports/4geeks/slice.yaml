@@ -1,0 +1,114 @@
+# What the 4Geeks importer takes from the sources in this folder and how it composes them into programs.
+# Authored by hand; everything else here is a snapshot of the original sources (npm run import:snapshot).
+
+# GitHub repositories (as BreatheCode's Assets name them) → their folder in this snapshot.
+repos:
+  4GeeksAcademy/ai-engineering-syllabus: sources/ai-engineering-syllabus
+  breatheco-de/content: sources/breathecode-content
+  breatheco-de/applied-ai-syllabus: sources/applied-ai-syllabus
+  4GeeksAcademy/master-python-programming-exercises: learnpack-packages/master-python-programming-exercises
+  4GeeksAcademy/python-lists-loops-programming-exercises: learnpack-packages/python-lists-loops-programming-exercises
+  4GeeksAcademy/python-http-requests-api-tutorial-exercises: learnpack-packages/python-http-requests-api-tutorial-exercises
+  breatheco-de/python-best-practices-tutorial: learnpack-packages/python-best-practices-tutorial
+  breatheco-de/exercise-todo-list-cli-python: learnpack-packages/exercise-todo-list-cli-python
+
+# Packages whose READMEs hold quizzes outside a QUIZ step ("Validate your knowledge").
+quizzes: [python-best-practices-tutorial]
+
+# Where AI Engineering keeps its lessons (<slug>/<slug>.md).
+lessons: [sources/ai-engineering-syllabus/content/lessons]
+
+# AI Engineering's planning CSV: each module's objective (Skill row) and pedagogy.
+csv: "sources/ai-engineering-syllabus/docs/syllabus/New Syllabus AI Engineer - Planificación del programa.csv"
+
+# Packages that group readings, projects and companies (LearnPack packages are their own).
+packages:
+  python-lessons:
+    kind: readings
+    title: { en: Python readings, es: Lecturas de Python }
+  ai-engineering-lessons:
+    kind: readings
+    title: { en: AI Engineering readings, es: Lecturas de AI Engineering }
+  prompting-lessons:
+    kind: readings
+    title: { en: Prompting readings, es: Lecturas de prompting }
+  ai-engineering-projects:
+    kind: projects
+    title: { en: AI Engineering projects, es: Proyectos de AI Engineering }
+  ai-fluency-projects:
+    kind: projects
+    title: { en: AI Fluency projects, es: Proyectos de AI Fluency }
+  ai-engineering-companies:
+    kind: companies
+    title: { en: AI Engineering companies, es: Empresas de AI Engineering }
+    contexts: sources/ai-engineering-syllabus/content/contexts/07-trainning-rag
+
+# Syllabus items whose source the Asset doesn't give.
+items:
+  effective-prompts-guide:
+    reading:
+      en: sources/applied-ai-syllabus/content/module-2/effective-prompts-guide.md
+      es: sources/applied-ai-syllabus/content/module-2/prompts-efectivos.es.md
+  practical-prompt-engineering-mastery:
+    creator: learnpack-packages/prompt-engineering-practical-course
+  ai-eng-mcp-company-tools:
+    project: sources/ai-engineering-syllabus/content/projects/ai-eng-mcp-company-tools
+
+programs:
+  - key: ai-engineering
+    title: AI Engineering
+    summary: Build AI applications end to end, from the Python backend to RAG and agents with MCP, on your company's monorepo.
+    kind: bootcamp
+    conversation_language: en
+    pass_ratio: 0.8
+    syllabus: { file: programs/ai-engineering-for-devs-v2.json, slug: ai-engineering-for-devs, version: 2 }
+    modules:
+      - key: tu-empresa
+        title: Your company
+        summary: The program's four companies. Choose one; every milestone is built on it.
+        companies: ai-engineering-companies
+      - key: python-colecciones
+        title: Working with lists and dictionaries in Python
+        day: { file: programs/ai-engineering-for-devs-v2.json, position: 12 }
+        readings: python-lessons
+      - key: python-buenas-practicas
+        day: { file: programs/ai-engineering-for-devs-v2.json, position: 13 }
+        projects: ai-engineering-projects
+      - key: python-apis
+        title: Creating basic agents that integrate LLMs through APIs
+        day: { file: programs/ai-engineering-for-devs-v2.json, position: 16 }
+        readings: python-lessons
+      - key: models-training-rag
+        day: { file: programs/models-training-rag-v2.json, position: 8 }
+        overlay: { file: programs/ai-engineering-for-devs-v2.json, module: "9:models-training-rag.v2" }
+        csv: { day: 60, lang: es, translations: { en: "Use RAG techniques to build a model's knowledge base" } }
+        readings: ai-engineering-lessons
+        projects: ai-engineering-projects
+      - key: agentic-engineering
+        title: Connecting agents to systems with MCPs
+        day: { file: programs/agentic-engineering-v2.json, position: 2 }
+        overlay: { file: programs/ai-engineering-for-devs-v2.json, module: "10:agentic-engineering.v2" }
+        csv: { day: 62, lang: es, translations: { en: "Extend an agent's capabilities through MCPs" } }
+        projects: ai-engineering-projects
+
+  - key: ai-fluency
+    title: AI Fluency
+    summary: Use AI at work without writing code. Prompts that work, a personal assistant of your own and automations with n8n.
+    kind: course
+    conversation_language: en
+    pass_ratio: 0.8
+    syllabus: { file: programs/ai-fluency-v2.json, slug: ai-fluency, version: 2 }
+    modules:
+      - key: prompting
+        day: { file: programs/prompt-engineering-beginners-v2.json, position: 2 }
+        readings: prompting-lessons
+      - key: openclaw
+        day: { file: programs/basic-personal-assistants-with-openclaw-v2.json, position: 1 }
+        readings: ai-engineering-lessons
+        projects: ai-fluency-projects
+      - key: n8n
+        day: { file: programs/nocode-automatization-v2.json, position: 2 }
+      - key: n8n-proyecto
+        title: Professional mastery
+        day: { file: programs/nocode-automatization-v2.json, position: 5 }
+        projects: ai-fluency-projects

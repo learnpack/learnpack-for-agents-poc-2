@@ -1,0 +1,2 @@
+# Write your prompt here to ask the AI to act as an expert in a specific field.
+# Follow the steps in the lesson to define the role, ask a detailed question, and set the tone.

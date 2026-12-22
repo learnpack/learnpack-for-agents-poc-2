@@ -1,0 +1,62 @@
+# Universidad Demo's program, the demo's second tenant. All of its content is its own: each step is a copy of a
+# 4Geeks piece (packages universidad-demo-*, new ids, provenance `derived_from` the original), because content lives
+# within one tenant and enters another only as a copy with no live link (R13, R35). The faculty maintains its copies,
+# and accepting a change in one institution never changes another's content. The exercise sits inside a module of
+# kind `final-exam`, the university's PieceKind: its policy reaches the exercise without touching it.
+
+slug: programacion-1
+title: Programming I
+summary: The Faculty of Engineering's introductory course, from what programming is to your first function.
+kind: course
+conversation_language: en
+pass_ratio: 0.8
+
+# The copy brings the original's audited fix with it: '@' is also a string.
+content_fixes:
+  - unit: tipos-de-datos
+    question: 5
+    also_accept: [1]
+    note: In Python and JavaScript '@' is a string; the original package only accepts "Character".
+
+modules:
+  - slug: introduccion
+    title: Introduction
+    summary: What programming is.
+    units:
+      - slug: bienvenida
+        title: Welcome to programming
+        ref: { package: universidad-demo-introduccion, step: 00.0-welcome-to-programming }
+        minutes: 2
+        objectives: ["Know what the program will teach"]
+      - slug: que-es-programar
+        title: What is programming
+        ref: { package: universidad-demo-introduccion, step: 01.0-what-is-programming }
+        minutes: 4
+        objectives: ["Explain what a program is as a sequence of precise instructions"]
+      - slug: tipos-de-datos
+        title: Different kinds of information
+        ref: { package: universidad-demo-tipos-de-datos, step: 04.0-different-kinds-of-information }
+        minutes: 6
+        objectives: ["Tell integer, float, string, character and boolean apart"]
+        playbook:
+          misconceptions:
+            - Believing every number is a float, even when it counts whole things.
+            - Mixing up a boolean (yes/no) with a character or a string.
+          hints:
+            - Can there be 2.5 apples in a basket? What does that tell you about the type?
+            - A light has two states. Which data type has exactly two values?
+            - Integer counts whole things; float measures quantities with a fractional part; boolean is true or false.
+          rubric: ["Justifies the type by what the data represents, not by how it is written."]
+          strategies: [address_misconception, predict_first, connect_goal]
+
+  - slug: examen-final
+    title: Final exam
+    summary: A function that returns, solved on your own.
+    kind: final-exam
+    requires: [introduccion]
+    units:
+      - slug: funcion-que-retorna
+        title: A function that returns
+        ref: { package: universidad-demo-funciones, step: 07-Function-that-returns, kind: ide }
+        minutes: 8
+        objectives: ["Use return and the returned value"]

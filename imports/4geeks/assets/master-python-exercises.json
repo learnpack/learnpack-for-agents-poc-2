@@ -1,0 +1,45 @@
+{
+    "slug": "master-python-exercises",
+    "title": "Master Python by practice (interactive)",
+    "asset_type": "exercise",
+    "lang": "us",
+    "url": "https://github.com/4GeeksAcademy/master-python-programming-exercises",
+    "readme_url": "https://github.com/4GeeksAcademy/master-python-programming-exercises/blob/master/README.md",
+    "learnpack_deploy_url": "https://practice-python.learn-pack.com",
+    "template_url": "",
+    "solution_url": "",
+    "config": {
+        "bugsLink": "https://github.com/learnpack/learnpack/issues/new",
+        "description": {
+            "es": "Practica tus habilidades de python con esta serie de ejercicios interactivos y auto-evaluados.",
+            "us": "Practice your Python programming skills with this interactive and auto-graded set of exercises."
+        },
+        "difficulty": "easy",
+        "duration": 10,
+        "editor": {
+            "version": "5.0"
+        },
+        "graded": true,
+        "language": "python3",
+        "preview": "https://github.com/4GeeksAcademy/master-python-programming-exercises/blob/master/preview.gif?raw=true",
+        "projectType": "tutorial",
+        "repository": "https://github.com/4GeeksAcademy/master-python-programming-exercises",
+        "slug": "practice-python",
+        "telemetry": {
+            "batch": "https://breathecode.herokuapp.com/v1/assignment/me/telemetry?asset_id=146"
+        },
+        "title": {
+            "es": "Domina Python Practicando (interactivo)",
+            "us": "Master Python by practice (interactive)"
+        },
+        "videoSolutions": false
+    },
+    "all_translations": {
+        "es": "master-python-exercises-es",
+        "us": "master-python-exercises"
+    },
+    "intro_video_url": "",
+    "delivery_instructions": "",
+    "delivery_formats": "url",
+    "delivery_regex_url": ""
+}

@@ -1,0 +1,60 @@
+{
+    "slug": "todo-list-cli-python",
+    "title": "Todo List CLI with Python",
+    "asset_type": "project",
+    "lang": "us",
+    "url": "https://github.com/breatheco-de/exercise-todo-list-cli-python",
+    "readme_url": "https://github.com/breatheco-de/exercise-todo-list-cli-python/blob/master/README.md",
+    "learnpack_deploy_url": "",
+    "template_url": "https://github.com/4GeeksAcademy/python-hello",
+    "solution_url": "https://github.com/4GeeksAcademy/exercise-todo-list-cli-python/blob/main/.learn/solution/README.md",
+    "config": {
+        "delivery": {
+            "formats": [
+                "url"
+            ],
+            "instructions": "",
+            "regex": ""
+        },
+        "description": {
+            "es": "Crea una aplicaci\u00f3n de lista TODO de l\u00ednea de comandos en la que los usuarios puedan a\u00f1adir, eliminar, guardar y cargar tareas. Gestione tareas eficientemente con almacenamiento de archivos CSV. Interfaz sencilla con funciones Python para la gesti\u00f3n de tareas.",
+            "us": "Create a command-line TODO list app where users can add, delete, save, and load tasks. Manage tasks efficiently with CSV file storage. Simple interface with Python functions for task management."
+        },
+        "difficulty": "BEGINNER",
+        "duration": 8,
+        "gitpod": true,
+        "preview": "https://github.com/breatheco-de/exercise-todo-list-cli-python/blob/master/preview.gif?raw=true",
+        "projectType": "project",
+        "slug": "todo-list-cli-python",
+        "solution": {
+            "es": "https://github.com/4GeeksAcademy/exercise-todo-list-cli-python/blob/main/.learn/solution/README.md",
+            "us": "https://github.com/4GeeksAcademy/exercise-todo-list-cli-python/blob/main/.learn/solution/README.md"
+        },
+        "technologies": [
+            "python",
+            "command-line",
+            "csv",
+            "static-file-storage"
+        ],
+        "template_url": "https://github.com/4GeeksAcademy/python-hello",
+        "title": {
+            "es": "Todo List CLI con Python",
+            "us": "Todo List CLI with Python"
+        },
+        "video": {
+            "solution": {
+                "en": "https://www.loom.com/share/610516d1db32405a80fc43c7e5456634",
+                "es": "https://www.loom.com/share/610516d1db32405a80fc43c7e5456634",
+                "us": "https://www.loom.com/share/610516d1db32405a80fc43c7e5456634"
+            }
+        }
+    },
+    "all_translations": {
+        "es": "todo-list-cli-python-es",
+        "us": "todo-list-cli-python"
+    },
+    "intro_video_url": "",
+    "delivery_instructions": "",
+    "delivery_formats": "url",
+    "delivery_regex_url": ""
+}

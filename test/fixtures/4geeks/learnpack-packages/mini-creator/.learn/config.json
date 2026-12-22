@@ -1,0 +1,24 @@
+{
+  "config": {
+    "github": {
+      "repository": "demo-org/learnpacks",
+      "lastSyncSHA": "3333333333333333333333333333333333333333",
+      "pathPrefix": "learnpacks/mini-creator"
+    }
+  },
+  "exercises": [
+    {
+      "slug": "02.0-code",
+      "files": [
+        {
+          "name": "app.py",
+          "hidden": false
+        },
+        {
+          "name": "app.solution.hide.py",
+          "hidden": false
+        }
+      ]
+    }
+  ]
+}

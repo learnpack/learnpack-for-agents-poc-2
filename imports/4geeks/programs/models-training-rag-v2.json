@@ -1,0 +1,754 @@
+{
+    "days": [
+        {
+            "id": 1,
+            "label": {
+                "en": "Using prediction models",
+                "es": "Usar modelos de predicción"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3719,
+                    "slug": "introduction-to-machine-learning-en",
+                    "title": "Introduction to Machine Learning",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "introduccion-al-aprendizaje-automatico-es",
+                            "title": "Introducción al Aprendizaje Automático"
+                        },
+                        "us": {
+                            "slug": "introduction-to-machine-learning-en",
+                            "title": "Introduction to Machine Learning"
+                        }
+                    }
+                },
+                {
+                    "id": 3711,
+                    "slug": "a-brief-introduction-to-neural-networks-en",
+                    "title": "A Brief Introduction to Neural Networks",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "una-breve-introduccion-a-las-redes-neuronales-es",
+                            "title": "Una Breve Introducción a las Redes Neuronales"
+                        },
+                        "us": {
+                            "slug": "a-brief-introduction-to-neural-networks-en",
+                            "title": "A Brief Introduction to Neural Networks"
+                        }
+                    }
+                },
+                {
+                    "id": 3557,
+                    "slug": "pre-trained-models-find-evaluate-and-use-en",
+                    "title": "Pre-Trained Models: Find, Evaluate, and Use",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "modelos-preentrenados-encontrar-evaluar-y-usar-es",
+                            "title": "Modelos Preentrenados: Encontrar, Evaluar y Usar"
+                        },
+                        "us": {
+                            "slug": "pre-trained-models-find-evaluate-and-use-en",
+                            "title": "Pre-Trained Models: Find, Evaluate, and Use"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 1,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 3771,
+                    "slug": "ai-eng-sentiment-analysis-reviews",
+                    "title": "Sentiment Analysis on Customer Reviews — WeLoveReviews",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "ai-eng-sentiment-analysis-reviews-es",
+                            "title": "Análisis de Sentimiento en Reseñas de Clientes — WeLoveReviews"
+                        },
+                        "us": {
+                            "slug": "ai-eng-sentiment-analysis-reviews",
+                            "title": "Sentiment Analysis on Customer Reviews — WeLoveReviews"
+                        }
+                    }
+                }
+            ],
+            "description": {
+                "es": "Vas a entender qué es el aprendizaje automático y cómo los modelos de predicción extraen patrones a partir de datos etiquetados: dataset, target, features, tipos de aprendizaje, cuándo conviene una red neuronal y la diferencia entre clasificación y regresión. Aprenderás también a buscar, evaluar e integrar modelos preentrenados desde hubs públicos en una aplicación real, sin entrenar desde cero. Al final podrás enlazar una pregunta de negocio con el tipo de modelo adecuado y ejecutar un modelo descargado sobre datos de prueba en el proyecto del día. Antes de clase: si un modelo muestra 95% de precisión en HuggingFace pero falla con tus datos, ¿qué suposición sobre los datos se rompió?",
+                "us": "You will explore what machine learning is and how prediction models learn patterns from labeled data — from core vocabulary (dataset, target, features) through supervised learning, classification vs regression, and when neural networks actually earn their complexity. You will also learn how to find, evaluate, and integrate pre-trained models from public hubs into a real application without training from scratch. By the end you should feel capable of matching a business question to the right model type and running a downloaded model against your own sample data in today's project. Before class: if a model shows 95% accuracy on its hub page but fails on your data, what assumption about the data probably broke?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "machine-learning",
+                    "title": "Machine Learning"
+                },
+                {
+                    "slug": "data-analysis",
+                    "title": "Data Analysis"
+                },
+                {
+                    "slug": "technical-documentation",
+                    "title": "technical-documentation"
+                },
+                {
+                    "slug": "huggingface",
+                    "title": "huggingface"
+                },
+                {
+                    "slug": "transformers",
+                    "title": "transformers"
+                },
+                {
+                    "slug": "pytorch",
+                    "title": "pytorch"
+                },
+                {
+                    "slug": "sentiment-analysis",
+                    "title": "sentiment-analysis"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren fundamentos de ML—datasets, targets, features, aprendizaje supervisado vs no supervisado—y cuándo las redes neuronales aportan valor real. Practican el flujo de ocho pasos, distinguen clasificación de regresión e integran modelos preentrenados validando con muestras reales. La evaluación prioriza el encuadre del problema y la evidencia por encima del nombre del algoritmo.\n\n**Checkpoint de la clase:** cada estudiante puede explicar qué tipo de modelo encaja con la pregunta de negocio y demostrar un modelo descargado generando predicciones sobre una muestra separada en el proyecto del día.\n\n### Ritmo del debate\n\n1. Apertura → Aprender (vocabulario ML + encuadre supervisado) → Reflexionar (trade-offs de redes neuronales) → Tener en cuenta (desajuste de dominio, métricas) → Hacer (flujo de selección de modelos) → Evitar (antipatrones) → Cierre\n2. **Imprescindible:** aprendizaje supervisado definido por datos etiquetados, no por el nombre del algoritmo; el proceso de ocho pasos frente a \"elegir un algoritmo\"; elegir y validar modelos preentrenados antes de integrarlos\n3. **Si hay tiempo:** contrastar clasificación y regresión con un escenario concreto cada una\n4. **Tiempo orientativo:** ~50 min de debate + práctica de integración\n\n### Criterios de participación\n\n- Aporta ejemplos concretos que conecten conceptos del syllabus (dataset, target, etiquetas) con un escenario de predicción real\n- Cuestiona la elección de modelo de un compañero con evidencia (forma de los datos, tipo de problema), no solo con métricas de popularidad\n- Articula al menos un modo de fallo y cómo lo detectaría antes de desplegar\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Un producto despliega un modelo de predicción que brilló en la demo y luego cae la confianza del cliente. ¿Qué decisión previa (definición del problema, datos o elección del modelo) lo provocó con más probabilidad, y cómo lo demostrarías?\n\n#### Aprender\n\nVocabulario central de ML, el flujo de ocho pasos desde definir el problema hasta desplegar, y el aprendizaje supervisado como predicción a partir de ejemplos etiquetados—no como marca de algoritmo.\n\n**Preguntas reflexivas:**\n\n1. Para la pregunta de negocio del proyecto del día, ¿qué debe cumplirse en etiquetas y features para que el aprendizaje supervisado sea válido, y qué se rompe primero si esa suposición falla?\n2. ¿Qué alternativa más simple (reglas, baseline de clase mayoritaria) probarías antes de descargar un modelo neuronal, y qué evidencia te convencería de subir la complejidad?\n\n#### Reflexionar\n\nRedes neuronales como una herramienta más dentro del ML; la conversación de cuándo NO usar redes; equilibrio entre capacidad del modelo, volumen de datos e interpretabilidad para stakeholders.\n\n**Preguntas reflexivas:**\n\n1. ¿Dónde trazarías la línea entre un modelo clásico y una red neuronal para el caso del día—qué restricción (tamaño de datos, latencia, explicabilidad) inclina la balanza?\n2. Si eliges un modelo más pesado, ¿qué coste de segundo orden asume el equipo en mantenimiento, depuración o inferencia?\n\nSondeos del facilitador:\n\n- Si dicen \"las redes siempre son mejores,\" pregunta qué señal necesitarían de un baseline más simple para justificar la complejidad extra.\n- Si dicen \"fine-tuneamos después,\" pregunta qué pasa con los plazos de integración si el dominio de entrenamiento del modelo no coincide con sus datos.\n\n#### Tener en cuenta\n\nSplits train/validation/test y baselines antes de confiar en métricas; desajuste de dominio al adoptar modelos de hubs; precisión sola en datos desbalanceados; fijar versiones y probar con muestra propia primero.\n\n**Preguntas reflexivas:**\n\n1. Un modelo del hub muestra benchmarks fuertes—¿qué tres comprobaciones harías con *tus* datos antes de cablearlo al backend, y cuál bloquearía el merge?\n2. ¿Cómo detectarías una degradación silenciosa cuando la población en producción se aleja de los datos con los que se entrenó el modelo?\n\n#### Hacer\n\nAlinear tipo de modelo con el problema (clasificación → salida discreta, regresión → continua); integrar modelos preentrenados con paso de validación sobre muestras reales; cargar una vez al arranque, fijar versiones, preferir artefactos mantenidos en el hub.\n\n**Preguntas reflexivas:**\n\n1. Recorre el filtro de selección que usarías en un hub—descargas y estrellas son fáciles; ¿qué prueba observable te haría confiar en la salida sobre cinco filas del dataset del día?\n2. Tras la integración, ¿qué log o métrica única demostraría que las predicciones funcionan—no solo que el import tuvo éxito?\n\n#### Evitar\n\nEvaluar sobre datos de entrenamiento; tratar la precisión como suficiente; ignorar el cambio de distribución; cargar el modelo en cada petición; saltarse validación post-integración; adoptar modelos sin leer el contexto de entrenamiento.\n\n**Preguntas reflexivas:**\n\n1. Si la precisión luce perfecta el primer día, ¿qué antipatrón suele esconderse detrás de ese número en datos desbalanceados, y cómo lo expondrías?\n2. ¿Qué se rompe a nivel operativo si cada llamada a la API recarga un modelo preentrenado grande, y qué tan reversible es ese error de arquitectura?\n\nSondeos del facilitador:\n\n- Si dicen \"validamos en producción,\" pregunta quién paga el coste de predicciones erróneas antes de tener una auditoría por muestreo.\n- Si dicen \"cualquier modelo popular sirve,\" pregunta qué leerían en la ficha del modelo para refutar eso en menos de diez minutos.\n\n### Cierre — Excelencia como AI Engineer\n\n1. ¿Qué decisión del debate de hoy—encuadre del problema, tipo de modelo o disciplina de validación—defenderías en una code review para demostrar que aplicas modelos de predicción como ingeniero, no como quien descarga por moda?",
+                "us": "Students cover ML fundamentals—datasets, targets, features, supervised vs unsupervised learning—and when neural networks add value. They practice the eight-step ML workflow, distinguish classification from regression, and integrate pre-trained models with validation on real samples. Evaluation prioritizes problem framing and evidence over algorithm names.\n\n**Class checkpoint:** each student can explain which model type fits the business question and demonstrate a downloaded model producing predictions on a held-out sample in the day's project.\n\n### Debate pacing\n\n1. Opening → Learn (ML vocabulary + supervised framing) → Reflect (NN trade-offs) → Be aware of (domain mismatch, metrics) → Do (model selection workflow) → Avoid (anti-patterns) → Closing\n2. **Must-discuss:** supervised learning framed by labeled data, not algorithm name; the eight-step ML process vs \"pick an algorithm\"; choosing and validating pre-trained models before integration\n3. **If-time:** contrast classification vs regression with one concrete scenario each\n4. **Time guide:** ~50 min debate + practice integrating models\n\n### Participation criteria\n\n- Contributes concrete examples tying syllabus concepts (dataset, target, labels) to a real prediction scenario\n- Challenges a peer's model choice with evidence (data shape, problem type) rather than popularity metrics alone\n- Articulates at least one failure mode and how they'd detect it before shipping\n\n### Debate\n\n#### Opening — professional impact\n\n1. A product ships a prediction model that looked great in a demo—then customer trust drops. What decision upstream (problem definition, data, or model choice) most likely caused that, and how would you prove it?\n\n#### Learn\n\nCore ML vocabulary, the eight-step workflow from problem definition through deployment, and supervised learning as prediction from labeled examples—not algorithm branding.\n\n**Reflective questions:**\n\n1. For the business question in today's project, what must be true about your labels and features before supervised learning is even a valid approach—and what breaks first if that assumption fails?\n2. What simpler alternative (rules, baseline majority class) would you try before downloading a neural model, and what evidence would convince you to escalate complexity?\n\n#### Reflect\n\nNeural networks as one ML tool among many; the \"when NOT to use NNs\" conversation; trade-off between model capacity, data volume, and interpretability for stakeholders.\n\n**Reflective questions:**\n\n1. Where would you draw the line between a classical model and a neural network for today's use case—what constraint (data size, latency, explainability) tips the balance?\n2. If you choose a heavier model, what second-order cost hits your team in maintenance, debugging, or inference?\n\nFacilitator probes:\n\n- If they say \"neural nets are always better,\" ask what signal they'd need from a smaller baseline to justify the added complexity.\n- If they say \"we'll fine-tune later,\" ask what happens to integration timelines if the pretrained model's training domain doesn't match their data.\n\n#### Be aware of\n\nTrain/validation/test splits and baselines before trusting metrics; domain mismatch when adopting hub models; accuracy alone on imbalanced data; pinning versions and testing on your own sample first.\n\n**Reflective questions:**\n\n1. A hub model shows strong benchmark scores—what three checks on *your* data would you run before wiring it into the backend, and which failure would block merge?\n2. How would you detect silent degradation when the production population drifts from the data the model was trained on?\n\n#### Do\n\nMatch model type to problem (classification → discrete, regression → continuous); integrate pre-trained models with a validation step on real samples; load once at startup, pin versions, prefer maintained hub artifacts.\n\n**Reflective questions:**\n\n1. Walk through the selection filter you'd use on a model hub—downloads and stars are easy; what observable proof would make you trust output on five rows from today's dataset?\n2. After integration, what single log or metric would prove predictions are running correctly—not just that the import succeeded?\n\n#### Avoid\n\nEvaluating on training data; treating accuracy as sufficient; ignoring distribution shift; loading models per-request; skipping post-integration validation; adopting models without reading training context.\n\n**Reflective questions:**\n\n1. If accuracy looks perfect on day one, what anti-pattern most often hides behind that number on imbalanced data—and how would you expose it?\n2. What breaks operationally if every API call reloads a large pretrained model, and how reversible is that architectural mistake?\n\nFacilitator probes:\n\n- If they say \"we'll validate in production,\" ask who pays the cost of wrong predictions before you have a sample audit.\n- If they say \"any popular model will work,\" ask what they'd read on the model card to falsify that claim in under ten minutes.\n\n### Closing — Excellence as an AI Engineer\n\n1. What one decision from today's debate—problem framing, model type, or validation discipline—would you defend in a code review to show you're applying prediction models like an engineer, not cargo-culting a download?"
+            }
+        },
+        {
+            "id": 2,
+            "label": {
+                "en": "Preparing data for trainning",
+                "es": "Preparar datos para entrenamiento"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3718,
+                    "slug": "supervised-learning-prediction-with-labeled-dat-en",
+                    "title": "Supervised Learning: Prediction with Labeled Data",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "aprendizaje-supervisado-prediccion-con-datos-et-es",
+                            "title": "Aprendizaje Supervisado: Predicción con Datos Etiquetados"
+                        },
+                        "us": {
+                            "slug": "supervised-learning-prediction-with-labeled-dat-en",
+                            "title": "Supervised Learning: Prediction with Labeled Data"
+                        }
+                    }
+                },
+                {
+                    "id": 3558,
+                    "slug": "preparing-data-for-model-training-en",
+                    "title": "Preparing Data for Model Training",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "preparando-datos-para-el-entrenamiento-del-mode-es",
+                            "title": "Preparando Datos para el Entrenamiento del Modelo"
+                        },
+                        "us": {
+                            "slug": "preparing-data-for-model-training-en",
+                            "title": "Preparing Data for Model Training"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 2,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender cómo los datos ingeridos se vuelven aptos para entrenar: transformación con limpieza, validación, normalización, enriquecimiento, deduplicación y reglas de negocio, y carga en el destino correcto — warehouse, feature store o knowledge base. Harás un EDA asistido por IA sobre un dataset real, construirás pasos de preprocesamiento reproducibles y documentarás cada decisión en tu entrega. Antes de clase: si codificaras ciudades como 1, 2, 3, ¿qué relación falsa aprendería el modelo — y qué señal perderías al eliminar nulos sin investigarlos?",
+                "us": "You will learn how ingested data becomes training-ready through transformation (cleaning, validation, normalization, enrichment, deduplication, business rules) and loading into the right target — warehouse, feature store, or knowledge base. You will run an AI-assisted EDA on a real dataset, build reproducible preprocessing steps, and document every decision in your deliverable. Before class: if you encoded cities as 1, 2, 3, what false relationship would a model learn — and what signal might you destroy by dropping nulls without investigating them first?"
+            },
+            "key-concepts": [],
+            "technologies": [],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren la puerta de preparación de datos antes del entrenamiento: transformar datos ingeridos (limpieza, validación, normalización, enriquecimiento, deduplicación, reglas de negocio), cargarlos en destinos adecuados (datalake, warehouse, feature store, knowledge base) y por qué garbage-in-garbage-out convierte este paso en el último checkpoint antes de tocar algoritmos. La entrega del día aplica estos conceptos con EDA asistido por IA y pipelines de preprocesamiento reproducibles. Prioriza razonamiento sobre memorización; valora transformaciones documentadas en código por encima de arreglos ad hoc.\n\n**Checkpoint de la clase:** Cada estudiante puede explicar una decisión de transformación (qué, por qué, dónde corre en el pipeline) y defender cómo evitó filtración train/test en su entrega.\n\n### Ritmo del debate\n\n1. **Imprescindible (~35 min):** transformación tras la ingesta — qué incluye \"modify\" y para qué sirve cada paso; elegir destinos de carga (feature store vs warehouse vs knowledge base); riesgos de filtración cuando el preprocesamiento vive fuera del pipeline.\n2. **Si hay tiempo (~10 min):** datos faltantes como señal vs ruido; documentar transformaciones en código vs conocimiento tribal.\n3. **Práctica (~15 min):** los estudiantes bosquejan o revisan su pipeline de preprocesamiento para la entrega del día antes de codificar.\n\n**Guía de tiempo:** ~45–60 min de debate + práctica.\n\n### Puente dentro del módulo\n\n- Aplicar modelos de predicción en casos reales → preparar los datos que esos modelos necesitan de verdad: limpios, escalados, codificados y persistidos sin filtración.\n\n### Criterios de participación\n\n- Aporta al menos un trade-off o modo de fallo ligado a un paso concreto de transformación (no un \"hay que limpiar los datos\" genérico).\n- Cuestiona la suposición de un compañero con evidencia — métrica, chequeo de esquema u observación — no solo opinión.\n- Conecta una decisión de preprocesamiento con dónde aterrizan los datos transformados (sistema destino) y qué se rompe si esa elección es incorrecta.\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Un modelo sale con 94% de precisión offline pero falla en producción — ¿cuál es el primer lugar que inspeccionas antes de culpar al algoritmo, y qué te convencería de que el problema está aguas arriba en la preparación de datos?\n\n#### Aprender\n\nTransformación como puente entre ingesta y entrenamiento; el paso modify (limpieza, validación, normalización, enriquecimiento, deduplicación, reglas de negocio); destinos de carga y su rol (datalake, warehouse, analytics DB, feature store, knowledge base).\n**Preguntas reflexivas:**\n\n1. ¿Qué debe ser cierto sobre tus datos ingeridos antes de que normalizar o enriquecer aporte valor — y cómo verificarías esa suposición antes de escribir una sola regla de transformación?\n2. Si dos destinos de carga pudieran almacenar tu salida, ¿qué criterios te harían elegir un feature store frente a un warehouse general para este caso de entrenamiento?\n\n#### Reflexionar\n\nGarbage-in-garbage-out como última puerta antes de los algoritmos; tensiones entre limpieza agresiva (velocidad, simplicidad) y preservar señal (valores faltantes, casos límite); enriquecimiento que ayuda al entrenamiento vs enriquecimiento que codifica información futura.\n**Preguntas reflexivas:**\n\n1. ¿Dónde trazarías la línea entre deduplicar registros para estabilizar el entrenamiento y eliminar filas que llevan variación legítima del negocio — y quién paga el coste si la trazas mal?\n2. Si enriqueces features con datos externos disponibles solo después del momento de predicción, ¿qué efecto de segundo orden golpea tu modelo en despliegue?\n\nSondeos del facilitador:\n\n- Si dicen \"eliminemos los nulos para simplificar el pipeline,\" pregunta qué patrón en la propia ausencia de datos podría ser la columna más predictiva — y cómo lo probarían antes de borrar.\n- Si dicen \"normalizamos todo por consistencia,\" pregunta qué tipos de columna nunca deben escalarse igual y qué orden falso aprendería un modelo si lo hicieras.\n\n#### Tener en cuenta\n\nValidación de esquema y tipos en la ingesta; datos faltantes que a menudo llevan señal; fit solo en train para scalers y encoders; preprocesamiento fuera del pipeline como vía garantizada de filtración.\n**Preguntas reflexivas:**\n\n1. Un conjunto de validación de repente se ve \"demasiado bueno\" tras un cambio de preprocesamiento — ¿qué tres vías de filtración auditarías primero y qué log o artefacto probaría cada una inocente o culpable?\n2. ¿Qué modo de fallo aparece cuando guardas el modelo entrenado pero no el scaler o encoder ajustado — y cómo lo descubriría un equipo downstream?\n\n#### Hacer\n\nAjustar scalers y encoders solo con datos de entrenamiento y aplicar a validación y test; validar esquema en ingesta antes de transformar; documentar cada regla de transformación como código ejecutable, no conocimiento tribal; encapsular preprocesamiento dentro del pipeline para que la validación cruzada sea honesta.\n**Preguntas reflexivas:**\n\n1. ¿Qué chequeo automatizado — aserción de esquema, snapshot de distribución, delta de filas — te convencería de que una transformación corrió bien en el batch de hoy sin inspeccionar columna por columna?\n2. Si debes elegir entre una transformación rápida en notebook y un script de pipeline reutilizable para la entrega, ¿qué trade-off aceptas hoy y qué reversibilidad exiges antes de mergear?\n\n#### Evitar\n\nEliminar nulos sin investigar por qué existen; codificar categóricas como enteros ordinales (ciudades como 1/2/3); preprocesar fuera del pipeline; guardar solo el modelo sin artefactos scaler/encoder; llamar `.fit()` sobre datos de test en cualquier momento.\n**Preguntas reflexivas:**\n\n1. Tu compañero dice que la codificación ordinal \"está bien porque los árboles no dependen de la escala\" — ¿qué fallo concreto demostrarías con un contraejemplo y cómo lo probarías en un holdout?\n2. ¿Qué se rompe en producción seis meses después cuando las reglas de transformación viven solo en hilos de Slack en lugar de código versionado — y quién asume el incidente?\n\nSondeos del facilitador:\n\n- Si dicen \"ya limpiamos en el notebook, el pipeline puede esperar,\" pregunta qué pasa con tus scores de validación cruzada cuando esa celda corrió sobre el dataset completo antes del split — y cómo reproducirían el bug.\n- Si dicen \"los valores faltantes siempre son ruido,\" pide un dominio donde la ausencia es la señal y qué test distinguiría ruido de missingness informativa.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Mirando la cadena de preprocesamiento de tu entrega, ¿qué transformación defenderías en code review ante un ML engineer senior — y cuál marcarías como deuda técnica antes de entrenar cualquier modelo sobre ella?",
+                "us": "Students cover the data-preparation gate before training: transforming ingested data (cleaning, validation, normalization, enrichment, deduplication, business rules), loading into appropriate targets (datalake, warehouse, feature store, knowledge base), and why garbage-in-garbage-out makes this the last checkpoint before touching algorithms. Today's deliverable applies these concepts through AI-assisted EDA and reproducible preprocessing pipelines. Prioritize reasoning over memorization; reward documented, code-based transformations over ad-hoc fixes.\n\n**Class checkpoint:** Each student can explain one transformation decision (what, why, where it runs in the pipeline) and defend how they prevented train/test leakage in their deliverable.\n\n### Debate pacing\n\n1. **Must-discuss (~35 min):** data transformation after ingest — what \"modify\" includes and why each step exists; choosing load targets (feature store vs warehouse vs knowledge base); leakage risks when preprocessing lives outside the pipeline.\n2. **If time (~10 min):** missing data as signal vs noise; documenting transformations as code vs tribal knowledge.\n3. **Practice (~15 min):** students sketch or review their preprocessing pipeline for the day's project before coding.\n\n**Time guide:** ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- Applying prediction models in real cases → preparing the data those models actually need: clean, scaled, encoded, and persisted without leakage.\n\n### Participation criteria\n\n- Contributes at least one trade-off or failure-mode example tied to a concrete transformation step (not generic \"clean data is good\").\n- Challenges a peer's assumption with evidence — a metric, schema check, or observable signal — not opinion alone.\n- Connects a preprocessing decision to where transformed data lands (target system) and what breaks if that choice is wrong.\n\n### Debate\n\n#### Opening — professional impact\n\n1. A model ships with 94% offline accuracy but fails in production — what is the first place you inspect before blaming the algorithm, and what would convince you the problem is upstream in data preparation?\n\n#### Learn\n\nTransformation as the bridge between ingest and training; the modify step (cleaning, validation, normalization, enrichment, deduplication, business rules); load targets and their roles (datalake, warehouse, analytics DB, feature store, knowledge base).\n**Reflective questions:**\n\n1. What must already be true about your ingested data before normalization or enrichment adds value — and how would you verify that assumption before writing a single transformation rule?\n2. If two load targets could both store your output, what criteria would make you pick a feature store over a general warehouse for this training use case?\n\n#### Reflect\n\nGarbage-in-garbage-out as the last gate before algorithms; competing priorities between aggressive cleaning (speed, simplicity) and preserving signal (missing values, edge cases); enrichment that helps training vs enrichment that encodes future information.\n**Reflective questions:**\n\n1. Where would you draw the line between deduplicating records to stabilize training and removing rows that carry legitimate business variation — and who pays the cost if you draw it wrong?\n2. If you enrich features using external data available only after the prediction moment, what second-order effect hits your model at deployment time?\n\nFacilitator probes:\n\n- If they say \"just drop nulls to keep the pipeline simple,\" ask what pattern in the missingness itself might be the most predictive column — and how they'd test that before deleting.\n- If they say \"we'll normalize everything for consistency,\" ask which column types must never be scaled the same way and what false ordering a model would learn if you did.\n\n#### Be aware of\n\nSchema and data-type validation at ingestion; missing data often carrying signal; fit-on-train-only for scalers and encoders; preprocessing outside the pipeline as a guaranteed leakage path.\n**Reflective questions:**\n\n1. A validation set suddenly looks \"too good\" after a preprocessing change — what three leakage paths would you audit first, and what log or artifact would prove each one innocent or guilty?\n2. What failure mode appears when you save the trained model but not the fitted scaler or encoder — and how would a downstream team discover it?\n\n#### Do\n\nFit scalers and encoders on training data only, then apply to validation and test; validate schema at ingestion before transformation; document every transformation rule as executable code, not tribal knowledge; encapsulate preprocessing inside the pipeline so cross-validation stays honest.\n**Reflective questions:**\n\n1. What single automated check — schema assertion, distribution snapshot, row-count delta — would convince you a transformation ran correctly on today's batch without manually inspecting every column?\n2. If you must choose between a quick notebook transformation and a reusable pipeline script for the deliverable, what trade-off do you accept today and what reversibility do you demand before merging?\n\n#### Avoid\n\nDropping nulls without investigating why they exist; encoding categoricals as ordered integers (cities as 1/2/3); preprocessing outside the pipeline; saving only the model without scaler/encoder artifacts; calling `.fit()` on test data at any point.\n**Reflective questions:**\n\n1. Your teammate argues ordinal encoding is \"fine because tree models don't care about scale\" — what specific failure would you demonstrate with a counterexample, and how would you prove it in a holdout set?\n2. What breaks in production six months later when transformation rules live only in Slack threads instead of versioned code — and who owns the incident?\n\nFacilitator probes:\n\n- If they say \"we already cleaned it in the notebook, the pipeline can come later,\" ask what happens to your cross-validation scores when that notebook cell ran on the full dataset before the split — and how they'd reproduce the bug.\n- If they say \"missing values are always noise,\" ask for one domain where absence is the signal and what test would distinguish noise from informative missingness.\n\n### Closing — Excellence as an AI Engineer\n\n1. Looking at your deliverable's preprocessing chain, which single transformation would you defend in a code review to a senior ML engineer — and which one would you flag as technical debt before training any model on it?"
+            }
+        },
+        {
+            "id": 3,
+            "label": {
+                "en": "Classification models",
+                "es": "Modelos de clasificación"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3715,
+                    "slug": "classification-models-en",
+                    "title": "Classification Models",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "modelos-de-clasificacion-es",
+                            "title": "Modelos de Clasificación"
+                        },
+                        "us": {
+                            "slug": "classification-models-en",
+                            "title": "Classification Models"
+                        }
+                    }
+                },
+                {
+                    "id": 3560,
+                    "slug": "training-a-classification-model-en",
+                    "title": "Training a Classification Model",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "entrenando-un-modelo-de-clasificacion-es",
+                            "title": "Entrenando un Modelo de Clasificación"
+                        },
+                        "us": {
+                            "slug": "training-a-classification-model-en",
+                            "title": "Training a Classification Model"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 3,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 444,
+                    "slug": "image-classifier-project-tutorial",
+                    "title": "image-classifier-project-tutorial",
+                    "mandatory": false,
+                    "translations": {
+                        "es": {
+                            "slug": "proyecto-tutorial-de-clasificador-de-imagenes",
+                            "title": "Proyecto Tutorial de Clasficador de Imagenes"
+                        },
+                        "us": {
+                            "slug": "image-classifier-project-tutorial",
+                            "title": "image-classifier-project-tutorial"
+                        }
+                    }
+                },
+                {
+                    "id": 439,
+                    "slug": "k-means-project-tutorial",
+                    "title": "K-means Project Tutorial",
+                    "mandatory": false,
+                    "translations": {
+                        "es": {
+                            "slug": "proyecto-tutorial-k-medias",
+                            "title": "Proyecto Tutorial K-Medias"
+                        },
+                        "us": {
+                            "slug": "k-means-project-tutorial",
+                            "title": "K-means Project Tutorial"
+                        }
+                    }
+                }
+            ],
+            "description": {
+                "es": "Vas a aprender cómo los modelos de clasificación predicen categorías, cuándo elegir árboles de decisión vs ensamblajes, y cómo entrenar con scikit-learn — preprocesar nulos, dividir con estratificación en train/validación/test, escalar y evaluar con matriz de confusión (binario) o accuracy (multiclase). Lo aplicarás en un clasificador de reseñas, partiendo de un baseline simple antes de subir complejidad. Antes de clase: si tu modelo alcanza 95% de precisión al primer intento, ¿qué investigarías antes de celebrar — y por qué debes dividir antes de escalar?",
+                "us": "You will learn how classification models predict categories, when to choose decision trees vs tree ensembles, and how to train with scikit-learn — preprocessing nulls, stratified train/validation/test splits, scaling, and evaluation via confusion matrix (binary) or accuracy (multiclass). You will apply this in a review-classifier project, building from a simple baseline before reaching for complexity. Before class: if your model hits 95% accuracy on the first try, what would you investigate before celebrating — and why must you split before scaling?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "data-science",
+                    "title": "Data Science"
+                },
+                {
+                    "slug": "machine-learning",
+                    "title": "Machine Learning"
+                },
+                {
+                    "slug": "education",
+                    "title": "Education"
+                },
+                {
+                    "slug": "quizzes",
+                    "title": "quizzes"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren fundamentos de clasificación: cómo los modelos predicen categorías, elección de algoritmo (árboles de decisión vs ensamblajes con casos reales), y flujo de entrenamiento con scikit-learn — manejo de nulos, splits estratificados train/validación/test, escalado y evaluación (matriz de confusión en binario, accuracy en multiclase). La entrega del día aplica estos pasos en un clasificador de reseñas. Prioriza criterio sobre defaults: elegir algoritmo es una decisión, entrenar es el inicio del proceso, y el conjunto de test no se toca.\n\n**Checkpoint de la clase:** Cada estudiante puede defender una elección de algoritmo en su entrega, explicar el orden dividir-escalar y interpretar una métrica de evaluación sin mirar el test durante el tuning.\n\n### Ritmo del debate\n\n1. **Imprescindible (~35 min):** cómo funciona la clasificación y cuándo elegir árboles vs ensamblajes; splits estratificados y qué se rompe con clases desbalanceadas; dividir primero y transformar después vs escalar antes de dividir.\n2. **Si hay tiempo (~10 min):** patrón baseline antes de complejidad; desconfianza ante 95% \"fácil\" (filtración, desbalanceo); lectura de matriz de confusión en binario.\n3. **Práctica (~15 min):** los estudiantes bosquejan split train/val/test + plan de baseline para la entrega.\n\n**Guía de tiempo:** ~45–60 min de debate + práctica.\n\n### Puente dentro del módulo\n\n- Preparar datos para el entrenamiento → elegir algoritmo y ejecutar un ciclo honesto de entrenamiento/evaluación sobre esos datos preparados.\n\n### Criterios de participación\n\n- Nombra un trade-off concreto al elegir árbol de decisión vs ensamblaje — no un \"los ensamblajes siempre ganan.\"\n- Usa evidencia (métrica, distribución del split, celda de la matriz de confusión) para respaldar una afirmación sobre calidad o fallo del modelo.\n- Identifica al menos un momento en que tocar el conjunto de test invalidaría el experimento.\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Un stakeholder pide \"el modelo más preciso\" — ¿qué pregunta haces primero sobre el coste de negocio de falsos positivos vs falsos negativos, y cómo cambia eso la métrica en la que confías para un clasificador binario?\n\n#### Aprender\n\nClasificación como predicción de categoría; árboles de decisión vs ensamblajes y cuándo encajan en escenarios reales; flujo scikit-learn — preprocesar nulos, splits estratificados, escalado, loop de entrenamiento; evaluación con matriz de confusión (binario) y accuracy (multiclase).\n**Preguntas reflexivas:**\n\n1. ¿Qué debe ser cierto sobre la distribución de etiquetas antes de que el split estratificado te proteja de verdad — y cómo verificarías las proporciones de clase en train, validación y test?\n2. Si un árbol es interpretable pero un ensamblaje gana 3 puntos de accuracy, ¿qué supuestos sobre stakeholders y mantenimiento te inclinarían hacia uno u otro?\n\n#### Reflexionar\n\nElección de algoritmo como decisión, no default; entrenar como inicio de iteración; desconfiar de victorias fáciles (filtración, desbalanceo); lo mejor matemáticamente ≠ lo mejor para la empresa; el test como representante sagrado de la realidad futura.\n**Preguntas reflexivas:**\n\n1. Tu score de validación sigue subiendo mientras el test se estanca — ¿dónde trazas la línea entre tuning sano y sobreentrenamiento, y qué señal te haría parar?\n2. Un modelo supera al baseline un 1% pero añade un ensamblaje opaco — ¿qué costes de segundo orden (ops, explicabilidad, reentrenamiento) te harían rechazar el modelo \"mejor\"?\n\nSondeos del facilitador:\n\n- Si dicen \"95% al primer intento, listo,\" pregunta si la estratificación se mantuvo, si alguna columna filtró la etiqueta y qué score obtuvo un baseline tonto.\n- Si dicen \"ajustamos hasta que el test suba,\" pregunta quién destruyó el experimento y qué conjunto debió usarse en su lugar.\n\n#### Tener en cuenta\n\nDesbalanceo de clases al estratificar; sobreentrenamiento con validación bien usada vs test tocado; valores vacíos con significado de negocio; escalado para comparar variables en unidades similares.\n**Preguntas reflexivas:**\n\n1. Las clases van 95/5 — ¿qué modo de fallo aparece en un split aleatorio sin estratificación y qué verías en la matriz de confusión que lo delata?\n2. Una columna tiene 40% de nulos — ¿qué se rompe si borras esas filas masivamente vs rellenar con constante tipo \"Desconocido,\" y cómo decides qué camino preserva señal?\n\n#### Hacer\n\nDividir primero, transformar después; mantener proporciones de clase idénticas en train, validación y test; entrenar baseline simple antes de ensamblajes avanzados; tratar nulos con imputación con sentido de negocio; escalar tras el split con fit solo en train; evaluar binario con matriz de confusión, multiclase con accuracy.\n**Preguntas reflexivas:**\n\n1. ¿Qué artefacto — log del split, alcance del fit del scaler, score del baseline — convencería a un revisor de que tu entrega siguió un protocolo honesto?\n2. Si debes entregar mañana, ¿qué baseline mínimo más una métrica reportarías para demostrar que el modelo complejo se ganó su complejidad?\n\n#### Evitar\n\nEscalar antes de dividir; borrar masivamente filas o columnas por valores vacíos; lanzar ensamblajes avanzados el primer día sin punto de referencia; ignorar desbalanceo; tunear o elegir modelos mirando el conjunto de test.\n**Preguntas reflexivas:**\n\n1. Un compañero escaló el dataset completo y luego dividió — ¿qué vía de filtración se abrió y cómo te mentirían los scores de validación sobre generalización?\n2. Saltaste el baseline y fuiste directo al ensamblaje — ¿qué pregunta ya no puedes responder cuando stakeholders preguntan \"¿vale la pena la complejidad?\"\n\nSondeos del facilitador:\n\n- Si dicen \"accuracy basta en multiclase,\" pregunta qué pasa cuando una clase es el 90% de filas y el modelo predice solo la mayoría — y qué mostraría la matriz de confusión aun con accuracy alta.\n- Si dicen \"los nulos no sirven, bórralos,\" pide un dominio donde la ausencia es predictiva y cómo borrar filas cambia el balance de clases que creías estratificar.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Mirando tu entrega, ¿qué decisión — algoritmo, estrategia de split o tratamiento de nulos — revisarías primero si las etiquetas en producción derivan en seis meses, y qué métrica probaría que acertaste al cambiarla?",
+                "us": "Students cover classification fundamentals: how models predict categories, algorithm choice (decision trees vs tree ensembles with real-use cases), and scikit-learn training workflow — null handling, stratified train/validation/test splits, scaling, and evaluation (confusion matrix for binary, accuracy for multiclass). The day's deliverable applies these steps on a review-classifier project. Prioritize judgment over defaults: algorithm choice is a decision, fitting is the start of a process, and the test set stays untouched.\n\n**Class checkpoint:** Each student can defend one algorithm choice for their deliverable, explain their split-and-scale order, and interpret one evaluation metric without peeking at the test set during tuning.\n\n### Debate pacing\n\n1. **Must-discuss (~35 min):** how classification works and when to pick decision trees vs ensembles; stratified splits and what breaks when classes are uneven; split-first-then-transform vs scaling before splitting.\n2. **If time (~10 min):** baseline-before-complexity pattern; suspicion of \"easy\" 95% scores (leakage, imbalance); confusion matrix reading for binary problems.\n3. **Practice (~15 min):** students sketch train/val/test split + baseline model plan for the deliverable.\n\n**Time guide:** ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- Preparing data for model training → selecting an algorithm and running an honest training/evaluation loop on that prepared data.\n\n### Participation criteria\n\n- Names a concrete trade-off when choosing decision tree vs ensemble — not \"ensembles are always better.\"\n- Uses evidence (metric, split distribution, confusion matrix cell) to support a claim about model quality or failure.\n- Identifies at least one moment where touching the test set would invalidate the experiment.\n\n### Debate\n\n#### Opening — professional impact\n\n1. A stakeholder asks for \"the most accurate model\" — what question do you ask first about the business cost of false positives vs false negatives, and how does that reshape which metric you trust for a binary classifier?\n\n#### Learn\n\nClassification as category prediction; decision trees vs tree ensembles and when each fits real company scenarios; scikit-learn workflow — preprocessing nulls, stratified splits, scaling, training loop; evaluation with confusion matrix (binary) and accuracy (multiclass).\n**Reflective questions:**\n\n1. What must be true about your label distribution before stratified splitting actually protects you — and how would you verify class proportions across train, validation, and test?\n2. If a decision tree is interpretable but an ensemble wins on accuracy by 3 points, what assumptions about stakeholders and maintenance would push you toward one over the other?\n\n#### Reflect\n\nAlgorithm choice as a decision, not a default; fitting as the beginning of iteration; distrusting easy wins (leakage, imbalance); mathematically best ≠ best for the business; the test set as sacred stand-in for future reality.\n**Reflective questions:**\n\n1. Your validation score keeps improving while test performance stalls — where do you draw the line between healthy tuning and overfitting, and what signal would make you stop?\n2. A model beats the baseline by 1% but adds a black-box ensemble — what second-order costs (ops, explainability, retraining) would make you reject the \"better\" model?\n\nFacilitator probes:\n\n- If they say \"95% on first run, we're done,\" ask whether stratification held, whether any column leaked the label, and what a dumb baseline scored for comparison.\n- If they say \"we'll tune until test accuracy peaks,\" ask who destroyed the experiment and what dataset should have been used instead.\n\n#### Be aware of\n\nClass imbalance when stratifying splits; overfitting when validation is used correctly vs when test is touched; empty values that carry business meaning; scaling variables so the model compares fairly across units.\n**Reflective questions:**\n\n1. Classes are 95/5 in your dataset — what failure mode appears in a random split without stratification, and what would you see in the confusion matrix that exposes it?\n2. A column has 40% nulls — what breaks if you mass-delete those rows vs filling with a constant like \"Unknown,\" and how would you decide which path preserves signal?\n\n#### Do\n\nSplit first, transform after; maintain identical class proportions across train, validation, and test; train a simple baseline before advanced ensembles; handle nulls with business-aware imputation; scale after splitting using fit-on-train-only; evaluate binary problems with confusion matrix, multiclass with accuracy.\n**Reflective questions:**\n\n1. What single artifact — split log, scaler fit scope, baseline score — would convince a reviewer your deliverable followed an honest training protocol?\n2. If you must ship tomorrow, what minimum baseline plus one metric would you report to prove the complex model earned its complexity?\n\n#### Avoid\n\nScaling before splitting; mass-deleting rows or columns because of empty values; launching advanced ensembles on day one without a reference point; ignoring class imbalance; tuning or selecting models based on test-set performance.\n**Reflective questions:**\n\n1. A teammate scaled the full dataset then split — what leakage path opened and how would validation scores lie to you about generalization?\n2. You skipped the baseline and went straight to an ensemble — what question can you no longer answer when stakeholders ask \"is this worth the complexity?\"\n\nFacilitator probes:\n\n- If they say \"accuracy is enough for multiclase,\" ask what happens when one class is 90% of rows and the model predicts only the majority — and what the confusion matrix would show even with high accuracy.\n- If they say \"nulls are useless, delete them,\" ask for a domain where absence is predictive and how deleting rows changes the class balance you thought you stratified.\n\n### Closing — Excellence as an AI Engineer\n\n1. Looking at your deliverable, which decision — algorithm, split strategy, or null treatment — would you revisit first if production labels drift six months from now, and what metric would prove you were right to change it?"
+            }
+        },
+        {
+            "id": 4,
+            "label": {
+                "en": "Time series & Regression models",
+                "es": "Modelos de regresión y series temporales"
+            },
+            "lessons": [
+                {
+                    "id": 440,
+                    "slug": "time-series",
+                    "title": "Time Series",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "series-de-tiempo",
+                            "title": "Series de Tiempo"
+                        },
+                        "us": {
+                            "slug": "time-series",
+                            "title": "Time Series"
+                        }
+                    }
+                },
+                {
+                    "id": 441,
+                    "slug": "exploring-time-series",
+                    "title": "Exploring Time Series",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "explorando-series-de-tiempo",
+                            "title": "Explorando Series de Tiempo"
+                        },
+                        "us": {
+                            "slug": "exploring-time-series",
+                            "title": "Exploring Time Series"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3716,
+                    "slug": "regression-models-en",
+                    "title": "Regression Models",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "modelos-de-regresion-es",
+                            "title": "Modelos de Regresión"
+                        },
+                        "us": {
+                            "slug": "regression-models-en",
+                            "title": "Regression Models"
+                        }
+                    }
+                },
+                {
+                    "id": 3717,
+                    "slug": "training-a-regression-model-with-scikit-learn-en",
+                    "title": "Training a Regression Model with scikit-learn",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "entrenando-un-modelo-de-regresion-con-scikit-le-es",
+                            "title": "Entrenando un modelo de regresión con scikit-learn"
+                        },
+                        "us": {
+                            "slug": "training-a-regression-model-with-scikit-learn-en",
+                            "title": "Training a Regression Model with scikit-learn"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 4,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender cómo los modelos de regresión predicen números, cuándo elegir Random Forest vs XGBoost (y en qué difieren árboles/ensamblajes respecto a clasificación), y cómo entrenar con scikit-learn — nulos, splits train/validación/test, escalado y un stack de métricas: Gini, K2, PSI (deriva, no precisión), más MSE como secundaria. Lo aplicarás en una entrega transversal: entrenar con datos históricos de la empresa, reservar años recientes para comparar y visualizar predicciones con bandas de incertidumbre. Antes de clase: si el PSI sube pero el Gini se mantiene, ¿qué se rompió — y por qué entrenar un baseline lineal antes de ir a XGBoost?",
+                "us": "You will learn how regression models predict numbers, when to choose Random Forest vs XGBoost (and how trees/ensembles differ from classification), and how to train with scikit-learn — null handling, train/validation/test splits, scaling, and a metric stack: Gini, K2, PSI (drift, not accuracy), plus MSE as secondary. You will apply this in a transversal deliverable: train on historical company data, hold out recent years for comparison, and visualize predictions with uncertainty bands. Before class: if PSI rises but Gini stays flat, what broke — and why must you train a linear baseline before reaching for XGBoost?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "machine-learning",
+                    "title": "Machine Learning"
+                },
+                {
+                    "slug": "python",
+                    "title": "Python"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren fundamentos de regresión: predecir números, elección de algoritmo (Random Forest vs XGBoost, árboles/ensamblajes con promedios en hojas, no etiquetas de clase), flujo scikit-learn — nulos, tres splits, escalado — y evaluación más allá de un solo error: Gini, K2, PSI (deriva de inputs, no calidad de predicción), MSE como secundaria. La entrega transversal entrena con ventas históricas de la empresa, reserva años recientes y visualiza pronósticos con variabilidad. Prioriza criterio en contexto de negocio: elegir algoritmo es decisión; las métricas deben combinar rendimiento y estabilidad.\n\n**Checkpoint de la clase:** Cada estudiante puede defender una elección de algoritmo, explicar qué mide PSI vs Gini y describir cómo su entrega separa años de entrenamiento del conjunto final de comparación sin tunear sobre este último.\n\n### Ritmo del debate\n\n1. **Imprescindible (~35 min):** regresión vs clasificación a nivel de árbol; Random Forest como baseline de ensamble vs XGBoost para máximo rendimiento; stack de métricas — Gini, K2, PSI (deriva ≠ precisión), limitaciones del MSE; traducir error a impacto de negocio.\n2. **Si hay tiempo (~10 min):** patrón baseline lineal primero; holdout-then-CV; split temporal (años viejos entrenan, recientes comparan) vs split aleatorio en datos tipo series temporales.\n3. **Práctica (~15 min):** los estudiantes bosquejan stack de métricas + plan de baseline para la entrega antes de codificar.\n\n**Guía de tiempo:** ~45–60 min de debate + práctica.\n\n### Puente dentro del módulo\n\n- Seleccionar y entrenar modelos de clasificación → regresión con la misma disciplina de aprendizaje supervisado, pero métricas y preguntas de stakeholders pasan de categorías a números y deriva.\n\n### Criterios de participación\n\n- Nombra un trade-off concreto entre Random Forest y XGBoost — no un \"XGBoost siempre gana.\"\n- Distingue qué mide PSI vs qué mide Gini, con ejemplo de la entrega o un escenario de producción.\n- Traduce al menos una métrica de error a impacto de negocio que un stakeholder no técnico pueda usar.\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Finanzas pide un pronóstico de ventas con un solo \"número de precisión\" — ¿qué métrica te niezas a reportar sola y qué señal de estabilidad emparejarías antes de que comprometan presupuesto?\n\n#### Aprender\n\nRegresión como predicción numérica; árboles y ensamblajes en regresión (promedios en hojas, splits estadísticos); XGBoost vs Random Forest con escenarios reales; flujo scikit-learn — preprocesamiento, tres splits, escalado; evaluación con Gini, K2, PSI y MSE (secundaria, dependiente de escala).\n**Preguntas reflexivas:**\n\n1. ¿Qué debe ser cierto sobre la distribución del target antes de que estratificar splits ayude — y cómo verificarías que train, validación y test representan la misma realidad de negocio?\n2. Si Random Forest es tu baseline de ensamble por defecto, ¿qué características del problema justificarían el coste de tuning de XGBoost — y qué perderías en explicabilidad?\n\n#### Reflexionar\n\nElección de algoritmo como decisión, no default; entrenar como inicio de iteración; juzgar modelos en contexto de negocio (MAE/MSE en dólares o unidades, no números abstractos); elegir métricas de castigo (MSE vs MAE) según lo que el negocio penaliza; rendimiento sin estabilidad está incompleto.\n**Preguntas reflexivas:**\n\n1. Tu ensamble supera la regresión lineal un 2% en validación pero tarda 10× en reentrenar cada mes — ¿dónde trazas la línea de complejidad y quién paga si eliges mal?\n2. Si MSE castiga fuerte los errores grandes pero el negocio valora igual los fallos pequeños, ¿qué efecto de segundo orden aparece al optimizar la métrica equivocada?\n\nSondeos del facilitador:\n\n- Si dicen \"XGBoost es nuestro estándar para todo,\" pregunta qué haría un stakeholder que debe explicar cada predicción con ese modelo vs un baseline más simple.\n- Si dicen \"MSE bajo, estamos bien,\" pregunta qué mostraría el PSI en población de serving aunque el MSE se vea bien.\n\n#### Tener en cuenta\n\nPSI mide deriva de la distribución de inputs, no calidad de predicción; Gini mide discriminación; K2 prueba distribución de residuos; MSE solo es difícil de comunicar y depende de escala; un solo árbol en regresión tiene alta varianza; el test es para una mirada final.\n**Preguntas reflexivas:**\n\n1. El PSI sube tras un evento de mercado pero el Gini en holdout no cambia — ¿qué modo de fallo enfrentas de verdad y qué monitorizarías antes de reentrenar vs antes de redesplegar?\n2. Evaluaste en test tres veces durante búsqueda de hiperparámetros — ¿qué supuesto de \"evaluación no sesgada\" se rompió y cómo inflarían eso la confianza en el resultado?\n\n#### Hacer\n\nBaseline lineal primero; matriz de selección de algoritmo (tamaño, ruido, interpretabilidad); Random Forest antes de XGBoost; tres splits con seed fija; holdout-then-CV para tuning; stack de métricas — primaria (Gini o RMSE), estabilidad (PSI), diagnóstico (K2); emparejar rendimiento con chequeos de deriva; holdout temporal en años recientes al pronosticar tendencias de la empresa.\n**Preguntas reflexivas:**\n\n1. ¿Qué artefacto — log de seed, límites del split, score del baseline, reporte PSI — convencería a un revisor de que tu entrega siguió protocolo reproducible?\n2. En el split entrenar-viejos / comparar-recientes de la entrega, ¿qué evidencia probaría que el modelo generaliza hacia adelante y no memoriza estacionalidad?\n\n#### Evitar\n\nDefault a XGBoost en todo; un solo árbol en producción; elegir algoritmo sin necesidad de explicabilidad; solo train/test con tuning en test; mirar test repetidamente; sin seed fija; reportar solo MSE; sin métrica de estabilidad en producción; optimizar métricas de entrenamiento sin PSI en datos de serving.\n**Preguntas reflexivas:**\n\n1. Un compañero saltó el baseline lineal y entregó XGBoost — ¿qué pregunta ya no puedes responder cuando el modelo flojea en el mes dos?\n2. Los inputs en producción derivan en silencio mientras el MSE de entrenamiento se mantiene — ¿quién lo descubre primero y qué métrica debió alertar semanas antes?\n\nSondeos del facilitador:\n\n- Si dicen \"usamos los dos últimos años como test y tuneamos hasta que encaje,\" pregunta si están evaluando o entrenando sobre el futuro — y cómo se ve un diseño honesto de validación temporal.\n- Si dicen \"PSI y Gini son extra, MSE basta,\" pregunta qué pasa cuando las features de input cambian pero el error medio se ve estable.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Mirando la visualización de pronóstico de tu entrega, ¿qué decisión — algoritmo, stack de métricas o split temporal — defenderías en reunión de planificación, y cuál marcarías como deuda antes de que stakeholders confíen en la banda de variabilidad que mostraste?",
+                "us": "Students cover regression fundamentals: predicting numbers, algorithm choice (Random Forest vs XGBoost, trees/ensembles via leaf averages not class labels), scikit-learn training workflow — null handling, three-way splits, scaling — and evaluation beyond a single error number: Gini, K2, PSI (input drift, not prediction quality), MSE as secondary. The transversal deliverable trains on historical company sales, holds out recent years, and visualizes forecasts with variability. Prioritize business-context judgment: algorithm choice is a decision, metrics must pair performance with stability.\n\n**Class checkpoint:** Each student can defend one algorithm choice, explain what PSI vs Gini each measures, and describe how their deliverable separates train from holdout years without tuning on the final comparison set.\n\n### Debate pacing\n\n1. **Must-discuss (~35 min):** regression vs classification at the tree level; Random Forest as ensemble baseline vs XGBoost for max performance; metric stack — Gini, K2, PSI (drift ≠ accuracy), MSE limitations; translating error into business impact.\n2. **If time (~10 min):** baseline-first linear regression; holdout-then-CV pattern; temporal split (older years train, recent years compare) vs random split for time-series-like data.\n3. **Practice (~15 min):** students draft metric stack + baseline plan for the deliverable before coding.\n\n**Time guide:** ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- Selecting and training classification models → regression with the same supervised-learning discipline, but metrics and stakeholder questions shift from categories to numbers and drift.\n\n### Participation criteria\n\n- Names a concrete trade-off between Random Forest and XGBoost — not \"XGBoost always wins.\"\n- Distinguishes what PSI measures vs what Gini measures, with an example from the deliverable or a hypothetical production shift.\n- Translates at least one error metric into a business-impact statement a non-technical stakeholder could act on.\n\n### Debate\n\n#### Opening — professional impact\n\n1. Finance asks for a sales forecast with a single \"accuracy number\" — which metric do you refuse to report alone, and what stability signal would you pair with it before they commit budget?\n\n#### Learn\n\nRegression as number prediction; decision trees and ensembles in regression (leaf averages, statistical splits); XGBoost vs Random Forest with real company scenarios; scikit-learn workflow — preprocessing, three splits, scaling; evaluation via Gini, K2, PSI, and MSE (secondary, scale-dependent).\n**Reflective questions:**\n\n1. What must be true about your target distribution before stratifying splits helps — and how would you verify train, validation, and test still represent the same business reality?\n2. If Random Forest is your default ensemble baseline, what problem characteristics would justify the tuning cost of XGBoost — and what would you lose in explainability?\n\n#### Reflect\n\nAlgorithm choice as decision not default; fitting as start of iteration; judging models in business context (MAE/MSE as dollars or units, not abstract numbers); choosing penalty metrics (MSE vs MAE) to match what the business punishes; performance without stability is incomplete.\n**Reflective questions:**\n\n1. Your ensemble beats linear regression by 2% on validation but takes 10× longer to retrain monthly — where do you draw the line on complexity, and who pays if you choose wrong?\n2. If MSE punishes large errors heavily but the business cares equally about small misses, what second-order effect appears when you optimize the wrong metric?\n\nFacilitator probes:\n\n- If they say \"XGBoost is our standard for everything,\" ask what a stakeholder who must explain each prediction would do with that model vs a simpler baseline.\n- If they say \"low MSE means we're good,\" ask what PSI on the serving population would show even when MSE looks fine.\n\n#### Be aware of\n\nPSI measures input distribution drift, not prediction quality; Gini measures discrimination; K2 tests residual distribution; MSE alone is hard to communicate and scale-dependent; single decision trees in regression are high-variance; test set is for one final look.\n**Reflective questions:**\n\n1. PSI spikes after a market event but Gini on holdout is unchanged — what failure mode are you actually facing, and what would you monitor before retraining vs before redeploying?\n2. You evaluate on the test set three times during hyperparameter search — what assumption about \"unbiased evaluation\" broke, and how would results overstate confidence?\n\n#### Do\n\nBaseline-first linear regression; algorithm selection matrix (size, noise, interpretability); Random Forest before XGBoost; three splits with fixed seed; holdout-then-CV for tuning; metric stack — primary (Gini or RMSE), stability (PSI), diagnostic (K2); pair performance with drift checks; temporal holdout for recent years when forecasting company trends.\n**Reflective questions:**\n\n1. What single artifact — seed log, split boundaries, baseline score, PSI report — would convince a reviewer your deliverable followed reproducible protocol?\n2. For the deliverable's train-on-older / compare-on-recent split, what evidence would prove the model generalizes forward rather than memorizing seasonal quirks?\n\n#### Avoid\n\nDefaulting to XGBoost on every problem; single decision tree in production; choosing algorithms without explainability needs; train/test only with tuning on test; repeated test-set peeks; no fixed seed; reporting only MSE; no stability metric in production; optimizing training metrics without PSI on serving data.\n**Reflective questions:**\n\n1. A teammate skipped the linear baseline and shipped XGBoost — what question can you no longer answer when the model underperforms in month two?\n2. Production inputs drift silently while training MSE stays low — who discovers it first, and what metric should have fired an alert weeks earlier?\n\nFacilitator probes:\n\n- If they say \"we'll use the last two years as test and tune until it fits,\" ask whether they're evaluating or training on the future — and what an honest temporal validation design looks like.\n- If they say \"PSI and Gini are extra, MSE is enough,\" ask what happens when input features shift but average error looks stable.\n\n### Closing — Excellence as an AI Engineer\n\n1. Looking at your deliverable's forecast visualization, which decision — algorithm, metric stack, or temporal split — would you defend in a planning meeting, and which would you flag as debt before stakeholders trust the band of variability you showed?"
+            }
+        },
+        {
+            "id": 5,
+            "label": {
+                "en": "Evaluating a trained model",
+                "es": "Evaluar un modelo entrenado"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3782,
+                    "slug": "model-evaluation-en",
+                    "title": "Model Evaluation",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "evaluacion-de-modelos-es",
+                            "title": "Evaluación de Modelos"
+                        },
+                        "us": {
+                            "slug": "model-evaluation-en",
+                            "title": "Model Evaluation"
+                        }
+                    }
+                },
+                {
+                    "id": 3713,
+                    "slug": "deploying-a-trained-ml-model-en",
+                    "title": "Deploying a Trained ML Model",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "desplegando-un-modelo-de-ml-entrenado-es",
+                            "title": "Desplegando un modelo de ML entrenado"
+                        },
+                        "us": {
+                            "slug": "deploying-a-trained-ml-model-en",
+                            "title": "Deploying a Trained ML Model"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 5,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender la mentalidad \"Evals\": detectar y prevenir underfitting y overfitting, elegir métricas antes de entrenar (precisión/recall/F1 desde matriz de confusión en clasificación; MAE vs RMSE en regresión), leer curvas de aprendizaje y evaluar con k-fold CV en lugar de confiar en un solo split. Lo aplicarás en una entrega transversal — auditoría técnica de tu modelo de regresión para juzgar si generaliza o está under/overfit. Antes de clase: si el error de train sigue bajando mientras el de validación sube, ¿qué estás viendo — y por qué un solo fold alto no basta para confiar?",
+                "us": "You will learn the \"Evals\" mindset: detect and prevent underfitting and overfitting, choose metrics before training (precision/recall/F1 from confusion matrix for classification; MAE vs RMSE for regression), read learning curves, and evaluate with k-fold CV instead of trusting a single split. You will apply this in a transversal deliverable — a technical audit of your regression model to judge whether it generalizes or is under/overfit. Before class: if train error keeps falling while validation error rises, what are you seeing — and why is one high fold score not enough to trust?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "scikit-learn",
+                    "title": "scikit-learn"
+                },
+                {
+                    "slug": "machine-learning",
+                    "title": "Machine Learning"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren evaluación de modelos (\"Evals\"): underfitting y overfitting — detección y prevención; elección de métricas en clasificación (matriz de confusión → precisión, recall, F1) y regresión (MAE vs RMSE); curvas de aprendizaje para diagnóstico; k-fold CV como alternativa a un solo train/test. La entrega transversal audita un modelo de regresión ya entrenado sobre calidad de ajuste. Prioriza evidencia sobre intuición: un modelo que corrió no es un modelo que rinde.\n\n**Checkpoint de la clase:** Cada estudiante puede leer una curva de aprendizaje o resumen CV, nombrar under/overfitting con evidencia y defender al menos una elección de métrica ligada al coste del error — aplicada a la auditoría de su entrega de regresión.\n\n### Ritmo del debate\n\n1. **Imprescindible (~35 min):** concepto Evals; señales de underfitting vs overfitting; curvas de aprendizaje; elegir métricas según coste de error en negocio; k-fold CV vs split único (estratificado en clasificación, time-series split cuando importa el orden).\n2. **Si hay tiempo (~10 min):** derivar precisión/recall/F1 desde matriz de confusión; reportar media ± std entre folds; sesgo-varianza como espectro, no fix binario.\n3. **Práctica (~15 min):** los estudiantes bosquejan plan de evaluación (métricas + curva o CV) para la entrega antes de escribir la auditoría.\n\n**Guía de tiempo:** ~45–60 min de debate + práctica.\n\n### Puente dentro del módulo\n\n- Hyperparameter tuning → evaluación como paso de prueba: el tuning propone candidatos; Evals decide si el modelo entrenado generaliza de verdad.\n\n### Criterios de participación\n\n- Diagnostica under/overfitting con señal concreta (forma de curva, gap train vs validación, varianza entre folds) — no solo etiquetas.\n- Defiende elección de métrica con coste de error (FP vs FN, sensibilidad a outliers) — no un \"accuracy es estándar.\"\n- Señala al menos un setup de evaluación inválido (series temporales mezcladas, scaler antes de CV, accuracy con desbalanceo).\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Dirección aprueba un modelo porque la accuracy offline se ve fuerte — tres meses después suben quejas — ¿qué artefacto de evaluación debió estar en el deck de lanzamiento y qué habría mostrado sobre dónde falla el modelo?\n\n#### Aprender\n\n\"Evals\" como medir si un modelo funciona; underfitting y overfitting — definición, detección, prevención; elección de métricas en clasificación y regresión; matriz de confusión → precisión, recall, F1; curvas de aprendizaje; k-fold cross-validation como alternativa al train/test único.\n**Preguntas reflexivas:**\n\n1. ¿Qué debe ser cierto sobre tu problema (balance de clases, orden temporal, coste de outliers) antes de elegir accuracy vs F1 vs MAE — y cómo verificarías esa suposición en los datos antes de entrenar?\n2. Una curva de aprendizaje muestra error de train y validación convergiendo alto — ¿underfitting u otra cosa — y qué evidencia en la curva cambiaría tu fix (complejidad vs features vs datos)?\n\n#### Reflexionar\n\nEntrenar sin medir está incompleto; tradeoff sesgo-varianza como espectro; elegir métrica antes de entrenar según coste de error; varias métricas y desagregación por clase/segmento; varianza entre folds es señal, no ruido; diagnosticar antes de fixes por defecto (más datos, más complejidad).\n**Preguntas reflexivas:**\n\n1. El error de validación baja hasta epoch 50 y luego sube mientras train sigue mejorando — ¿dónde en el espectro sesgo-varianza estás y qué fix rechazas porque trata el problema como binario?\n2. La media CV se ve genial pero la std entre folds es enorme — ¿qué riesgo de segundo orden aceptas si despliegas igual?\n\nSondeos del facilitador:\n\n- Si dicen \"solo agreguemos más datos\" ante toda mala curva, pregunta qué debe mostrar la curva para que volumen sea la palanca correcta vs regularización o features.\n- Si dicen \"llegamos a 90% accuracy,\" pregunta balance de clases, qué celdas de la matriz de confusión duelen al negocio y si accuracy mide ese dolor.\n\n#### Tener en cuenta\n\nLas curvas de aprendizaje revelan lo que ocultan scores finales train/test; accuracy con desbalanceo engaña; métrica equivocada vs coste de negocio; mezclar datos temporales filtra futuro; k-fold sin estratificación en clases raras; scaler ajustado antes de CV infla scores; un fold afortunado vs media ± std.\n**Preguntas reflexivas:**\n\n1. Mezclaste 10 años de ventas y corriste k-fold — ¿qué supuesto inválido introdujiste y qué diseño de split preservaría honestidad temporal en la auditoría de la entrega?\n2. Preprocesamiento ajustado en todo el dataset y luego corre CV — ¿cómo se verían scores honestos por fold frente a los optimistas que podrías reportar?\n\n#### Hacer\n\nGraficar curvas de aprendizaje (train vs validación según tamaño de train); diagnosticar underfitting (complejidad, features, regularización) y overfitting (regularización, bajar complejidad, más datos cuando las curvas lo apoyen); elegir métricas antes de entrenar alineadas a FP/FN o coste de outliers; interpretar matriz de confusión; usar CV k=5 o 10 con estratificación o time-series split según corresponda; reportar media ± std entre folds; desagregar por clase y segmento.\n**Preguntas reflexivas:**\n\n1. ¿Qué tres artefactos — curva de aprendizaje, resumen CV, matriz de confusión o vista de residuos — convencerían a un revisor de que tu auditoría de entrega está basada en evidencia, no opinión?\n2. Para la entrega de regresión, ¿qué métrica más un plot diagnóstico responden mejor \"¿bien entrenado o no?\" para un stakeholder que no leerá código?\n\n#### Evitar\n\nMás datos como primer fix de overfitting sin diagnosticar; más complejidad como primer fix de underfitting sin revisar features; solo accuracy final, sin curvas; accuracy con desbalanceo; métrica que no coincide con coste de negocio; reporte solo agregado; series temporales mezcladas; k-fold sin estratificar con clases desbalanceadas; CV tras scaler en dataset completo; confiar en un fold alto sin varianza.\n**Preguntas reflexivas:**\n\n1. Un compañero reporta solo RMSE en test tras un split aleatorio — ¿qué preguntas ya no puedes responder sobre estabilidad y ajuste que k-fold más curva de aprendizaje sí responderían?\n2. El modelo gana en F1 agregado pero falla por completo en la clase minoritaria — ¿quién lo descubre primero en producción y qué vista desagregada debió pillarlo?\n\nSondeos del facilitador:\n\n- Si dicen \"CV es overkill, un split basta,\" pregunta qué pasa con tu intervalo de confianza cuando el split pone todos los casos difíciles en validación.\n- Si dicen \"curvas de aprendizaje son extra,\" pregunta cómo se ve el underfitting en un número final de accuracy solo.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Mirando la auditoría de tu entrega, ¿qué hallazgo — diagnóstico under/overfit, elección de métrica o diseño CV — usarías para un go/no-go, y cuál reabrirías antes de que el modelo toque pronósticos reales?",
+                "us": "Students cover model evaluation (\"Evals\"): underfitting and overfitting — detection and prevention; metric selection for classification (confusion matrix → precision, recall, F1) and regression (MAE vs RMSE); learning curves for diagnosis; k-fold CV as alternative to a single train/test split. The transversal deliverable audits a previously trained regression model for fit quality. Prioritize evidence over vibes: a model that ran is not a model that performs.\n\n**Class checkpoint:** Each student can read a learning curve or CV summary, name under/overfitting with evidence, and defend at least one metric choice tied to error cost — applied to their regression deliverable audit.\n\n### Debate pacing\n\n1. **Must-discuss (~35 min):** Evals concept; underfitting vs overfitting signals; learning curves; choosing metrics by business error cost; k-fold CV vs single split (stratified for classification, time-series split when order matters).\n2. **If time (~10 min):** deriving precision/recall/F1 from confusion matrix; reporting mean ± std across folds; bias-variance as a spectrum not a binary fix.\n3. **Practice (~15 min):** students draft evaluation plan (metrics + curve or CV) for the deliverable before writing the audit.\n\n**Time guide:** ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- Hyperparameter tuning → evaluation as the proof step: tuning finds candidates; Evals decide whether the trained model actually generalizes.\n\n### Participation criteria\n\n- Diagnoses under/overfitting with a concrete signal (learning curve shape, train vs validation gap, fold variance) — not labels alone.\n- Defends a metric choice using error cost (FP vs FN, outlier sensitivity) — not \"accuracy is standard.\"\n- Flags at least one invalid evaluation setup (shuffled time series, scaler before CV, imbalanced accuracy).\n\n### Debate\n\n#### Opening — professional impact\n\n1. Leadership greenlights a model because offline accuracy looks strong — three months later complaints spike — what evaluation artifact should have been in the launch deck, and what would it have shown about where the model fails?\n\n#### Learn\n\n\"Evals\" as measuring whether a model works; underfitting and overfitting — definition, detection, prevention; metric selection for classification and regression; confusion matrix → precision, recall, F1; learning curves; k-fold cross-validation as alternative to single train/test split.\n**Reflective questions:**\n\n1. What must be true about your problem (class balance, temporal order, outlier cost) before you pick accuracy vs F1 vs MAE — and how would you verify that assumption on the data before training?\n2. A learning curve shows train and validation error converging high — underfitting or something else — and what evidence from the curve would change your fix (complexity vs features vs data)?\n\n#### Reflect\n\nTraining without measurement is incomplete; bias-variance tradeoff as a spectrum; choose metric before training based on error cost; multiple metrics and disaggregation by class/segment; fold variance is signal, not noise; diagnose before default fixes (more data, more complexity).\n**Reflective questions:**\n\n1. Validation error drops until epoch 50 then rises while train keeps improving — where on the bias-variance spectrum are you, and what fix do you reject because it treats the problem as binary?\n2. Mean CV score looks great but std across folds is huge — what second-order risk do you accept if you ship anyway?\n\nFacilitator probes:\n\n- If they say \"just add more data\" for every bad curve, ask what the learning curve would need to show for data volume to be the right lever vs regularization or features.\n- If they say \"we hit 90% accuracy,\" ask class balance, which cells in the confusion matrix carry the business pain, and whether accuracy even measures that pain.\n\n#### Be aware of\n\nLearning curves reveal what final train/test scores hide; imbalanced accuracy misleads; wrong metric vs business cost; shuffling time-ordered data leaks future; k-fold without stratification on rare classes; scaler fit before CV inflates scores; single lucky fold vs mean ± std.\n**Reflective questions:**\n\n1. You shuffled 10 years of sales data then ran k-fold — what invalid assumption did you introduce, and what split design would preserve temporal honesty for the deliverable audit?\n2. Preprocessing fit on the full dataset, then CV runs — what would honest fold scores look like compared to the optimistic ones you might report?\n\n#### Do\n\nPlot learning curves (train vs validation across training sizes); diagnose underfitting (complexity, features, regularization) and overfitting (regularization, complexity reduction, more data when curves support it); pick metrics before training aligned to FP/FN or outlier cost; interpret confusion matrix; use k=5 or 10 CV with stratification or time-series split as appropriate; report mean ± std across folds; disaggregate by class and segment.\n**Reflective questions:**\n\n1. What three artifacts — learning curve, CV summary, confusion matrix or residual view — would convince a reviewer your deliverable audit is evidence-based, not opinion?\n2. For the regression deliverable, which single metric plus one diagnostic plot best answers \"well trained or not\" for a stakeholder who will not read code?\n\n#### Avoid\n\nMore data as first overfitting fix without diagnosis; more complexity as first underfitting fix without feature check; final accuracy only, no curves; accuracy on imbalanced data; metric that mismatches business cost; aggregate-only reporting; shuffled time series; unstratified k-fold on imbalanced classes; CV after full-dataset scaler fit; trusting one high fold without variance.\n**Reflective questions:**\n\n1. A teammate reports only test RMSE after one random split — what questions can you no longer answer about stability and fit that k-fold plus a learning curve would answer?\n2. The model wins on aggregate F1 but fails completely on the minority class — who discovers it first in production, and which disaggregated view should have caught it?\n\nFacilitator probes:\n\n- If they say \"CV is overkill, one split is fine,\" ask what happens to your confidence interval when the split accidentally puts all hard examples in validation.\n- If they say \"learning curves are extra credit,\" ask what underfitting looks like in a final accuracy number alone.\n\n### Closing — Excellence as an AI Engineer\n\n1. Looking at your deliverable audit, which finding — under/overfit diagnosis, metric choice, or CV design — would you stake a go/no-go decision on, and which would you reopen before the model touches real forecasts?"
+            }
+        },
+        {
+            "id": 6,
+            "label": {
+                "en": "Hyperparameter tunning ",
+                "es": "Ajustar hiperparámetros"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3710,
+                    "slug": "hyperparameters-en",
+                    "title": "Hyperparameters",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "hiperparametros-es",
+                            "title": "Hiperparámetros"
+                        },
+                        "us": {
+                            "slug": "hyperparameters-en",
+                            "title": "Hyperparameters"
+                        }
+                    }
+                },
+                {
+                    "id": 3712,
+                    "slug": "hyperparameter-optimization-en",
+                    "title": "Hyperparameter Optimization",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "optimizacion-de-hiperparametros-es",
+                            "title": "Optimización de Hiperparámetros"
+                        },
+                        "us": {
+                            "slug": "hyperparameter-optimization-en",
+                            "title": "Hyperparameter Optimization"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 6,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 3775,
+                    "slug": "streamloop-churn-model-tuning",
+                    "title": "StreamLoop — Tuning the Churn Model",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "streamloop-churn-model-tuning-es",
+                            "title": "StreamLoop — Ajustando el Modelo de Cancelación"
+                        },
+                        "us": {
+                            "slug": "streamloop-churn-model-tuning",
+                            "title": "StreamLoop — Tuning the Churn Model"
+                        }
+                    }
+                }
+            ],
+            "description": {
+                "es": "Vas a aprender qué son los hiperparámetros (vs parámetros del modelo), cómo definir un espacio de búsqueda y cómo optimizar con GridSearchCV y RandomizedSearchCV — qué modelo final queda y cómo elegirlo sin filtración de datos. Ejecutarás ambas estrategias en la entrega del día, idealmente dentro de un pipeline para que el preprocesamiento quede dentro del loop de CV. Antes de clase: ¿por qué RandomizedSearchCV antes que GridSearchCV en espacios grandes — y qué se rompe si ajustas la búsqueda sobre el dataset completo incluyendo el holdout?",
+                "us": "You will learn what hyperparameters are (vs model parameters), how to define a search space, and how to tune systematically with GridSearchCV and RandomizedSearchCV — including what the final optimized model is and how to pick it without data leakage. You will run both search strategies in the day's deliverable, ideally inside a pipeline so preprocessing stays inside the CV loop. Before class: why run RandomizedSearchCV before GridSearchCV on a large space — and what breaks if you fit the search on the full dataset including your holdout?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "machine-learning",
+                    "title": "Machine Learning"
+                },
+                {
+                    "slug": "pandas",
+                    "title": "Pandas"
+                },
+                {
+                    "slug": "scikit-learn",
+                    "title": "scikit-learn"
+                },
+                {
+                    "slug": "technical-documentation",
+                    "title": "technical-documentation"
+                },
+                {
+                    "slug": "classification",
+                    "title": "classification"
+                },
+                {
+                    "slug": "hyperparameter-tuning",
+                    "title": "hyperparameter-tuning"
+                },
+                {
+                    "slug": "cross-validation",
+                    "title": "cross-validation"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren fundamentos de hiperparámetros: parámetros vs hiperparámetros, diseño del espacio de búsqueda (incluido razonamiento asistido por LLM para acotar rangos), uso de GridSearchCV y RandomizedSearchCV, el estimador final tras optimización y elegir ganador sin filtración. La entrega ejecuta ambas estrategias en un módulo corto. Prioriza tuning sistemático sobre defaults: un modelo con ajustes de fábrica rara vez es su mejor versión, pero la búsqueda debe vivir dentro de CV honesto.\n\n**Checkpoint de la clase:** Cada estudiante puede explicar trade-offs RandomizedSearchCV vs GridSearchCV, mostrar que la búsqueda corrió dentro de pipeline o setup equivalente seguro en CV, y describir cómo eligió el modelo final sin tocar el holdout durante el tuning.\n\n### Ritmo del debate\n\n1. **Imprescindible (~35 min):** parámetros vs hiperparámetros; definir espacios de búsqueda; GridSearchCV vs RandomizedSearchCV — cuándo cada uno; modelo final con `refit=True`; vías de filtración (fit en dataset completo, comparar candidatos en test durante tuning).\n2. **Si hay tiempo (~10 min):** leer `cv_results_` (media vs varianza entre folds); métrica de scoring alineada al negocio; LLMs para razonar límites del espacio.\n3. **Práctica (~15 min):** los estudiantes bosquejan espacio + estrategia Randomized-then-Grid para un caso de la entrega antes de codificar.\n\n**Guía de tiempo:** ~45–60 min de debate + práctica.\n\n### Puente dentro del módulo\n\n- Seleccionar y entrenar modelos de regresión → hyperparameter tuning como paso siguiente: misma familia de modelo, ahora mejorada de forma sistemática en lugar de quedarse en defaults.\n\n### Criterios de participación\n\n- Nombra un trade-off concreto entre grid y random search — no un \"grid siempre es más exhaustivo.\"\n- Cita evidencia de `cv_results_`, varianza entre folds o diseño de splits — no un \"gana el mejor score.\"\n- Identifica al menos una vía de filtración si preprocesamiento o tuning escapan del loop de CV.\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Un modelo sale con hiperparámetros por defecto y scores offline \"suficientes\" — seis meses después cae el rendimiento — ¿qué disciplina de tuning auditarías primero y qué te habría dicho `cv_results_` que un solo best score ocultó?\n\n#### Aprender\n\nHiperparámetros vs parámetros aprendidos; conjuntos de hiperparámetros por tipo de modelo; definir espacio de búsqueda (incluidos límites asistidos por LLM); mecánica de GridSearchCV y RandomizedSearchCV; estimador optimizado final; elegir mejor candidato sin filtración de datos.\n**Preguntas reflexivas:**\n\n1. ¿Qué debe ser cierto sobre tu espacio de búsqueda antes de que GridSearchCV sea eficiente — y cómo lo reducirías usando resultados de RandomizedSearchCV como evidencia?\n2. Si `refit=True` reentrena el mejor estimador en todo el train, ¿qué supuesto sobre el holdout debe seguir valiendo para que tu evaluación final signifique algo?\n\n#### Reflexionar\n\nDefaults rara vez óptimos; búsqueda sistemática gana a adivinar; RandomizedSearchCV primero para explorar, GridSearchCV para refinar región pequeña; menor media con varianza más tight puede ganar a un outlier llamativo; scoring alineado al negocio vs defaults de la librería.\n**Preguntas reflexivas:**\n\n1. Random search encuentra buena config en 50 iteraciones; grid sobre el mismo espacio necesitaría 5.000 — ¿qué trade-off aceptas en cobertura y cuándo correrías grid después?\n2. Dos candidatos empatan en media CV pero uno tiene la mitad de varianza entre folds — ¿qué efecto de segundo orden favorece al más estable en producción?\n\nSondeos del facilitador:\n\n- Si dicen \"grid es más exhaustivo, siempre mejor,\" pregunta cuántas combinaciones tiene su espacio y qué pasa con tiempo de cómputo y riesgo de overfitting en pocos datos.\n- Si dicen \"usamos accuracy porque sklearn defaultea a eso,\" pregunta qué coste de negocio ignora su métrica y cómo cambiaría el ranking de candidatos.\n\n#### Tener en cuenta\n\nExplosión combinatoria en grids grandes; ajustar búsqueda en dataset completo filtra info del holdout; re-fit manual tras `refit=True` puede reintroducir filtración; test es para evaluación final única, no comparar candidatos; preprocesamiento fuera del loop de CV envenena cada fold.\n**Preguntas reflexivas:**\n\n1. Preprocesamiento corre una vez sobre todos los datos y luego arranca GridSearchCV — ¿qué vía de filtración se abrió y cómo se verían scores honestos por fold frente a los inflados?\n2. Miraste accuracy en test para elegir entre dos modelos tuneados — ¿qué experimento destruiste y qué conjunto debió decidir el ganador?\n\n#### Hacer\n\nCorrer búsqueda dentro de pipeline para que preprocesamiento entre en cada fold; RandomizedSearchCV primero en espacios grandes, GridSearchCV para refinar; usar `refit=True`; paralelizar con `n_jobs=-1`; alinear `scoring` a métrica de negocio; leer `cv_results_` (media y varianza); elegir mejor modelo sin contacto con holdout durante tuning.\n**Preguntas reflexivas:**\n\n1. ¿Qué log — definición del espacio, scoring elegido, resumen de `cv_results_` — convencería a un revisor de que tu tuning fue reproducible y sin filtración?\n2. Si debes terminar la entrega en una sesión, ¿qué setup mínimo de RandomizedSearchCV aún supera reportar hiperparámetros por defecto como final?\n\n#### Evitar\n\nReportar defaults como final sin sanity check; GridSearchCV en espacio enorme; ajustar búsqueda en dataset completo; re-ajustar `best_estimator_` manualmente cuando `refit=True` ya lo hizo; comparar candidatos en test durante tuning; ignorar varianza en `cv_results_` entre folds.\n**Preguntas reflexivas:**\n\n1. Un compañero saltó el pipeline y tuneó sobre datos pre-escalados — ¿qué le mostrarías en un fold train vs validación para probar que los scores son optimistas?\n2. La combo ganadora tiene mejor media CV pero peor estabilidad entre folds — ¿quién paga cuando tráfico en producción se parece al fold 3?\n\nSondeos del facilitador:\n\n- Si dicen \"re-ajustamos best_estimator_ manualmente por seguridad,\" pregunta qué hizo ya `refit=True` y cómo un segundo fit en datos distintos reabre filtración.\n- Si dicen \"cv_results_ es demasiado detalle,\" pregunta qué columna diría que el ganador es un outlier afortunado de un fold.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Mirando el tuning de tu entrega, ¿qué decisión — estrategia de búsqueda, métrica de scoring o límite del pipeline — defenderías en model review, y cuál reharías antes de confiar en el best estimator reportado?",
+                "us": "Students cover hyperparameter fundamentals: parameters vs hyperparameters, search-space design (including LLM-assisted reasoning for defining ranges), GridSearchCV and RandomizedSearchCV usage, the resulting best estimator after optimization, and selecting winners without leakage. The deliverable runs both search strategies on a short module scope. Prioritize systematic tuning over defaults: a model with factory settings is rarely its best version, but search must stay inside honest CV boundaries.\n\n**Class checkpoint:** Each student can explain RandomizedSearchCV vs GridSearchCV trade-offs, show search ran inside a pipeline or equivalent CV-safe setup, and describe how they chose the final model without touching the holdout during tuning.\n\n### Debate pacing\n\n1. **Must-discuss (~35 min):** parameters vs hyperparameters; defining search spaces; GridSearchCV vs RandomizedSearchCV — when each fits; final model after `refit=True`; leakage paths (full-dataset fit, test-set comparison during tuning).\n2. **If time (~10 min):** reading `cv_results_` for mean vs variance across folds; scoring metric aligned to business goal; LLMs to reason about search-space bounds.\n3. **Practice (~15 min):** students sketch search space + Randomized-then-Grid strategy for one deliverable case before coding.\n\n**Time guide:** ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- Selecting and training regression models → hyperparameter tuning as the next step: same trained model family, now systematically improved instead of left at defaults.\n\n### Participation criteria\n\n- Names a concrete trade-off between grid and random search — not \"grid is always more thorough.\"\n- Cites evidence from `cv_results_`, fold variance, or split design — not \"best score wins.\"\n- Identifies at least one leakage path if preprocessing or tuning escapes the CV loop.\n\n### Debate\n\n#### Opening — professional impact\n\n1. A model ships with default hyperparameters and \"good enough\" offline scores — six months later performance drops — what tuning discipline would you audit first, and what would `cv_results_` have told you that a single best score hid?\n\n#### Learn\n\nHyperparameters vs learned parameters; hyperparameter sets by model type; defining a search space (including LLM-assisted bounds); GridSearchCV and RandomizedSearchCV mechanics; final optimized estimator after search; selecting the best candidate without data leakage.\n**Reflective questions:**\n\n1. What must be true about your search space before GridSearchCV is efficient — and how would you shrink an oversized space using RandomizedSearchCV results as evidence?\n2. If `refit=True` retrains the best estimator on the full training set, what assumption about the holdout must still hold for your final evaluation to mean anything?\n\n#### Reflect\n\nDefaults rarely optimal; systematic search beats guessing; RandomizedSearchCV first for exploration, GridSearchCV to refine a small region; lower mean score with tighter fold variance may beat a flashy outlier; business-aligned scoring vs library defaults.\n**Reflective questions:**\n\n1. Random search finds a strong config in 50 iterations; grid over the same space would need 5,000 — what trade-off do you accept on coverage, and when would you still run grid afterward?\n2. Two candidates tie on mean CV score but one has half the fold variance — what second-order effect favors the steadier model in production?\n\nFacilitator probes:\n\n- If they say \"grid search is more exhaustive so it's always better,\" ask how many combinations their space has and what happens to wall-clock time and overfitting risk on small data.\n- If they say \"we'll use accuracy because sklearn defaults to it,\" ask what business cost their metric ignores and how scoring would change candidate ranking.\n\n#### Be aware of\n\nCombinatorial explosion on large grid spaces; fitting search on full dataset leaks holdout information; manual re-fit after `refit=True` can reintroduce leakage; test set is for one final evaluation, not candidate comparison; preprocessing outside the CV loop poisons every fold.\n**Reflective questions:**\n\n1. Preprocessing runs once on all data, then GridSearchCV starts — what leakage path opened, and what would honest fold-level scores look like compared to the inflated ones?\n2. You peek at test accuracy to pick between two tuned models — what experiment did you destroy, and what dataset should have decided the winner?\n\n#### Do\n\nRun search inside a pipeline so preprocessing participates in each fold; RandomizedSearchCV first on large spaces, GridSearchCV to refine; use `refit=True`; parallelize with `n_jobs=-1`; align `scoring` to the business metric; read `cv_results_` for mean and variance; select best model without holdout contact during tuning.\n**Reflective questions:**\n\n1. What single log — search space definition, scoring choice, `cv_results_` summary — would convince a reviewer your tuning was reproducible and leakage-free?\n2. If you must finish the deliverable in one session, what minimum RandomizedSearchCV setup still beats reporting default hyperparameters as final?\n\n#### Avoid\n\nReporting default hyperparameters as final without sanity check; GridSearchCV on a huge space; fitting search on the full dataset; manually re-fitting `best_estimator_` when `refit=True` already handled it; comparing candidates on the test set during tuning; ignoring `cv_results_` variance across folds.\n**Reflective questions:**\n\n1. A teammate skipped the pipeline and tuned on pre-scaled data — what would you show them in one fold's train vs validation split to prove scores are optimistic?\n2. The winning hyperparameter combo scores best on mean CV but worst on fold stability — who pays when production traffic looks like fold 3?\n\nFacilitator probes:\n\n- If they say \"we re-fit best_estimator_ manually to be safe,\" ask what `refit=True` already did and how a second fit on different data reopens leakage.\n- If they say \"cv_results_ is too much detail,\" ask which column would tell them the winner is a lucky fold outlier.\n\n### Closing — Excellence as an AI Engineer\n\n1. Looking at your deliverable's tuning run, which decision — search strategy, scoring metric, or pipeline boundary — would you defend in a model review, and which would you redo before trusting the reported best estimator?"
+            }
+        },
+        {
+            "id": 7,
+            "label": {
+                "en": "Integrating models",
+                "es": "Integrar modelos"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3714,
+                    "slug": "model-health-monitoring-en",
+                    "title": "Model Health Monitoring",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "monitoreo-de-salud-del-modelo-es",
+                            "title": "Monitoreo de Salud del Modelo"
+                        },
+                        "us": {
+                            "slug": "model-health-monitoring-en",
+                            "title": "Model Health Monitoring"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 7,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender a desplegar un modelo ML entrenado como pipeline definido — serving por lotes vs API, integración con Prefect y qué exige producción más allá de guardar pesos. También cubrirás monitoreo de salud: runs, fallos, duración, freshness y qué debe mostrar un dashboard (qué registra Prefect solo vs qué debes instrumentar tú). Construirás un sistema ligero de monitorización de ejecución en la entrega del día. Antes de clase: ¿qué se rompe si despliegas solo los pesos sin el scaler — y por qué inferencia batch dentro de un request web es la herramienta equivocada?",
+                "us": "You will learn how to deploy a trained ML model as a defined pipeline — batch vs API serving, Prefect integration, and what production deployment requires beyond saving weights. You will also cover model health monitoring: tracking runs, failures, duration, freshness, and the metrics a dashboard must expose (including what Prefect logs automatically vs what you must instrument). You will build a lightweight execution-monitoring system for the day's deliverable. Before class: what breaks if you deploy only model weights without the scaler — and why batch inference inside a web request is the wrong tool?"
+            },
+            "key-concepts": [],
+            "technologies": [],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren despliegue ML y observabilidad: requisitos de pipeline en producción, consumo batch vs API, integración con Prefect y monitoreo de salud — runs completadas/fallidas, duración media, filas cargadas (instrumentación explícita), más diseño de dashboard para health, quality, freshness y failures. La entrega construye un sistema ligero de monitorización de ejecución. Prioriza integración sistemática sobre re-ejecutar y esperar: datos reales exponen overfitting, skew y roturas silenciosas si artefactos de despliegue y monitoreo no son intencionales.\n\n**Checkpoint de la clase:** Cada estudiante puede explicar trade-offs batch vs online, nombrar una métrica que Prefect captura sola vs una que debe loguear, y describir cómo su entrega detectaría un run fallido o degradado.\n\n### Ritmo del debate\n\n1. **Imprescindible (~35 min):** despliegue como pipeline, no solo pesos; paths batch vs API; integración en flujo Prefect; dimensiones de monitoreo (health, quality, freshness, failures); imprescindibles del dashboard.\n2. **Si hay tiempo (~10 min):** versionado de artefactos para rollback; contratos API tipados; umbral mínimo de rendimiento antes de desplegar.\n3. **Práctica (~15 min):** los estudiantes bosquejan path de serving + tres paneles de dashboard para la entrega antes de codificar.\n\n**Guía de tiempo:** ~45–60 min de debate + práctica.\n\n### Puente dentro del módulo\n\n- Evaluar un modelo entrenado → desplegarlo y monitorizarlo en producción — scores de evaluación no sirven si el pipeline de serving sesga inputs o nadie nota cuando los runs fallan.\n\n### Criterios de participación\n\n- Nombra un trade-off concreto entre serving batch y API — no un \"API siempre mejor.\"\n- Distingue métrica nativa de Prefect vs una que requiere instrumentación explícita, con ejemplo de la entrega.\n- Identifica al menos una vía de train/serve skew o fallo silencioso si el preprocesamiento escapa del pipeline serializado.\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Un modelo fue bien offline pero predicciones en producción se ven mal — ¿dónde miras primero: capa de serving, deriva de preprocesamiento o huecos de monitoreo — y qué señal probaría cada hipótesis?\n\n#### Aprender\n\nDespliegue exige flujo y pipeline definidos; consideraciones de producción; procesamiento por lotes vs invocación vía API; integración en pipeline Prefect; por qué monitorizar modelos; health, quality, freshness, failures; métricas Prefect (estado de run, duración) vs logging explícito (filas cargadas); diseño de dashboard de monitorización.\n**Preguntas reflexivas:**\n\n1. ¿Qué debe serializarse junto antes de que el despliegue funcione — y cómo verificarías que el path de serving usa el mismo preprocesamiento que ajustó el pipeline de entrenamiento?\n2. Prefect registra éxito y duración solos — ¿qué punto ciego queda hasta que logueas filas cargadas o distribución de predicciones, y cómo se escondería ahí un fallo parcial silencioso?\n\n#### Reflexionar\n\nDatos reales exponen overfitting, desbalanceo y mala generalización; diagnosticar de forma sistemática, no re-ejecutar y esperar; paths batch y online difieren en latencia, throughput y perfil de fallo; monitoreo es cómo sabes que el modelo sigue al mundo en que entrenó.\n**Preguntas reflexivas:**\n\n1. Batch procesa 10M filas de noche; API online sirve 100 req/s — ¿qué trade-off hace atractivo un solo code path y qué coste de segundo orden aparece cuando latencia diverge?\n2. Dashboard en verde pero métricas de calidad derivan lento — ¿dónde trazas la línea entre \"monitoreo funciona\" y \"monitoreamos señales equivocadas\"?\n\nSondeos del facilitador:\n\n- Si dicen \"llamamos al modelo desde la ruta API directo,\" pregunta qué pasa con p99 en inferencia de 500ms y quién espera cuando llega input tamaño batch.\n- Si dicen \"Prefect nos dice si falló,\" pregunta cómo se ve un run que completa pero carga cero filas en la UI.\n\n#### Tener en cuenta\n\nTrain/serve skew si preprocesamiento vive fuera del pipeline serializado; rotura silenciosa sin scaler/encoder; sin versionado no hay rollback; trabajo batch dentro de requests web bloquea la API; dashboards que miden uptime pero no calidad o freshness.\n**Preguntas reflexivas:**\n\n1. Lógica de preprocesamiento copiada en serving con una línea cambiada — ¿qué modo de fallo aparece primero en producción y qué test habría atrapado skew antes del deploy?\n2. Nueva versión desplegada sin versionar artefactos — calidad cae tres días después; ¿qué path de rollback existía y qué señal debió disparar revert?\n\n#### Hacer\n\nSerializar pipeline completo (preprocesamiento + modelo) con joblib; versionar modelo, config de preprocesamiento y snapshot de datos de entrenamiento; exponer schema input/output tipado vía API; separar paths batch y online; integrar modelo en flujo Prefect; loguear filas cargadas y métricas custom explícitamente; gate de deploy con umbral mínimo de rendimiento; dashboard con health, quality, freshness, failures.\n**Preguntas reflexivas:**\n\n1. ¿Qué bundle de artefactos — pipeline serializado, contrato de schema, tag de versión — convencería a un revisor de que tu entrega es desplegable sin skew silencioso?\n2. Si debes entregar monitoreo mañana, ¿qué tres paneles (uno health, uno quality, uno freshness/failure) prueban que el run del modelo tuvo éxito con sentido, no solo técnico?\n\n#### Evitar\n\nDesplegar solo pesos sin scaler/encoder; sin versionado en artefactos desplegados; inferencia batch dentro de requests web; duplicar preprocesamiento en serving separado del entrenamiento; monitorear solo estado de run sin calidad o conteo de filas; desplegar sin barra de calidad.\n**Preguntas reflexivas:**\n\n1. Un compañero guardó solo `model.pkl` — ¿qué se rompe en la primera predicción con categórica que el encoder nunca vio y cómo distinguiría monitoreo eso de un run sano?\n2. Preprocesamiento hardcodeado en serving divergió del entrenamiento hace seis meses — ¿quién lo descubre primero y qué panel debió alertar semanas antes?\n\nSondeos del facilitador:\n\n- Si dicen \"monitoreo es problema de ops tras entregar el modelo,\" pregunta qué les toca cuando predicciones derivan pero todos los runs Prefect están en verde.\n- Si dicen \"no necesitamos versionado hasta v2,\" pregunta cómo harían rollback en una hora cuando v1.1 degrada de noche.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Mirando el setup de monitoreo de tu entrega, ¿qué decisión — path de serving, límite del pipeline serializado o métrica del dashboard — defenderías en incident review, y cuál arreglarías antes de confiar en runs en verde?",
+                "us": "Students cover ML deployment and observability: production pipeline requirements, batch vs API consumption, Prefect integration, and model health monitoring — runs completed/failed, average duration, rows loaded (explicit instrumentation), plus dashboard design for health, quality, freshness, and failures. The deliverable builds a lightweight execution-monitoring system. Prioritize systematic integration over hope-and-rerun: real data surfaces overfitting, skew, and silent breakage unless deployment artifacts and monitoring are intentional.\n\n**Class checkpoint:** Each student can explain batch vs online serving trade-offs, name one metric Prefect captures automatically vs one they must log, and describe how their deliverable would detect a failed or degraded model run.\n\n### Debate pacing\n\n1. **Must-discuss (~35 min):** deployment as pipeline not weights-only; batch vs API serving paths; Prefect flow integration; monitoring dimensions (health, quality, freshness, failures); dashboard must-haves.\n2. **If time (~10 min):** versioning artifacts for rollback; typed API contracts; minimum performance gate before deploy.\n3. **Practice (~15 min):** students sketch serving path + three dashboard panels for the deliverable before coding.\n\n**Time guide:** ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- Evaluating a trained model → deploying and monitoring it in production — evaluation scores mean nothing if the serving pipeline skews inputs or nobody notices when runs fail.\n\n### Participation criteria\n\n- Names a concrete trade-off between batch and API serving — not \"APIs are always better.\"\n- Distinguishes a Prefect-native metric from one requiring explicit instrumentation, with an example from the deliverable.\n- Identifies at least one train/serve skew or silent-failure path if preprocessing escapes the serialized pipeline.\n\n### Debate\n\n#### Opening — professional impact\n\n1. A model scored well offline but predictions in production look wrong — where do you look first: serving layer, preprocessing drift, or monitoring gaps — and what signal would prove each hypothesis?\n\n#### Learn\n\nDeployment requires defined flow and pipeline; production considerations; batch processing vs backend API invocation; Prefect pipeline integration; why monitor models; tracking health, quality, freshness, failures; Prefect metrics (run status, duration) vs explicit logging (rows loaded); monitoring dashboard design.\n**Reflective questions:**\n\n1. What must be serialized together before deployment succeeds — and how would you verify the serving path uses the exact same preprocessing the training pipeline fit?\n2. Prefect records run success and duration automatically — what monitoring blind spot remains until you explicitly log rows loaded or prediction distribution, and how would a silent partial failure hide there?\n\n#### Reflect\n\nReal datasets expose overfitting, imbalance, and poor generalization; diagnose systematically instead of re-running and hoping; batch and online paths differ in latency, throughput, and failure profile; monitoring is how you know the model still matches the world it was trained on.\n**Reflective questions:**\n\n1. Batch serving handles 10M rows nightly; online API serves 100 req/s — what trade-off makes sharing one code path attractive, and what second-order cost appears when latency requirements diverge?\n2. Dashboard shows green runs but quality metrics drift slowly — where do you draw the line between \"monitoring works\" and \"monitoring the wrong signals\"?\n\nFacilitator probes:\n\n- If they say \"we'll call the model from the API route directly,\" ask what happens to p99 latency on a 500ms inference and who waits when batch-sized input arrives.\n- If they say \"Prefect tells us if it failed,\" ask what a run that completes but loads zero rows looks like in the UI.\n\n#### Be aware of\n\nTrain/serve skew when preprocessing lives outside serialized pipeline; silent breakage when scaler/encoder missing; no versioning blocks rollback; batch work inside web requests blocks the API; dashboards that track uptime but not quality or freshness.\n**Reflective questions:**\n\n1. Preprocessing logic is copy-pasted into the serving layer with one line changed — what failure mode appears first in production, and what test would have caught train/serve skew before deploy?\n2. A new model version deploys without artifact versioning — quality drops three days later; what rollback path existed, and what monitoring signal should have triggered revert?\n\n#### Do\n\nSerialize full pipeline (preprocessing + model) with joblib; version model file, preprocessing config, and training data snapshot; expose typed input/output schema via API; separate batch and online serving paths; integrate model inside Prefect flow; log rows loaded and custom metrics explicitly; gate deploy with minimum performance threshold; dashboard covering health, quality, freshness, failures.\n**Reflective questions:**\n\n1. What single artifact bundle — serialized pipeline, schema contract, version tag — would convince a reviewer your deliverable is deployable without silent skew?\n2. If you must ship monitoring tomorrow, what three panels (one health, one quality, one freshness/failure) prove the model run succeeded meaningfully, not just technically?\n\n#### Avoid\n\nDeploying model weights without scaler/encoder; no versioning on deployed artifacts; batch inference inside web requests; duplicating preprocessing in serving layer separately from training; monitoring only run status without quality or row-count signals; deploying without a quality bar.\n**Reflective questions:**\n\n1. A teammate saved only `model.pkl` — what breaks on the first prediction with a categorical the encoder never saw, and how would monitoring distinguish that from a healthy run?\n2. Hardcoded serving preprocessing diverged from training six months ago — who discovers it first, and what dashboard panel should have fired weeks earlier?\n\nFacilitator probes:\n\n- If they say \"monitoring is ops' problem after we hand off the model,\" ask what they own when predictions drift but all Prefect runs show success.\n- If they say \"we don't need versioning until v2,\" ask how they'd roll back in one hour when v1.1 degrades overnight.\n\n### Closing — Excellence as an AI Engineer\n\n1. Looking at your deliverable's monitoring setup, which decision — serving path, serialized pipeline boundary, or dashboard metric — would you defend in an incident review, and which would you fix before trusting green run status?"
+            }
+        },
+        {
+            "id": 8,
+            "label": {
+                "en": "RAG and knowledge base",
+                "es": "RAG y base de conocimientos"
+            },
+            "lessons": [
+                {
+                    "id": 3790,
+                    "slug": "simple-rag-fastapi-qdrant-example",
+                    "title": "README",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "simple-rag-fastapi-qdrant-example-es",
+                            "title": "RAG desde cero con Python y Qdrant"
+                        },
+                        "us": {
+                            "slug": "simple-rag-fastapi-qdrant-example",
+                            "title": "RAG from scratch with Python and Qdrant"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3728,
+                    "slug": "retrieval-augmented-generation-rag-en",
+                    "title": "Retrieval-Augmented Generation (RAG)",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "generacion-aumentada-por-recuperacion-rag-es",
+                            "title": "Generación Aumentada por Recuperación (RAG)"
+                        },
+                        "us": {
+                            "slug": "retrieval-augmented-generation-rag-en",
+                            "title": "Retrieval-Augmented Generation (RAG)"
+                        }
+                    }
+                },
+                {
+                    "id": 3729,
+                    "slug": "vectorial-databases-en",
+                    "title": "Vectorial Databases",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "bases-de-datos-vectoriales-es",
+                            "title": "Bases de Datos Vectoriales"
+                        },
+                        "us": {
+                            "slug": "vectorial-databases-en",
+                            "title": "Vectorial Databases"
+                        }
+                    }
+                },
+                {
+                    "id": 3732,
+                    "slug": "using-qdrant-en",
+                    "title": "Using Qdrant",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "usando-qdrant-es",
+                            "title": "Usando Qdrant"
+                        },
+                        "us": {
+                            "slug": "using-qdrant-en",
+                            "title": "Using Qdrant"
+                        }
+                    }
+                },
+                {
+                    "id": 3731,
+                    "slug": "chunking-and-embedding-en",
+                    "title": "Chunking and Embedding",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "chunking-y-embedding-es",
+                            "title": "Chunking y Embedding"
+                        },
+                        "us": {
+                            "slug": "chunking-and-embedding-en",
+                            "title": "Chunking and Embedding"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 8,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender qué es RAG (base de conocimiento, no memoria), cómo construirlo como proceso, fundamentos de BD vectorial, operaciones en Qdrant (collections, points, filtros por payload, búsqueda top-K) y el pipeline chunking → embedding — incluido data poisoning y Recall@k/Faithfulness. Lo aplicarás implementando conocimiento con retrieval en la entrega del día. Antes de clase: si los chunks parten a mitad de párrafo, ¿qué contexto pierde el retrieval — y por qué query e index deben usar el mismo modelo de embedding?",
+                "us": "You will learn what RAG is (knowledge base, not memory), how to build it as a process, vector DB fundamentals, Qdrant operations (collections, points, payload filters, top-K search), and the chunking → embedding pipeline — including data poisoning risks and Recall@k/Faithfulness. You will apply this by implementing retrieval-grounded knowledge for the day's deliverable. Before class: if chunks split mid-paragraph, what context does retrieval lose — and why must query-time and index-time use the same embedding model?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "python",
+                    "title": "Python"
+                },
+                {
+                    "slug": "qdrant",
+                    "title": "qdrant"
+                },
+                {
+                    "slug": "rag",
+                    "title": "rag"
+                },
+                {
+                    "slug": "vector-databases",
+                    "title": "Vector Databases"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren fundamentos RAG: propósito, construcción a nivel de proceso, tendencias, buenas prácticas, errores comunes y data poisoning; BD vectoriales (conceptos, similarity search vs SQL/NoSQL); Qdrant (collections, points, dense/sparse/multivector, HNSW, upsert/search/filtro payload); chunking y embedding (unidades semánticas, elección de modelo, Recall@k, Faithfulness). La entrega implementa capa de retrieval para base de conocimiento. Prioriza calidad de retrieval sobre trucos de prompt: RAG falla en indexado, chunking o generación — evalúa cada capa por separado.\n\n**Checkpoint de la clase:** Cada estudiante puede explicar por qué RAG es base de conocimiento no memoria, demostrar una búsqueda Qdrant con filtro payload y defender una elección de chunking + embedding en su entrega.\n\n### Ritmo del debate\n\n1. **Imprescindible (~35 min):** propósito y proceso RAG; BD vectorial vs BD tradicional; conceptos y ops básicas Qdrant; pipeline chunking/embedding; data poisoning; cuándo filtrar por metadata vs solo vector.\n2. **Si hay tiempo (~10 min):** hybrid search y reranking; umbrales de similaridad; instruir al LLM a decir \"no sé\"; lost-in-the-middle con demasiados chunks.\n3. **Práctica (~15 min):** los estudiantes bosquejan schema de collection + estrategia de chunks para la entrega antes de codificar.\n\n**Guía de tiempo:** ~45–60 min de debate + práctica.\n\n### Puente dentro del módulo\n\n- Model debugging and integration → RAG como siguiente patrón de integración: en lugar de servir un predictor entrenado, anclas un LLM con base de conocimiento recuperable y auditable en un pipeline.\n\n### Criterios de participación\n\n- Nombra un trade-off concreto en tamaño de chunk o k de retrieval — no un \"chunks más grandes siempre mejor.\"\n- Distingue fallo de retrieval vs fallo de generación con evidencia (Recall@k vs faithfulness de respuesta).\n- Identifica al menos una vía de data poisoning o skew tipo train/serve (modelos de embedding mezclados, vectores envenenados).\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Bot de soporte responde con confianza pero cita política incorrecta — ¿arreglas prompt, chunks o umbral de retrieval primero, y qué artefacto logueado probaría qué capa falló?\n\n#### Aprender\n\nDefinición y utilidad de RAG; construcción RAG a nivel proceso; conceptos de BD vectorial y por qué SQL/NoSQL luchan con similarity search; collections, points, vectors, HNSW en Qdrant; upsert, top-K, filtro payload; flujo chunking y embedding; Recall@k y Faithfulness; casos de uso RAG; data poisoning vía contenido manipulado en vector store.\n**Preguntas reflexivas:**\n\n1. ¿Qué debe ser cierto sobre tus documentos fuente antes de que chunking semántico aporte valor — y cómo verificarías que los límites preservan significado, no conteos arbitrarios de caracteres?\n2. Filtro payload acota resultados antes del vector search — ¿cuándo te salva de recuperar un chunk semánticamente similar pero en idioma o versión incorrecta?\n\n#### Reflexionar\n\nRAG como base de conocimiento no memoria; efecto del tamaño de chunk en recall y contexto; pocos chunks vs cobertura; desacoplar pipeline de retrieval del prompt de generación; evaluar retrieval y generación por separado; LLM debe admitir ignorancia antes que alucinar.\n**Preguntas reflexivas:**\n\n1. Recuperas k=10 para maximizar recall — ¿dónde trazas la línea antes de que \"lost in the middle\" dañe generación, y quién paga cuando la respuesta correcta está en el chunk 9?\n2. Retrieval puntúa alto pero la respuesta inventa detalles — ¿qué efecto de segundo orden aparece si solo tuneas prompt y nunca inspeccionas chunks logueados?\n\nSondeos del facilitador:\n\n- Si dicen \"RAG da memoria de todo al modelo,\" pregunta qué pasa cuando la base se actualiza y el LLM aún \"recuerda\" contenido indexado obsoleto.\n- Si dicen \"top-1 de similaridad basta,\" pregunta qué evidencia del rank 2 o 3 cambiaría la respuesta final y cómo reranking la surfacearía.\n\n#### Tener en cuenta\n\nData poisoning en datos de entrenamiento/augmentación o vector DB; chunks demasiado grandes o pequeños; límites semánticos rotos; contexto faltante en chunk (\"como vimos antes\"); mezclar modelos de embedding en index vs query; confiar ciegamente en top-1; umbral bajo forzando mal contexto; sin filtro metadata cuando importa idioma o versión.\n**Preguntas reflexivas:**\n\n1. Atacante añade documentos maliciosos al vector store — ¿qué modo de fallo aparece en query time y qué log de chunks recuperados expondría envenenamiento vs mal prompt?\n2. Mismo concepto indexado en docs JS y Python sin filtro metadata — ¿qué respuesta errónea devolvería similarity search y cómo contarían historias distintas Faithfulness vs Recall@k?\n\n#### Hacer\n\nChunk por unidad semántica con overlap en límites; guardar chunk + metadata de fuente en payload; recuperar k candidatos y rerankear; umbral de similaridad; desacoplar retrieval de prompt de generación; evaluar retrieval y generación por separado; mismo modelo embedding en index y query; loguear chunks recuperados para debug/auditoría; instruir LLM sobre uso de contexto y cuándo decir desconocido; pocos chunks, alta calidad.\n**Preguntas reflexivas:**\n\n1. ¿Qué línea de log — IDs de chunks, scores, fuente en payload — convencería a un revisor de que la respuesta de tu entrega es trazable a evidencia indexada?\n2. Si debes entregar hoy, ¿qué setup mínimo de collection (dimensión, métrica, un campo payload) aún supera meter docs crudos en el prompt?\n\n#### Evitar\n\nChunks por caracteres fijos ignorando párrafos; contenido sin limpiar; chunks sin contexto autocontenido; embeber Q&A mal emparejadas; búsqueda solo vectorial cuando metadata desambigua; confiar ciegamente en top-1; sin umbral mínimo de similaridad; sin instrucciones al LLM sobre contexto; demasiados chunks de baja calidad.\n**Preguntas reflexivas:**\n\n1. Chunks partidos a mitad de frase en dos points indexados — ¿qué fallo de retrieval ven primero los usuarios y qué regla de chunking lo evitaría?\n2. Index con modelo A, queries con modelo B — ¿qué parece \"RAG no funciona\" cuando el bug real es skew de embeddings y cómo lo detectarías antes de culpar al LLM?\n\nSondeos del facilitador:\n\n- Si dicen \"embebemos todo incluyendo FAQ y respuestas en un vector,\" pregunta qué recupera la query cuando la pregunta del usuario solapa el texto de respuesta pero no la intención.\n- Si dicen \"umbral de similaridad nos frena,\" pregunta qué coste aparece cuando k forzado incluye chunks irrelevantes que el LLM trata como verdad.\n\n### Cierre — Excelencia como AI Engineer\n\n1. Mirando el pipeline RAG de tu entrega, ¿qué decisión — estrategia de chunks, modelo de embedding o umbral de retrieval — defenderías en security review, y cuál reharías antes de confiar en respuestas con datos de producción?",
+                "us": "Students cover RAG fundamentals: purpose, process-level construction, trends, best practices, common errors, and data poisoning; vector databases (concepts, similarity search vs SQL/NoSQL); Qdrant (collections, points, dense/sparse/multivector, HNSW overview, upsert/search/payload filter); chunking and embedding (semantic units, model choice, Recall@k, Faithfulness). The deliverable implements a knowledge-base retrieval layer. Prioritize retrieval quality over prompt tricks: RAG fails at indexing, chunking, or generation — evaluate each layer separately.\n\n**Class checkpoint:** Each student can explain why RAG is a knowledge base not memory, demonstrate one Qdrant search with payload filtering, and defend one chunking + embedding choice for their deliverable.\n\n### Debate pacing\n\n1. **Must-discuss (~35 min):** RAG purpose and process; vector DB vs traditional DB; Qdrant core concepts and basic ops; chunking/embedding pipeline; data poisoning; when to filter by metadata vs vector alone.\n2. **If time (~10 min):** hybrid search and reranking patterns; similarity thresholds; instructing the LLM to say \"I don't know\"; lost-in-the-middle with too many chunks.\n3. **Practice (~15 min):** students sketch collection schema + chunk strategy for the deliverable before coding.\n\n**Time guide:** ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- Model debugging and integration → RAG as the next integration pattern: instead of serving a trained predictor, you ground an LLM with a retrievable, auditable knowledge base wired into a pipeline.\n\n### Participation criteria\n\n- Names a concrete trade-off in chunk size or retrieval k — not \"bigger chunks are always better.\"\n- Distinguishes a retrieval failure from a generation failure with evidence (Recall@k vs answer faithfulness).\n- Identifies at least one data-poisoning or train/serve-style skew path (mixed embedding models, poisoned vectors).\n\n### Debate\n\n#### Opening — professional impact\n\n1. Support bot answers confidently but cites wrong policy — do you fix the prompt, the chunks, or the retrieval threshold first, and what logged artifact would prove which layer failed?\n\n#### Learn\n\nRAG definition and utility; process-level RAG construction; vector DB concepts and why SQL/NoSQL struggle with similarity search; Qdrant collections, points, vectors, HNSW; upsert, top-K search, payload filtering; chunking and embedding workflow; Recall@k and Faithfulness; common RAG use cases; data poisoning via manipulated vector store content.\n**Reflective questions:**\n\n1. What must be true about your source documents before semantic chunking adds value — and how would you verify chunk boundaries preserve meaning, not arbitrary character counts?\n2. Payload filtering narrows results before vector search — when would metadata filter save you from retrieving a semantically similar but wrong-language or wrong-version chunk?\n\n#### Reflect\n\nRAG as knowledge base not memory; chunk size effects on recall and context; low chunk count vs coverage; decoupling retrieval pipeline from generation prompt; evaluating retrieval and generation separately; LLM should admit ignorance rather than hallucinate.\n**Reflective questions:**\n\n1. You retrieve k=10 chunks to maximize recall — where do you draw the line before \"lost in the middle\" hurts generation, and who pays when the right answer sits in chunk 9?\n2. Retrieval scores high but the answer invents details — what second-order effect appears if you only tune the LLM prompt and never inspect logged chunks?\n\nFacilitator probes:\n\n- If they say \"RAG gives the model memory of everything,\" ask what happens when the knowledge base updates and the LLM still \"remembers\" stale indexed content.\n- If they say \"top-1 similarity is enough,\" ask what evidence from rank 2 or 3 would change the final answer and how reranking would surface it.\n\n#### Be aware of\n\nData poisoning in training or augmentation data / vector DB; chunks too large or too small; broken semantic boundaries; missing chunk context (\"as mentioned above\"); mixing embedding models at index vs query time; blind top-1 trust; threshold too low forcing bad context; no metadata filter when language or version matters.\n**Reflective questions:**\n\n1. An attacker adds malicious documents to the vector store — what failure mode appears at query time, and what audit log of retrieved chunks would expose poisoning vs a bad prompt?\n2. Same concept indexed from JS and Python docs without metadata filter — what wrong answer would similarity search return, and how would Faithfulness vs Recall@k tell different stories?\n\n#### Do\n\nChunk by semantic unit with overlap at boundaries; store chunk + source metadata in payload; retrieve k candidates then rerank; set similarity threshold; decouple retrieval from generation prompt; evaluate retrieval and generation separately; same embedding model at index and query; log retrieved chunks for debug/audit; instruct LLM how to use context and when to say unknown; keep chunk count low and quality high.\n**Reflective questions:**\n\n1. What single log line — retrieved chunk IDs, scores, payload source — would convince a reviewer your deliverable's answer is traceable to indexed evidence?\n2. If you must ship today, what minimum collection setup (dimension, metric, one payload field) still beats stuffing raw docs into the prompt?\n\n#### Avoid\n\nFixed character chunks ignoring paragraph boundaries; unclean content; chunks lacking self-contained context; embedding Q&A pairs together incorrectly; vector-only search when metadata disambiguates; trusting top-1 blindly; no minimum similarity threshold; no LLM instructions on context use; too many low-quality chunks.\n**Reflective questions:**\n\n1. Chunks split mid-sentence across two indexed points — what retrieval failure do users see first, and what chunking rule would prevent it?\n2. Index used model A, queries use model B — what looks like \"RAG doesn't work\" when the real bug is embedding skew, and how would you detect it before blaming the LLM?\n\nFacilitator probes:\n\n- If they say \"we'll embed everything including FAQs and answers in one vector,\" ask what query retrieves when the user question overlaps the answer text but not the intent.\n- If they say \"similarity threshold slows us down,\" ask what cost appears when forced k results include irrelevant chunks the LLM treats as gospel.\n\n### Closing — Excellence as an AI Engineer\n\n1. Looking at your deliverable's RAG pipeline, which decision — chunk strategy, embedding model, or retrieval threshold — would you defend in a security review, and which would you redo before trusting answers on production data?"
+            }
+        }
+    ],
+    "slug": "models-training-rag",
+    "status": "PUBLISHED",
+    "profile": "models-training-rag",
+    "version": 2,
+    "academy_author": 47,
+    "duration_in_days": 8,
+    "duration_in_hours": 50
+}

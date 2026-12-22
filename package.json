@@ -1,0 +1,56 @@
+{
+  "name": "learnpack-tutor-mcp-poc2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.17"
+  },
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^3.0.67",
+    "@modelcontextprotocol/ext-apps": "^1.7.5",
+    "@modelcontextprotocol/sdk": "^1.31.0",
+    "ai": "^7.0.137",
+    "emittery": "^2.1.0",
+    "express": "^5.2.1",
+    "marked": "^16.4.2",
+    "selfsigned": "^5.5.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.4",
+    "playwright-core": "^1.63.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.1",
+    "vite-plugin-singlefile": "^2.3.3",
+    "vitest": "^5.0.2"
+  },
+  "scripts": {
+    "build:ui": "node scripts/build-ui.mjs",
+    "dev": "npm run build:ui && tsx src/server.ts",
+    "start": "tsx src/server.ts",
+    "tunnel": "cloudflared tunnel --url https://localhost:3443 --no-tls-verify",
+    "test": "vitest run",
+    "typecheck": "tsc",
+    "smoke": "tsx scripts/smoke.ts",
+    "studio:session": "tsx scripts/staff-session.ts",
+    "demo": "tsx scripts/demo.ts",
+    "rehearse": "tsx scripts/rehearse.ts",
+    "reset": "tsx scripts/reset.ts",
+    "keys:rotate": "tsx scripts/rotate-keys.ts",
+    "registry:init": "tsx scripts/registry-init.ts",
+    "registry:check": "tsx scripts/registry-check.ts",
+    "import:snapshot": "tsx scripts/snapshot-4geeks.ts",
+    "bench:setup": "tsx bench/setup.ts",
+    "bench:run": "npm run build:ui && tsx bench/run.ts",
+    "bench:batch": "npm run build:ui && tsx bench/batch.ts",
+    "bench:eval": "tsx bench/evaluate.ts",
+    "bench:serve": "tsx bench/serve.ts",
+    "bench:export": "tsx bench/export.ts",
+    "bench:naming": "tsx bench/naming/run.ts",
+    "bench:naming:report": "tsx bench/naming/report.ts"
+  }
+}

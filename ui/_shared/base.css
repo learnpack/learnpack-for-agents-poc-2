@@ -1,0 +1,141 @@
+/* Host variables first (claude.ai passes its theme), our fallbacks second. Four colours of our own:
+   the route, done, retry and achievement gold. Everything else is the host's, so cards feel native. */
+:root {
+  --route: #0b7bc2;
+  --done: #1e9e6a;
+  --retry: #c98a0b;
+  --gold: #c9971a;
+  --coin-ink: #a86200;
+
+  --text: var(--color-text-primary, #1b1f24);
+  --muted: var(--color-text-secondary, #59616b);
+  --faint: var(--color-text-tertiary, #8b939c);
+  --surface: var(--color-background-secondary, #f5f6f8);
+  --line: var(--color-border-tertiary, #e2e5e9);
+  --line-strong: var(--color-border-secondary, #cfd4da);
+  --radius: var(--border-radius-lg, 12px);
+  --radius-sm: var(--border-radius-sm, 6px);
+
+  color-scheme: light dark;
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+  font-size: var(--font-text-md-size, 15px);
+  line-height: var(--font-text-md-line-height, 1.5);
+  color: var(--text);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --route: #4aa8e0;
+    --done: #3fbf8a;
+    --retry: #e0a83a;
+    --gold: #e2b84a;
+    --coin-ink: #ffc53d;
+    --text: var(--color-text-primary, #eceef1);
+    --muted: var(--color-text-secondary, #aab1ba);
+    --faint: var(--color-text-tertiary, #7d858f);
+    --surface: var(--color-background-secondary, #23262b);
+    --line: var(--color-border-tertiary, #34383e);
+    --line-strong: var(--color-border-secondary, #464b52);
+  }
+}
+:root[data-theme="dark"] {
+  --route: #4aa8e0;
+  --done: #3fbf8a;
+  --retry: #e0a83a;
+  --gold: #e2b84a;
+  --coin-ink: #ffc53d;
+  --text: var(--color-text-primary, #eceef1);
+  --muted: var(--color-text-secondary, #aab1ba);
+  --faint: var(--color-text-tertiary, #7d858f);
+  --surface: var(--color-background-secondary, #23262b);
+  --line: var(--color-border-tertiary, #34383e);
+  --line-strong: var(--color-border-secondary, #464b52);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: transparent; }
+body { padding: 2px; }
+
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: var(--font-heading-sm-size, 17px); line-height: 1.3; font-weight: var(--font-weight-semibold, 600); }
+h2 { font-size: var(--font-text-md-size, 15px); line-height: 1.35; font-weight: var(--font-weight-semibold, 600); }
+.muted { color: var(--muted); }
+.small { font-size: var(--font-text-sm-size, 13px); line-height: var(--font-text-sm-line-height, 1.45); }
+.num { font-variant-numeric: tabular-nums; }
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  display: grid;
+  gap: 16px;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+button:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--route);
+  outline-offset: 2px;
+}
+.primary {
+  border: 0;
+  border-radius: var(--radius-sm);
+  padding: 9px 16px;
+  background: var(--route);
+  color: #fff;
+  font-weight: var(--font-weight-medium, 500);
+}
+.primary:disabled { opacity: 0.45; cursor: not-allowed; }
+.ghost {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: 8px 14px;
+  background: transparent;
+}
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+/* Line icons (icons.ts): they take the colour of their text; in an achievement chip, the gold. */
+.line-icon { display: inline-grid; place-items: center; line-height: 0; flex: none; }
+.chip .line-icon { color: var(--coin-ink); }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px 3px 8px;
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: var(--font-text-sm-size, 13px);
+}
+
+/* Own tooltips: native `title` doesn't show reliably inside the host's iframe. */
+[data-tip] { position: relative; }
+[data-tip]:hover::after, [data-tip]:focus-visible::after {
+  content: attr(data-tip);
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 8px);
+  left: 0;
+  width: max-content;
+  max-width: 260px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--color-background-inverse, #1b1f24);
+  color: var(--color-text-inverse, #fff);
+  font-size: var(--font-text-sm-size, 13px);
+  line-height: 1.35;
+  font-weight: var(--font-weight-normal, 400);
+  white-space: normal;
+  pointer-events: none;
+}
+[data-tip].tip-end:hover::after, [data-tip].tip-end:focus-visible::after { left: auto; right: 0; }
+/* Near the bottom of a card the iframe ends right below, so these open upwards. */
+[data-tip].tip-up:hover::after, [data-tip].tip-up:focus-visible::after { top: auto; bottom: calc(100% + 8px); }
+[data-tip] { cursor: help; }
+[data-tip]:focus-visible { outline: 2px solid var(--route); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

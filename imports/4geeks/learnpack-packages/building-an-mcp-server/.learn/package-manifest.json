@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T04:01:14.037Z",
+  "publishedAt": null,
+  "slug": "building-an-mcp-server",
+  "title": {
+    "en": "Building an MCP Server",
+    "es": "Construyendo un servidor MCP"
+  },
+  "description": {
+    "en": "Students learn to build the server side of the Model Context Protocol — the side that exposes real capabilities to any agent. Starting from a conceptual understanding of MCP, they stand up a working server in Python with FastMCP, define a tool the agent can invoke, and expose read-only resources and reusable prompts. Security is treated as a first-class topic: students learn why an unauthenticated server is a genuine vulnerability, how to apply least privilege, and how to add validation and permission guards so unsafe calls fail safely instead of executing. By the end, a student can author a small, well-scoped, defensible MCP server that an agent could safely use.",
+    "es": "Los estudiantes aprenden a construir el lado del servidor del Protocolo de Contexto del Modelo, el lado que expone capacidades reales a cualquier agente. Comenzando desde una comprensión conceptual de MCP, establecen un servidor funcional en Python con FastMCP, definen una herramienta que el agente puede invocar y exponen recursos de solo lectura y mensajes reutilizables. La seguridad se trata como un tema de primera clase: los estudiantes aprenden por qué un servidor no autenticado es una vulnerabilidad genuina, cómo aplicar el principio de menor privilegio y cómo agregar validación y guardias de permisos para que las llamadas inseguras fallen de manera segura en lugar de ejecutarse. Al final, un estudiante puede autorizar un pequeño servidor MCP bien definido y defensible que un agente podría usar de manera segura."
+  },
+  "preview": "https://building-an-mcp-server.learn-pack.com/preview.png",
+  "technologies": [
+    "model-context-protocol",
+    "python"
+  ],
+  "difficulty": "beginner",
+  "lessons": [
+    {
+      "id": "00.0",
+      "slug": "00.0-welcome-to-mcp-servers",
+      "position": 0,
+      "type": "READ",
+      "title": {
+        "es": "Bienvenido a los Servidores MCP",
+        "en": "Welcome to MCP Servers"
+      },
+      "description": {
+        "es": "Descubre qué es un servidor MCP, su rol como puerta de entrada para agentes inteligentes y lo que construirás a lo largo del curso.",
+        "en": "Get an overview of what an MCP server is, how it exposes capabilities to agents, and what you will build throughout this course."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.0",
+      "slug": "01.0-what-an-mcp-server-does",
+      "position": 1,
+      "type": "READ",
+      "title": {
+        "es": "Qué hace un servidor MCP",
+        "en": "What an MCP Server Does"
+      },
+      "description": {
+        "es": "Discover the core role of an MCP server as a capability provider, its discovery contract, and the best practice of giving each server a single clear responsibility.",
+        "en": "Explore the core job of an MCP server as a capability provider, the discovery contract, and why each server should have one clear responsibility."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.1",
+      "slug": "01.1-tools-resources-and-prompts",
+      "position": 2,
+      "type": "READ",
+      "title": {
+        "es": "Herramientas, Recursos y Prompts",
+        "en": "Tools, Resources, and Prompts"
+      },
+      "description": {
+        "es": "Aprende las diferencias entre herramientas, recursos y prompts en MCP y cómo elegir la primitiva adecuada para un diseño seguro del servidor.",
+        "en": "Learn the differences between tools, resources, and prompts in MCP and how to choose the right primitive for safe server design."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.0",
+      "slug": "02.0-building-with-fastmcp",
+      "position": 3,
+      "type": "READ",
+      "title": {
+        "es": "Construyendo con FastMCP",
+        "en": "Building with FastMCP"
+      },
+      "description": {
+        "es": "Aprende a instalar FastMCP, crear una instancia de servidor, definir herramientas con sugerencias de tipo y cadenas de documentación, y ejecutar el servidor con stdio.",
+        "en": "Learn how to install FastMCP, create a server instance, define tools with type hints and docstrings, and run the server using stdio."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.1",
+      "slug": "02.1-defining-a-tool",
+      "position": 4,
+      "type": "CODE",
+      "title": {
+        "es": "Definiendo una Herramienta",
+        "en": "Defining a Tool"
+      },
+      "description": {
+        "es": "Completa la herramienta search_products para buscar productos por nombre con coincidencia de subcadena sin distinción de mayúsculas.",
+        "en": "Build the search_products tool to find products by name using a case-insensitive substring match and return matching product dictionaries."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "03.0",
+      "slug": "03.0-server-security",
+      "position": 5,
+      "type": "READ",
+      "title": {
+        "es": "Seguridad del Servidor",
+        "en": "Server Security"
+      },
+      "description": {
+        "es": "Aprende a proteger tu servidor MCP implementando autenticación, el principio de mínimo privilegio y barreras de seguridad para evitar accesos no autorizados y pérdida de datos.",
+        "en": "Learn how to secure your MCP server with authentication, least privilege, and guardrails to protect against unauthorized access and data loss."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "03.1",
+      "slug": "03.1-adding-guardrails-to-a-tool",
+      "position": 6,
+      "type": "CODE",
+      "title": {
+        "es": "Añadiendo Barreras de Seguridad a una Herramienta",
+        "en": "Adding Guardrails to a Tool"
+      },
+      "description": {
+        "es": "Añade barreras de seguridad a la herramienta get_balance para validar roles y cuentas antes de revelar datos sensibles.",
+        "en": "Add guardrails to the get_balance tool by validating the caller's role and account ID before returning any balance."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "04.0",
+      "slug": "04.0-mcp-server-assessment",
+      "position": 7,
+      "type": "QUIZ",
+      "title": {
+        "es": "Evaluación del Servidor MCP",
+        "en": "MCP Server Assessment"
+      },
+      "description": {
+        "es": "Pon a prueba tus conocimientos sobre seguridad y buenas prácticas de servidores MCP respondiendo estas preguntas de evaluación.",
+        "en": "Test your knowledge of MCP server security and best practices by answering these assessment questions."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "05.0",
+      "slug": "05.0-wrapping-up",
+      "position": 8,
+      "type": "READ",
+      "title": {
+        "es": "Conclusión",
+        "en": "Wrapping Up"
+      },
+      "description": {
+        "es": "Repasa los conceptos clave de la construcción de un servidor MCP seguro y explora los próximos pasos para conectar agentes a tus capacidades.",
+        "en": "Review the key concepts of building a secure MCP server and explore the next steps for connecting agents to your capabilities."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    }
+  ]
+}

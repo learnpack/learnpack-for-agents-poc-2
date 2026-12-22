@@ -1,0 +1,18 @@
+{
+  "slug": "demo-macro",
+  "0:demo-module.v2": {
+    "days": [
+      {
+        "assignments": [
+          {
+            "id": 14,
+            "slug": "demo-project",
+            "title": "Demo project",
+            "mandatory": true
+          }
+        ]
+      }
+    ]
+  },
+  "days": []
+}

@@ -1,0 +1,350 @@
+{
+    "days": [
+        {
+            "id": 1,
+            "label": {
+                "en": "Setting up the agent",
+                "es": "Configurando el agente"
+            },
+            "lessons": [
+                {
+                    "id": 3963,
+                    "slug": "optimize-ubuntu-vps-ram-efficiency",
+                    "title": "Optimize Ubuntu on a VPS to use RAM more efficiently",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "optimize-ubuntu-vps-ram-efficiency-es",
+                            "title": "Optimizar Ubuntu en un VPS para usar la RAM de forma más eficiente"
+                        },
+                        "us": {
+                            "slug": "optimize-ubuntu-vps-ram-efficiency",
+                            "title": "Optimize Ubuntu on a VPS to use RAM more efficiently"
+                        }
+                    },
+                    "display_order": 3
+                }
+            ],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3509,
+                    "slug": "introduction-to-vps-for-beginners-en",
+                    "title": "Introduction to VPS for Beginners",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "introduccion-a-vps-para-principiantes-es",
+                            "title": "Introducción a VPS para Principiantes"
+                        },
+                        "us": {
+                            "slug": "introduction-to-vps-for-beginners-en",
+                            "title": "Introduction to VPS for Beginners"
+                        }
+                    },
+                    "display_order": 0
+                },
+                {
+                    "id": 3510,
+                    "slug": "introduction-to-ssh-for-beginners-en",
+                    "title": "Introduction to SSH for Beginners",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "introduccion-a-ssh-para-principiantes-es",
+                            "title": "Introducción a SSH para principiantes"
+                        },
+                        "us": {
+                            "slug": "introduction-to-ssh-for-beginners-en",
+                            "title": "Introduction to SSH for Beginners"
+                        }
+                    },
+                    "display_order": 1
+                },
+                {
+                    "id": 3609,
+                    "slug": "managing-a-vps-from-vs-code-en",
+                    "title": "Managing a VPS from VS Code",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "gestionando-un-vps-desde-vs-code-es",
+                            "title": "Gestionando un VPS desde VS Code"
+                        },
+                        "us": {
+                            "slug": "managing-a-vps-from-vs-code-en",
+                            "title": "Managing a VPS from VS Code"
+                        }
+                    },
+                    "display_order": 2
+                },
+                {
+                    "id": 3508,
+                    "slug": "introduction-to-openclaw-en",
+                    "title": "Introduction to OpenClaw",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "introduccion-a-openclaw-es",
+                            "title": "Introducción a OpenClaw"
+                        },
+                        "us": {
+                            "slug": "introduction-to-openclaw-en",
+                            "title": "Introduction to OpenClaw"
+                        }
+                    },
+                    "display_order": 4
+                },
+                {
+                    "id": 3507,
+                    "slug": "setting-up-your-personal-ai-assistant-en",
+                    "title": "Setting Up Your Personal AI Assistant",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "configurando-tu-asistente-ai-personal-es",
+                            "title": "Configurando Tu Asistente AI Personal"
+                        },
+                        "us": {
+                            "slug": "setting-up-your-personal-ai-assistant-en",
+                            "title": "Setting Up Your Personal AI Assistant"
+                        }
+                    },
+                    "display_order": 5
+                }
+            ],
+            "homework": "",
+            "position": 1,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 3523,
+                    "slug": "openclaw-setup",
+                    "title": "Setting Up Your Personal AI Agent with OpenClaw",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "configurar-openclaw",
+                            "title": "Configurando tu Agente de IA Personal con OpenClaw"
+                        },
+                        "us": {
+                            "slug": "openclaw-setup",
+                            "title": "Setting Up Your Personal AI Agent with OpenClaw"
+                        }
+                    },
+                    "display_order": 6
+                }
+            ],
+            "description": {
+                "es": "En este módulo aprenderás a instalar y configurar tu propio agente de IA (OpenClaw) en un servidor remoto usando SSH y un VPS. Al terminar deberías sentirte capaz de ejecutar OpenClaw paso a paso, conectarlo a un modelo de IA y dejar funcionando un primer chat local. No busques que trabaje solo desde el inicio: OpenClaw no sabe hacer nada hasta que lo configures; hoy el objetivo es únicamente dejarlo en marcha correctamente.",
+                "us": "In this module you'll install and configure your own AI agent (OpenClaw) on a remote server using SSH and a VPS. By the end you should feel capable of deploying OpenClaw step by step, connecting it to an AI model, and getting a first local chat running. Don't expect it to work on its own right away — OpenClaw can't do anything until you configure it; today's goal is simply to get it up and running correctly."
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "fastapi",
+                    "title": "fastapi"
+                },
+                {
+                    "slug": "architecture",
+                    "title": "architecture"
+                },
+                {
+                    "slug": "backend-design",
+                    "title": "backend-design"
+                },
+                {
+                    "slug": "technical-documentation",
+                    "title": "technical-documentation"
+                },
+                {
+                    "slug": "ubuntu",
+                    "title": "ubuntu"
+                },
+                {
+                    "slug": "vps",
+                    "title": "VPS"
+                },
+                {
+                    "slug": "systemctl",
+                    "title": "systemctl"
+                },
+                {
+                    "slug": "linux",
+                    "title": "linux"
+                },
+                {
+                    "slug": "ram",
+                    "title": "RAM"
+                },
+                {
+                    "slug": "ssh",
+                    "title": "ssh"
+                },
+                {
+                    "slug": "networking",
+                    "title": "Networking"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "**Aprender**: Los estudiantes deben comprender qué es un VPS, cómo conectarse por SSH, qué es OpenClaw y por qué no funciona sin modelo asignado, cómo seleccionar el modelo adecuado según la tarea, y los atributos principales de openclaw.json.\n\n**Reflexionar**: ¿Qué significa que OpenClaw sea un asistente personal? ¿Por qué importa elegir distintos modelos según el tipo de tarea? ¿Qué diferencia hay entre \"instalado\" y \"configurado y útil\"?\n\n**Tener en cuenta**: OpenClaw no es un entorno multi-tenant; expone riesgos de seguridad si no se configura con cuidado. Es crítico seguir exactamente las instrucciones de instalación de 4Geeks. Un OpenClaw instalado pero no configurado no sirve para nada práctico.\n\n**Hacer**: SSH al VPS, ejecutar la instalación paso a paso (proveedor LiteLLM, API key, habilitar hooks, probar local chat), y entregar evidencia de que la configuración funciona correctamente.\n\n**Evitar**: Asumir que OpenClaw funciona \"out of the box\" tras la instalación. Saltarse pasos de configuración. Usar un único modelo para todas las tareas sin criterio de selección.\n\n**Proyecto**: La entrega es una validación de configuración correcta (captura o evidencia de local chat activo). Evaluar que el estudiante siguió el proceso completo y puede explicar para qué sirve cada paso, no solo que \"funciona\".",
+                "us": "Learn: Students must understand what a VPS is, how to connect via SSH, what OpenClaw is and why it does nothing without an assigned model, how to select the right model per task type, and the main attributes of openclaw.json.\n\nReflect: What does it mean for OpenClaw to be a personal assistant? Why does model selection matter per task? What is the difference between \"installed\" and \"configured and useful\"?\n\nBe aware of: OpenClaw is not a multi-tenant boundary — it exposes security risks if not carefully configured. Following 4Geeks' installation instructions exactly is critical. An installed but unconfigured OpenClaw has no practical value.\n\nDo: SSH into the VPS, run the installation step by step (LiteLLM provider, API key, enable hooks, try local chat), and submit evidence that the setup works correctly.\n\nAvoid: Assuming OpenClaw works out of the box after installation. Skipping configuration steps. Using a single model for all tasks without selection criteria.\n\nProject: The deliverable is a validation of the correct configuration (screenshot or evidence of active local chat). Evaluate whether the student followed the complete process and can explain the purpose of each step — not just that it \"works\"."
+            }
+        },
+        {
+            "id": 2,
+            "label": {
+                "en": "Giving simple tasks to the agent",
+                "es": "Asignando tareas sencillas al agente"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3563,
+                    "slug": "assigning-simple-tasks-to-openclaw-en",
+                    "title": "Assigning Simple Tasks to OpenClaw",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "asignacion-de-tareas-simples-a-openclaw-es",
+                            "title": "Asignación de Tareas Simples a OpenClaw"
+                        },
+                        "us": {
+                            "slug": "assigning-simple-tasks-to-openclaw-en",
+                            "title": "Assigning Simple Tasks to OpenClaw"
+                        }
+                    },
+                    "display_order": 0
+                },
+                {
+                    "id": 3564,
+                    "slug": "security-risks-and-vulnerabilities-in-openclaw-en",
+                    "title": "Security Risks and Vulnerabilities in OpenClaw",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "riesgos-de-seguridad-y-vulnerabilidades-en-open-es",
+                            "title": "Riesgos de seguridad y vulnerabilidades en OpenClaw"
+                        },
+                        "us": {
+                            "slug": "security-risks-and-vulnerabilities-in-openclaw-en",
+                            "title": "Security Risks and Vulnerabilities in OpenClaw"
+                        }
+                    },
+                    "display_order": 1
+                },
+                {
+                    "id": 3567,
+                    "slug": "empowering-openclaw-with-zapier-mcp-secure-ai-t-en",
+                    "title": "Empowering OpenClaw with Zapier MCP: Secure AI Tool Integration",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "empoderando-openclaw-con-zapier-mcp-integracion-es",
+                            "title": "Empoderando OpenClaw con Zapier MCP: Integración Segura de Herramientas de IA"
+                        },
+                        "us": {
+                            "slug": "empowering-openclaw-with-zapier-mcp-secure-ai-t-en",
+                            "title": "Empowering OpenClaw with Zapier MCP: Secure AI Tool Integration"
+                        }
+                    },
+                    "display_order": 2
+                },
+                {
+                    "id": 3565,
+                    "slug": "connecting-openclaw-with-telegram-en",
+                    "title": "Connecting OpenClaw with Telegram",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "conectando-openclaw-con-telegram-es",
+                            "title": "Conectando OpenClaw con Telegram"
+                        },
+                        "us": {
+                            "slug": "connecting-openclaw-with-telegram-en",
+                            "title": "Connecting OpenClaw with Telegram"
+                        }
+                    },
+                    "display_order": 3
+                }
+            ],
+            "homework": "",
+            "position": 2,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 3525,
+                    "slug": "openclaw-connection",
+                    "title": "Connect Your Agent: Telegram, Google Drive & Calendar",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "conectar-openclaw",
+                            "title": "Conecta tu Agente: Telegram, Google Drive y Calendario"
+                        },
+                        "us": {
+                            "slug": "openclaw-connection",
+                            "title": "Connect Your Agent: Telegram, Google Drive & Calendar"
+                        }
+                    },
+                    "display_order": 4
+                }
+            ],
+            "description": {
+                "es": "Hoy aprenderás a darle capacidades reales a OpenClaw: conectarlo con Telegram, configurar Zapier vía MCP y asignarle tareas concretas como crear documentos o agendar eventos. Al terminar deberías poder pedirle a tu agente por Telegram que ejecute una acción en Google Drive o en tu calendario. Empieza con tareas simples y restricciones claras; un agente con acceso ilimitado no es más útil, es más peligroso.\n\n",
+                "us": "Today you'll give OpenClaw real capabilities: connect it to Telegram, configure Zapier via MCP, and assign it concrete tasks like creating documents or scheduling events. By the end you should be able to ask your agent via Telegram to perform an action in Google Drive or your calendar. Start with simple tasks and clear restrictions — an agent with unlimited access isn't more useful, it's more dangerous.\n\n"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "openclaw",
+                    "title": "openclaw"
+                },
+                {
+                    "slug": "telegram",
+                    "title": "telegram"
+                },
+                {
+                    "slug": "zapier",
+                    "title": "Zapier"
+                },
+                {
+                    "slug": "model-context-protocol",
+                    "title": "model-context-protocol"
+                },
+                {
+                    "slug": "technical-documentation",
+                    "title": "technical-documentation"
+                },
+                {
+                    "slug": "artificial-intelligence",
+                    "title": "artificial intelligence"
+                },
+                {
+                    "slug": "productivity",
+                    "title": "Productivity"
+                },
+                {
+                    "slug": "automation",
+                    "title": "Automation"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "**Aprender**\n- Qué es un canal (channel) y una skill en OpenClaw, y cómo se instalan.\n- Qué es MCP y cómo se usa para conectar el agente con servicios externos (Zapier como puente).\n- Cómo crear un bot en Telegram y vincularlo a OpenClaw.\n- La diferencia entre una API, un workflow y una skill del agente.\n\n**Reflexionar**\n- ¿Cómo se convierte una API en una serie de skills para el agente?\n- ¿Por qué restringir las capacidades del agente a necesidades concretas es una buena práctica,\n no una limitación?\n- ¿Qué implica dar acceso a una cuenta personal desde un agente?\n\n**Tener en cuenta**\n- OpenClaw no es un entorno aislado; conectarlo con cuentas reales expone credenciales y datos.\n- Zapier-MCP es un puente ilustrativo; las integraciones también pueden configurarse de forma nativa.\n- El alcance del día es usar elementos preexistentes (skills, MCPs disponibles), sin creación propia.\n\n**Hacer**\n- Configurar al menos un canal (Telegram) y una skill básica en OpenClaw.\n- Agregar Zapier vía MCP y configurar al menos una acción (crear documento, agendar evento).\n- Ejecutar el proyecto completo: pedir por Telegram → crear doc en Drive → crear evento →\n confirmar por Telegram.\n\n**Evitar**\n- Exponer API keys o secretos en la configuración.\n- Dar acceso total o conectar cuentas con información sensible.\n- Pensar que más acceso = agente más capaz.\n\n**Proyecto y evaluación**\nLa entrega es la cadena completa funcionando: solicitud por Telegram → acción en Drive/Calendario\n→ confirmación de vuelta por Telegram. Evaluar que el estudiante puede explicar cada integración,\nque aplicó restricciones de acceso conscientes, y que entiende qué papel juega MCP como capa de\nconexión.",
+                "us": "**Learn**\n- What a channel and a skill are in OpenClaw, and how to install them.\n- What MCP is and how it connects the agent to external services (Zapier as a bridge).\n- How to create a Telegram bot and link it to OpenClaw.\n- The difference between an API, a workflow, and an agent skill.\n\n**Reflect**\n- How does an API become a series of skills for the agent?\n- Why is restricting the agent's capabilities to concrete needs a best practice, not a limitation?\n- What are the implications of giving a personal account access to an agent?\n\n**Be aware of**\n- OpenClaw is not an isolated environment; connecting it to real accounts exposes credentials and data.\n- Zapier-MCP is an illustrative bridge; integrations can also be configured natively in OpenClaw.\n- Today's scope is using pre-existing elements (available skills and MCPs), without custom creation.\n\n**Do**\n- Configure at least one channel (Telegram) and a basic skill in OpenClaw.\n- Add Zapier via MCP and configure at least one action (create document, schedule event).\n- Complete the full project flow: request via Telegram → create doc in Drive → create event →\n confirm via Telegram.\n\n**Avoid**\n- Exposing API keys or secrets in the configuration.\n- Granting full access or connecting accounts with sensitive data.\n- Assuming more access equals a more capable agent.\n\n**Project & Evaluation**\nThe deliverable is the complete chain working: Telegram request → Drive/Calendar action →\nTelegram confirmation. Evaluate whether the student can explain each integration, applied\nconscious access restrictions, and understands MCP's role as a connection layer."
+            }
+        }
+    ],
+    "slug": "basic-personal-assistants-with-openclaw",
+    "status": "PUBLISHED",
+    "profile": "basic-personal-assistants-with-openclaw",
+    "version": 2,
+    "academy_author": 47,
+    "duration_in_days": 2,
+    "duration_in_hours": 6
+}

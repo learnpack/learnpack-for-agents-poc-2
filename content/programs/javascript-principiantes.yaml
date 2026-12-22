@@ -1,0 +1,156 @@
+# A real 4Geeks package (javascript-beginner-exercises, commit 799964d), imported so search has real volume.
+slug: javascript-principiantes
+title: "JavaScript from scratch"
+summary: "Your first programs in JavaScript: console, variables, operators and decisions."
+kind: course
+conversation_language: en
+pass_ratio: 0.8
+
+modules:
+  - slug: parte-1
+    title: Part 1
+    summary: "From «Welcome to JavaScript» to «Create a basic HTML»."
+    units:
+      - slug: bienvenida-a-javascript
+        title: "Welcome to JavaScript"
+        ref: { package: javascript-beginner-exercises, step: 00-Welcome }
+        minutes: 3
+        objectives: []
+      - slug: hola-mundo
+        title: "Hello world"
+        ref: { package: javascript-beginner-exercises, step: 01-Hello_World, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: imprimir-variables-en-la-consola
+        title: "Print variables in the console"
+        ref: { package: javascript-beginner-exercises, step: 02-Print_variables_in_the_console, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: multiplicar-dos-valores
+        title: "Multiply two values"
+        ref: { package: javascript-beginner-exercises, step: 03-Multiply_two_values, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: variables-que-ingresa-el-usuario
+        title: "Variables the user enters"
+        ref: { package: javascript-beginner-exercises, step: 04-User_inputed_variables, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: constantes
+        title: "Constants"
+        ref: { package: javascript-beginner-exercises, step: 05-Constants, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: concatenar-strings
+        title: "Concatenate strings"
+        ref: { package: javascript-beginner-exercises, step: 06-String_concatenation, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: crear-un-html-basico
+        title: "Create a basic HTML"
+        ref: { package: javascript-beginner-exercises, step: 07-Create_a_basic_HTML, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-2
+    title: Part 2
+    summary: "From «Call your first function» to «A random number from 1 to 6»."
+    units:
+      - slug: llamar-a-tu-primera-funcion
+        title: "Call your first function"
+        ref: { package: javascript-beginner-exercises, step: 08-Calling_your_first_function, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: crear-tu-primera-funcion
+        title: "Create your first function"
+        ref: { package: javascript-beginner-exercises, step: 09-Creating_your_first_function, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: crear-una-funcion-nueva
+        title: "Create a new function"
+        ref: { package: javascript-beginner-exercises, step: 10-Create_a_new_function, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: tu-primer-if
+        title: "Your first if"
+        ref: { package: javascript-beginner-exercises, step: 11-Your_first_if, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: cuanto-cuesta-la-boda
+        title: "How much does the wedding cost?"
+        ref: { package: javascript-beginner-exercises, step: 12-How_much_the_wedding_costs, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: tu-primer-switch
+        title: "Your first switch"
+        ref: { package: javascript-beginner-exercises, step: 13-Your_first_switch, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: numeros-aleatorios
+        title: "Random numbers"
+        ref: { package: javascript-beginner-exercises, step: 14-Random_numbers, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: un-numero-aleatorio-del-1-al-6
+        title: "A random number from 1 to 6"
+        ref: { package: javascript-beginner-exercises, step: 15-Rand_from_one_to_six, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-3
+    title: Part 3
+    summary: "From «Your first loop» to «Your first object»."
+    units:
+      - slug: tu-primer-bucle
+        title: "Your first loop"
+        ref: { package: javascript-beginner-exercises, step: 16-Your_first_loop, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: crear-un-bucle-for
+        title: "Create a for loop"
+        ref: { package: javascript-beginner-exercises, step: 17-Create_a_for_loop, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: el-bucle-while
+        title: "The while loop"
+        ref: { package: javascript-beginner-exercises, step: 18-While_loop, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: colores-aleatorios-con-un-bucle
+        title: "Random colors with a loop"
+        ref: { package: javascript-beginner-exercises, step: 19-Random_colors_loop, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: fizzbuzz-con-un-bucle
+        title: "FizzBuzz with a loop"
+        ref: { package: javascript-beginner-exercises, step: 20-Looping_with_FizzBuzz, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: tu-primer-array
+        title: "Your first array"
+        ref: { package: javascript-beginner-exercises, step: 21-Your_first_array, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: metodos-de-arrays
+        title: "Array methods"
+        ref: { package: javascript-beginner-exercises, step: 22-Array_methods, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: tu-primer-objeto
+        title: "Your first object"
+        ref: { package: javascript-beginner-exercises, step: 23-Your_first_object, kind: ide }
+        minutes: 8
+        objectives: []
+  - slug: parte-4
+    title: Part 4
+    summary: "From «The for...of loop» to «String methods»."
+    achievement: { slug: javascript-principiantes-completo, title: "JavaScript from scratch", icon: "🟨" }
+    units:
+      - slug: el-bucle-for-of
+        title: "The for...of loop"
+        ref: { package: javascript-beginner-exercises, step: 24-For_of_loop, kind: ide }
+        minutes: 8
+        objectives: []
+      - slug: metodos-de-strings
+        title: "String methods"
+        ref: { package: javascript-beginner-exercises, step: 25-String_methods, kind: ide }
+        minutes: 8
+        objectives: []

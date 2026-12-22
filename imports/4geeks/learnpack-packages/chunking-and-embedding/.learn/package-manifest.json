@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-03T03:59:31.774Z",
+  "publishedAt": null,
+  "slug": "chunking-and-embedding",
+  "title": {
+    "en": "Chunking and Embedding",
+    "es": "Chunking y Embedding"
+  },
+  "description": {
+    "en": "A RAG system is only as good as the data it retrieves. Raw documents must be split into meaningful chunks and converted into embeddings before storage in Qdrant. This course teaches chunking strategies, embedding models, a hands-on ingestion challenge, quality measurement with Recall@k and Faithfulness, and how to choose the right embedding strategy for different use cases. Developers already familiar with Qdrant will learn how to prepare documents correctly for optimal retrieval performance.",
+    "es": "Un sistema RAG es tan bueno como los datos que recupera. Los documentos en bruto deben dividirse en fragmentos significativos y convertirse en embeddings antes de almacenarse en Qdrant. Este curso enseña estrategias de fragmentación, modelos de embedding, un desafío práctico de ingestión, medición de calidad con Recall@k y Faithfulness, y cómo elegir la estrategia de embedding adecuada para diferentes casos de uso. Los desarrolladores que ya están familiarizados con Qdrant aprenderán a preparar documentos correctamente para un rendimiento óptimo de recuperación."
+  },
+  "preview": "https://chunking-and-embedding.learn-pack.com/preview.png",
+  "technologies": [
+    "artificial-intelligence",
+    "databases",
+    "python"
+  ],
+  "difficulty": "beginner",
+  "lessons": [
+    {
+      "id": "00.0",
+      "slug": "00.0-welcome-to-chunking-and-embedding",
+      "position": 0,
+      "type": "READ",
+      "title": {
+        "es": "Bienvenido a Chunking y Embedding",
+        "en": "Welcome to Chunking and Embedding"
+      },
+      "description": {
+        "es": "Descubre la importancia de la fragmentación y la incrustación para la recuperación de información y obtén un adelanto de lo que aprenderás en este curso.",
+        "en": "Discover the importance of chunking and embedding for modern data retrieval and preview the key strategies covered in this course."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.0",
+      "slug": "01.0-what-is-chunking",
+      "position": 1,
+      "type": "READ",
+      "title": {
+        "es": "Qué es el Chunking",
+        "en": "What Is Chunking"
+      },
+      "description": {
+        "es": "Aprende qué es el chunking y por qué es crucial para dividir documentos en fragmentos significativos en la ingesta de RAG.",
+        "en": "Learn what chunking is and why it matters for breaking documents into meaningful, self-contained pieces in the RAG pipeline."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.1",
+      "slug": "01.1-what-is-embedding",
+      "position": 2,
+      "type": "READ",
+      "title": {
+        "es": "Qué es el Embedding",
+        "en": "What Is Embedding"
+      },
+      "description": {
+        "es": "Aprende qué son los embeddings, cómo convierten texto en vectores numéricos y los parámetros clave como la dimensión de salida y el límite de tokens.",
+        "en": "Learn what embeddings are, how they convert text into numeric vectors, and key parameters like output dimension and token limits for semantic search."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "01.2",
+      "slug": "01.2-chunk-and-embed-a-document",
+      "position": 3,
+      "type": "CODE",
+      "title": {
+        "es": "Dividir y Embedir un Documento",
+        "en": "Chunk and Embed a Document"
+      },
+      "description": {
+        "es": "Implementa dos funciones clave: divide un documento en fragmentos con solapamiento y genera vectores para cada fragmento, aplicando el proceso en un pipeline de RAG.",
+        "en": "Implement two core functions: split a document into overlapping chunks and embed each chunk into a vector, applying them in a RAG pipeline."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.0",
+      "slug": "02.0-measuring-rag-quality",
+      "position": 4,
+      "type": "READ",
+      "title": {
+        "es": "Medición de la Calidad de RAG",
+        "en": "Measuring RAG Quality"
+      },
+      "description": {
+        "es": "Aprende a medir la calidad de tu pipeline RAG usando las métricas Recall@k y Faithfulness para diagnosticar problemas de recuperación y generación.",
+        "en": "Learn to measure your RAG pipeline quality using Recall@k and Faithfulness metrics to diagnose retrieval and generation failures."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "02.1",
+      "slug": "02.1-embedding-strategies-by-use-case",
+      "position": 5,
+      "type": "READ",
+      "title": {
+        "es": "Estrategias de Embedding según Caso de Uso",
+        "en": "Embedding Strategies by Use Case"
+      },
+      "description": {
+        "es": "Explora cuatro casos de uso comunes para elegir estrategias de chunking y modelos de embedding en sistemas RAG.",
+        "en": "Explore four common use cases to choose chunking strategies and embedding models for effective retrieval in RAG systems."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "03.0",
+      "slug": "03.0-chunking-and-embedding-assessment",
+      "position": 6,
+      "type": "QUIZ",
+      "title": {
+        "es": "Evaluación de Chunking y Embedding",
+        "en": "Chunking and Embedding Assessment"
+      },
+      "description": {
+        "es": "Responde un cuestionario para evaluar tu comprensión sobre chunking, embedding y estrategias en sistemas RAG.",
+        "en": "Test your knowledge of chunking, embedding, and RAG strategies by answering multiple-choice questions on key concepts."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    },
+    {
+      "id": "04.0",
+      "slug": "04.0-what-comes-next",
+      "position": 7,
+      "type": "READ",
+      "title": {
+        "es": "Qué Sigue",
+        "en": "What Comes Next"
+      },
+      "description": {
+        "es": "Descubre cómo aplicar el chunking y embedding en sistemas RAG completos y explora los siguientes pasos para construir asistentes inteligentes.",
+        "en": "Explore how chunking and embedding fit into complete RAG systems and discover what you can build next with these foundational skills."
+      },
+      "video": {
+        "es": null,
+        "en": null
+      }
+    }
+  ]
+}

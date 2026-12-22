@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "lessons": [
+    {
+      "id": "00.0",
+      "slug": "00.0-intro",
+      "position": 0,
+      "type": "READ",
+      "title": {
+        "en": "Intro",
+        "es": "Introducción"
+      },
+      "description": {
+        "en": "Explain what the course is about.",
+        "es": "Explicar de qué trata el curso."
+      }
+    },
+    {
+      "id": "01.0",
+      "slug": "01.0-quiz",
+      "position": 1,
+      "type": "QUIZ",
+      "title": {
+        "en": "Quiz",
+        "es": "Cuestionario"
+      },
+      "description": {
+        "en": "Check the basics.",
+        "es": "Comprobar lo básico."
+      }
+    },
+    {
+      "id": "02.0",
+      "slug": "02.0-code",
+      "position": 2,
+      "type": "CODE",
+      "title": {
+        "en": "Code",
+        "es": "Código"
+      },
+      "description": {
+        "en": "Write a function.",
+        "es": "Escribir una función."
+      }
+    }
+  ]
+}

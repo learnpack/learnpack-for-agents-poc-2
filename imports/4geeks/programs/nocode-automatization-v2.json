@@ -1,0 +1,442 @@
+{
+    "days": [
+        {
+            "id": 1,
+            "label": {
+                "en": "Foundations of Workflows & Automation",
+                "es": "Fundamentos de Flujos de Trabajo y Automatización"
+            },
+            "lessons": [
+                {
+                    "id": 3100,
+                    "slug": "introduction-to-no-code-and-automatization",
+                    "title": "Introduction To No Code And Automatization",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "introduction-to-no-code-and-automatization-es",
+                            "title": ""
+                        },
+                        "us": {
+                            "slug": "introduction-to-no-code-and-automatization",
+                            "title": "Introduction To No Code And Automatization"
+                        }
+                    }
+                }
+            ],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3082,
+                    "slug": "visual-workflow-mapping-for-beginners-with-exca-en",
+                    "title": "Visual Workflow Mapping for Beginners with Excalidraw",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "visualizacion-de-flujos-de-trabajo-para-princip-es",
+                            "title": "Visualización de Flujos de Trabajo para Principiantes con Excalidraw"
+                        },
+                        "us": {
+                            "slug": "visual-workflow-mapping-for-beginners-with-exca-en",
+                            "title": "Visual Workflow Mapping for Beginners with Excalidraw"
+                        }
+                    }
+                },
+                {
+                    "id": 3083,
+                    "slug": "standard-workflow-diagrams-for-beginners-en",
+                    "title": "Standard Workflow Diagrams for Beginners",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "diagramas-de-flujo-estandar-para-principiantes-es",
+                            "title": "Diagramas de flujo estándar para principiantes"
+                        },
+                        "us": {
+                            "slug": "standard-workflow-diagrams-for-beginners-en",
+                            "title": "Standard Workflow Diagrams for Beginners"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 1,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender qué son el no-code y las automatizaciones, cómo mapear lógica de negocio con herramientas de diseño visual de flujos, y qué diagramas de workflow estándar usan quienes empiezan. Al final deberías convertir un proceso ambiguo en un mapa legible y aplicarlo en el proyecto del día — no busques el diagrama perfecto a la primera. Antes de clase: si dos personas dibujan el mismo proceso y salen diagramas distintos, ¿qué ambigüedad en las reglas de negocio lo provocó — y qué pedirías aclarar antes de automatizar nada?",
+                "us": "You will learn what no-code and automations are, how to map business logic with visual workflow design tools, and how beginners use standard workflow diagrams. By the end you should turn a fuzzy process into a readable workflow map you can apply in the day's project — don't chase a perfect diagram on the first pass. Before class: if two people draw the same process and get different diagrams, what ambiguity in the business rules caused that — and what would you demand clarified before automating anything?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "productivity",
+                    "title": "Productivity"
+                },
+                {
+                    "slug": "ui-ux",
+                    "title": "UI/UX"
+                },
+                {
+                    "slug": "automation",
+                    "title": "Automation"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren introducción a no-code y automatizaciones, mapeo visual de flujos con herramientas de diseño visual, y diagramas de workflow estándar para principiantes. Aplican ese mapa en el proyecto del día. Evalúa claridad del modelo de proceso y justificación de la automatización, no clics en la herramienta ni diagramas bonitos.\n\n**Checkpoint de la clase:** cada estudiante explica un flujo de negocio con formas estándar y dice qué debe ser cierto antes de automatizarlo en el entregable.\n\n### Ritmo del debate\n\nOrden: no-code y automatizaciones → mapeo visual con herramientas de diseño → diagramas estándar para principiantes → aplicar el mapa al entregable. Imprescindible: cuándo encaja no-code frente a código; mapear antes de construir; notación inicio/acción/decisión/fin. Si hay tiempo: caminos de error y traspasos. ~45–60 min debate + práctica.\n\n### Criterios de participación\n\n- Nombra un paso, disparador o decisión concreta — no solo marcas de herramientas\n- Defiende una elección de modelado con un trade-off o modo de fallo\n- Muestra cómo el diagrama detectaría ambigüedad antes de automatizar\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Cuando un AI engineer se salta el mapa visual y salta directo a la herramienta de automatización, ¿quién paga primero si la regla de negocio estaba mal — y qué señal lo habría detectado antes?\n\n#### Aprender\n\nNo-code/automatización como ejecutar pasos de negocio sin código a medida primero; herramientas de diseño visual de flujos como lienzo de esa lógica; diagramas estándar para principiantes (disparador, acción, decisión, fin) como lenguaje compartido.\n**Preguntas reflexivas:**\n\n1. Para que un proceso sea automatizable con no-code, ¿qué debe ser cierto sobre disparadores, entradas y decisiones — y cuál de esos supuestos se rompe primero en un negocio real desordenado?\n2. Si el equipo solo tuviera papel y formas estándar (aún sin herramienta SaaS), ¿qué habría que decidir igual antes de abrir un diseñador visual de workflows?\n\n#### Reflexionar\n\nVelocidad de cablear una automatización frente a fidelidad del mapa de negocio; comodidad de la herramienta frente a un diagrama que cualquier compañero pueda cuestionar.\n**Preguntas reflexivas:**\n\n1. ¿Dónde trazas la línea entre \"mapear lo suficiente para automatizar con seguridad\" y \"sobrediagramar hasta frenar la entrega\" — y qué evidencia te diría que la cruzaste?\n2. Si una herramienta visual te deja entregar en una hora pero oculta una rama incorrecta, ¿qué coste de segundo orden paga el producto o el siguiente ingeniero?\n\nSondeos del facilitador:\n\n- Si dicen \"no-code siempre es más rápido,\" pregunta: ¿más rápido al primer run, o al resultado de negocio correcto — cómo lo medirías?\n- Si igualan el lienzo de la herramienta con el modelo de negocio, pregunta: ¿qué discutiría un stakeholder en el diagrama que la herramienta ejecutaría igual?\n\n#### Tener en cuenta\n\nPropiedad poco clara de los pasos; mapas solo de camino feliz; automatizar un proceso manual ya roto; diagramas que mezclan pantallas de UI con decisiones de negocio.\n**Preguntas reflexivas:**\n\n1. Si tu diagrama estándar no tiene ningún diamante de decisión explícito, ¿qué modo de fallo estás metiendo de contrabando en la automatización — y cómo lo detectarías en producción?\n2. ¿Qué restricción debe cumplirse para que un diagrama de workflow para principiantes siga siendo útil cuando el proceso después crece en ramas y excepciones?\n\n#### Hacer\n\nMapear el proceso antes de configurar cualquier automatización; usar formas estándar con consistencia; etiquetar disparadores y resultados; validar el mapa con un segundo lector y reflejarlo en el proyecto del día.\n**Preguntas reflexivas:**\n\n1. ¿Qué única comprobación en tu diagrama te convencería de que el camino feliz y una rama de fallo están ambos especificados — y qué te convencería de que no lo están?\n2. Antes de confiar en que \"corre\" en la herramienta de diseño visual, ¿qué contrastarías contra el diagrama que el run solo no puede demostrar?\n\n#### Evitar\n\nAutomatizar sin mapa compartido; ramas espagueti sin nombres; tratar no-code como sustituto de entender el negocio; diagrama decorativo que nunca guía la construcción.\n**Preguntas reflexivas:**\n\n1. Si el anti-patrón es \"cablear primero, entender después,\" ¿qué se rompe primero cuando cambia una regla — y qué tan difícil es revertir esa decisión?\n2. ¿Qué alternativa a saltar a la herramienta defenderías mientras el proceso siga ambiguo — y qué hace que esa alternativa valga el retraso?\n\nSondeos del facilitador:\n\n- Si dicen \"las ramas las arreglamos después,\" pregunta quién descubre el camino incorrecto y a qué coste\n- Si desprecian los diagramas estándar como \"demasiado básicos,\" pregunta qué ambigüedad habría evitado una forma de decisión faltante en su último proyecto\n\n### Cierre\n\n1. Mirando juntos tu mapa y el entregable del día: ¿qué decisión de modelado demuestra que sabes representar lógica de negocio de forma visual — y cómo demostraría un compañero que esa decisión está mal solo con el diagrama?",
+                "us": "Students cover introduction to no-code & automations, visual workflow mapping with visual workflow design tools, and standard workflow diagrams for beginners. They apply that map in the day's project. Evaluate clarity of the process model and justified automation choices over tool clicking or pretty diagrams.\n\n**Class checkpoint:** each student can explain a business flow with standard diagram shapes and say what must be true before automating it in the deliverable.\n\n### Debate pacing\n\nOrder: no-code & automations → visual mapping with design tools → standard beginner diagrams → apply map to deliverable. Must-discuss: when no-code fits vs code; mapping before building; start/action/decision/end notation. If time: error paths and handoffs. ~45–60 min debate + practice.\n\n### Participation criteria\n\n- Names a concrete process step, trigger, or decision — not only tool brand names\n- Defends a modeling choice with a trade-off or failure mode\n- Shows how the diagram would catch ambiguity before automation\n\n### Debate\n\n#### Opening — professional impact\n\n1. When an AI engineer skips a visual map and jumps straight into an automation tool, who pays first when the business rule was wrong — and what signal would have caught it earlier?\n\n#### Learn\n\nNo-code/automation as executing business steps without custom code first; visual workflow design tools as the canvas for that logic; standard beginner diagrams (trigger, action, decision, end) as a shared language.\n**Reflective questions:**\n\n1. For a process to be automatable with no-code, what must be true about triggers, inputs, and decisions — and which of those assumptions breaks first in a messy real business?\n2. If the team only had paper and standard shapes (no SaaS tool yet), what would still need to be decided before anyone opens a visual workflow designer?\n\n#### Reflect\n\nSpeed of wiring an automation vs fidelity of the business map; tool convenience vs a diagram any teammate can challenge.\n**Reflective questions:**\n\n1. Where do you draw the line between \"map enough to automate safely\" and \"over-diagram until delivery stalls\" — and what evidence would tell you you crossed it?\n2. If a visual workflow tool lets you ship in an hour but hides a wrong branch, what second-order cost hits the product or the next engineer?\n\nFacilitator probes:\n\n- If they say \"no-code is always faster,\" ask: faster to first run, or faster to a correct business outcome — how would you measure that?\n- If they equate the tool canvas with the business model, ask: what would a stakeholder disagree with on the diagram that the tool would happily execute?\n\n#### Be aware of\n\nUnclear ownership of steps; happy-path-only maps; automating a broken manual process; diagrams that mix UI screens with business decisions.\n**Reflective questions:**\n\n1. If your standard diagram has no explicit decision diamond, what failure mode are you smuggling into the automation — and how would you detect it in production?\n2. What constraint must hold for a beginner workflow diagram to stay useful when the process later grows branches and exceptions?\n\n#### Do\n\nMap the process before configuring any automation; use standard shapes consistently; label triggers and outcomes; validate the map with a second reader, then reflect it in the day's project.\n**Reflective questions:**\n\n1. What single check on your diagram would convince you the happy path and one failure branch are both specified — and what would convince you they are not?\n2. Before trusting a visual workflow design tool's \"it runs,\" what would you verify against the diagram that the run alone cannot prove?\n\n#### Avoid\n\nAutomating without a shared map; spaghetti branches with no names; treating no-code as a substitute for understanding the business; diagram-as-decoration that never drives the build.\n**Reflective questions:**\n\n1. If the anti-pattern is \"wire first, understand later,\" what breaks first when a rule changes — and how hard is that decision to reverse?\n2. What alternative to jumping into the tool would you defend when the process is still ambiguous — and what makes that alternative worth the delay?\n\nFacilitator probes:\n\n- If they say \"we'll fix branches later,\" ask who discovers the wrong path and at what cost\n- If they dismiss standard diagrams as \"too basic,\" ask which ambiguity a missing decision shape would have prevented in their last project\n\n### Closing\n\n1. Looking at your map and the day's deliverable together: what one modeling decision shows you can represent business logic visually — and how would a teammate prove that decision is wrong from the diagram alone?"
+            }
+        },
+        {
+            "id": 2,
+            "label": {
+                "en": "Core Automation",
+                "es": "Bases de la Automatización"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3084,
+                    "slug": "introduction-to-n8n-visual-automation-for-begin-en",
+                    "title": "Introduction to n8n: Visual Automation for Beginners",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "introduccion-a-n8n-automatizacion-visual-para-p-es",
+                            "title": "Introducción a n8n: Automatización Visual para Principiantes"
+                        },
+                        "us": {
+                            "slug": "introduction-to-n8n-visual-automation-for-begin-en",
+                            "title": "Introduction to n8n: Visual Automation for Beginners"
+                        }
+                    }
+                },
+                {
+                    "id": 3085,
+                    "slug": "beginners-guide-to-multi-step-n8n-automations-en",
+                    "title": "Beginner’s Guide to Multi-Step n8n Automations",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "guia-para-principiantes-sobre-automatizaciones--es",
+                            "title": "Guía para principiantes sobre automatizaciones de múltiples pasos en n8n"
+                        },
+                        "us": {
+                            "slug": "beginners-guide-to-multi-step-n8n-automations-en",
+                            "title": "Beginner’s Guide to Multi-Step n8n Automations"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 2,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a recibir una intro a n8n y una guía de principiante para automatizaciones multi-paso: disparadores, nodos y cómo viajan los datos entre pasos. Al final deberías montar un flujo multi-paso básico en el proyecto del día — no busques el flujo perfecto de producción a la primera. Antes de clase: si el paso 2 recibe el campo equivocado del paso 1, ¿qué supuesto sobre el payload se rompió — y cómo lo demostrarías sin adivinar?",
+                "us": "You will get an intro to n8n and a beginner's path through multi-step n8n automations: triggers, nodes, and how data moves between steps. By the end you should build a basic multi-step workflow in the day's project — don't aim for a production-perfect flow on the first try. Before class: if step 2 receives the wrong field from step 1, what assumption about the payload broke — and how would you prove it without guessing?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "productivity",
+                    "title": "Productivity"
+                },
+                {
+                    "slug": "automation",
+                    "title": "Automation"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren intro a n8n y una guía de principiante para automatizaciones multi-paso en n8n. Aplican un flujo multi-paso básico en el proyecto del día. Evalúa disparador → pasos → traspaso de datos correcto, no cantidad de nodos ni \"corrió una vez.\"\n\n**Checkpoint de la clase:** cada estudiante explica su camino multi-paso en n8n (disparador, nodos, datos entre pasos) y muestra dónde un payload malo rompería el entregable.\n\n### Ritmo del debate\n\nOrden: intro a n8n → automatizaciones multi-paso (disparador, nodos, datos) → aplicar en el entregable. Imprescindible: para qué sirve n8n y para qué no; contratos de datos entre nodos; cuándo un paso debe parar o continuar. Si hay tiempo: ramas de error e higiene de credenciales. ~45–60 min debate + práctica.\n\n### Puente dentro del módulo\n\n- De mapas visuales de lógica de negocio / diagramas de workflow estándar → implementar la misma lógica como automatización multi-paso básica en n8n (primero el mapa, luego los nodos).\n\n### Criterios de participación\n\n- Nombra un disparador, nodo o campo concreto — no solo \"lo conecté\"\n- Defiende un diseño multi-paso con un trade-off o modo de fallo\n- Muestra cómo verificaría los datos entre pasos con evidencia\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Cuando un AI engineer monta una automatización multi-paso en n8n sin contrato claro entre nodos, ¿quién descubre primero la salida silenciosamente incorrecta — y qué habría hecho ese fallo evidente antes?\n\n#### Aprender\n\nIntro a n8n como runtime visual de automatización (disparadores, nodos, ejecuciones); automatizaciones multi-paso como nodos ordenados donde la salida de cada paso es la entrada del siguiente.\n**Preguntas reflexivas:**\n\n1. Para que un flujo multi-paso de principiante en n8n sea fiable, ¿qué debe ser cierto sobre el disparador y los campos que espera cada nodo — y qué supuesto falla primero cuando una API upstream cambia de forma?\n2. Si quitaras la UI y solo dejaras la secuencia de pasos, ¿qué decisiones sobre la automatización tendrían que quedar explícitas antes de añadir más nodos?\n\n#### Reflexionar\n\nEntregar un flujo multi-paso rápido frente a hacer inspeccionable cada traspaso; más nodos por claridad frente a menos nodos que esconden lógica.\n**Preguntas reflexivas:**\n\n1. ¿Dónde trazas la línea entre \"pasos suficientes para reflejar el mapa de negocio\" y \"tantos nodos que el flujo es inmantenible\" — y qué señal te diría que la cruzaste?\n2. Si n8n te deja encadenar pasos en minutos pero un mapeo incorrecto sale en silencio, ¿qué coste de segundo orden paga quien deba depurar o cambiar la automatización?\n\nSondeos del facilitador:\n\n- Si dicen \"mientras corra en verde está bien,\" pregunta: ¿ejecución verde o resultado de negocio correcto — cómo los distinguirías en el log de ejecución?\n- Si quieren un nodo gigante que \"lo haga todo,\" pregunta qué se vuelve más difícil de probar o revertir cuando ese nodo falla.\n\n#### Tener en cuenta\n\nMapeos de campos frágiles; credenciales y secretos en flujos compartidos; flujos multi-paso solo de camino feliz; tratar n8n como sustituto de entender el mapa del proceso.\n**Preguntas reflexivas:**\n\n1. Si una automatización multi-paso no tiene camino de fallo explícito tras un nodo fallido, ¿qué modo de fallo estás aceptando — y cómo lo detectarías antes que los usuarios?\n2. ¿Qué restricción debe cumplirse para que un workflow de nivel intro en n8n siga siendo seguro cuando otra persona lo duplique o edite después?\n\n#### Hacer\n\nPartir del mapa de proceso previo; montar disparador → acción → acción con campos nombrados; inspeccionar datos intermedios; demostrar un camino de éxito y un punto de rotura en el proyecto del día.\n**Preguntas reflexivas:**\n\n1. ¿Qué única comprobación entre dos nodos te convencería de que el traspaso multi-paso es correcto — y qué te convencería de que no lo es?\n2. Antes de confiar en \"automatización multi-paso de principiante lista,\" ¿qué evidencia de una ejecución exigirías que una captura del lienzo no puede dar?\n\n#### Evitar\n\nCablear nodos sin mapa; renombres silenciosos de campos; apilar pasos sin validación; celebrar un run verde que nunca afirmó el resultado de negocio.\n**Preguntas reflexivas:**\n\n1. Si el anti-patrón es \"conectar primero, entender el payload después,\" ¿qué se rompe primero cuando un proveedor cambia una clave de respuesta — y qué tan difícil es revertirlo a lo largo de varios pasos?\n2. ¿Qué alternativa a añadir otro nodo defenderías cuando el fallo es en realidad un contrato de datos poco claro — y por qué vale esa pausa?\n\nSondeos del facilitador:\n\n- Si dicen \"los mapeos los arreglamos en producción,\" pregunta quién paga la rama incorrecta y cómo se enterarían\n- Si tratan la inspección de datos de ejecución como opcional, pregunta qué resultado incorrecto-pero-verde ocultaría ese hábito\n\n### Cierre\n\n1. Mirando juntos tu flujo multi-paso en n8n y el entregable del día: ¿qué decisión de diseño demuestra que sabes implementar automatizaciones básicas con datos claros entre pasos — y cómo demostraría un compañero que esa decisión está mal solo con una ejecución?",
+                "us": "Students cover intro to n8n and a beginner's guide to multi-step n8n automations. They apply a basic multi-step flow in the day's project. Evaluate correct trigger → steps → data handoff over node count or \"it ran once.\"\n\n**Class checkpoint:** each student can explain their n8n multi-step path (trigger, nodes, data between steps) and show where a bad payload would break the deliverable.\n\n### Debate pacing\n\nOrder: intro to n8n → multi-step automations (trigger, nodes, data) → apply in deliverable. Must-discuss: what n8n is for vs not for; multi-step data contracts between nodes; when a step should stop vs continue. If time: error branches and credentials hygiene. ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- From visual business-logic / standard workflow maps → implement the same logic as a basic multi-step automation in n8n (map first, then nodes).\n\n### Participation criteria\n\n- Names a concrete trigger, node, or data field — not only \"I connected it\"\n- Defends a multi-step design with a trade-off or failure mode\n- Shows how they would verify data between steps with evidence\n\n### Debate\n\n#### Opening — professional impact\n\n1. When an AI engineer builds an n8n multi-step automation without a clear contract between nodes, who discovers the silent wrong output first — and what would have made that failure obvious earlier?\n\n#### Learn\n\nIntro to n8n as a visual automation runtime (triggers, nodes, executions); multi-step automations as ordered nodes where each step's output becomes the next step's input.\n**Reflective questions:**\n\n1. For a beginner's multi-step n8n flow to be reliable, what must be true about the trigger and the fields each node expects — and which assumption fails first when an upstream API changes shape?\n2. If you stripped the UI and only kept the step sequence, what decisions about the automation would still have to be explicit before anyone adds more nodes?\n\n#### Reflect\n\nShipping a multi-step flow fast vs making each handoff inspectable; more nodes for clarity vs fewer nodes that hide logic.\n**Reflective questions:**\n\n1. Where do you draw the line between \"enough steps to mirror the business map\" and \"so many nodes the flow is unmaintainable\" — and what signal would tell you you crossed it?\n2. If n8n lets you chain steps in minutes but a wrong mapping ships quietly, what second-order cost hits the next person who must debug or change the automation?\n\nFacilitator probes:\n\n- If they say \"as long as it runs green it's fine,\" ask: green execution vs correct business outcome — how would you tell them apart from the execution log?\n- If they want one giant node to \"do everything,\" ask what becomes harder to test or reverse when that node fails.\n\n#### Be aware of\n\nFragile field mappings; credentials and secrets in shared workflows; happy-path-only multi-step flows; treating n8n as a substitute for understanding the process map.\n**Reflective questions:**\n\n1. If a multi-step automation has no explicit failure path after a failed node, what failure mode are you accepting — and how would you detect it before users do?\n2. What constraint must hold for an intro-level n8n workflow to stay safe when someone else duplicates or edits it later?\n\n#### Do\n\nStart from the prior process map; build trigger → action → action with named fields; inspect intermediate data; prove one success path and one break in the day's project.\n**Reflective questions:**\n\n1. What single check between two nodes would convince you the multi-step handoff is correct — and what would convince you it is not?\n2. Before trusting \"Beginner's multi-step automation done,\" what evidence from an execution would you require that a screenshot of the canvas cannot provide?\n\n#### Avoid\n\nWiring nodes without a map; silent field renames; stacking steps with no validation; celebrating a green run that never asserted the business outcome.\n**Reflective questions:**\n\n1. If the anti-pattern is \"connect first, understand the payload later,\" what breaks first when a vendor changes a response key — and how hard is that to reverse across multiple steps?\n2. What alternative to adding another node would you defend when the failure is really an unclear data contract — and why is that alternative worth the pause?\n\nFacilitator probes:\n\n- If they say \"we'll fix mappings in production,\" ask who pays for the wrong branch and how they'd notice\n- If they dismiss execution data inspection as optional, ask which wrong-but-green outcome that habit would hide\n\n### Closing\n\n1. Looking at your n8n multi-step flow and the day's deliverable: what one design choice shows you can implement basic automations with clear data between steps — and how would a teammate prove that choice wrong from an execution alone?"
+            }
+        },
+        {
+            "id": 3,
+            "label": {
+                "en": "External Integrations",
+                "es": "Integraciones Externas"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3088,
+                    "slug": "mastering-api-integration-with-n8n-for-beginner-en",
+                    "title": "Mastering API Integration with n8n for Beginners",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "dominando-la-integracion-de-api-con-n8n-para-pr-es",
+                            "title": "Dominando la integración de API con n8n para principiantes"
+                        },
+                        "us": {
+                            "slug": "mastering-api-integration-with-n8n-for-beginner-en",
+                            "title": "Mastering API Integration with n8n for Beginners"
+                        }
+                    }
+                },
+                {
+                    "id": 3086,
+                    "slug": "ai-integration-in-n8n-for-beginners-en",
+                    "title": "AI Integration in n8n for Beginners",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "integracion-de-ia-en-n8n-para-principiantes-es",
+                            "title": "Integración de IA en n8n para principiantes"
+                        },
+                        "us": {
+                            "slug": "ai-integration-in-n8n-for-beginners-en",
+                            "title": "AI Integration in n8n for Beginners"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 3,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender a dominar integraciones API con n8n e integraciones de IA en n8n: llamar apps de terceros y cablear LLMs en un flujo con entradas, salidas y manejo de fallos claros. Al final deberías conectar al menos una API externa y un paso de IA en el proyecto del día — no busques la malla perfecta de producción a la primera. Antes de clase: si el LLM devuelve texto fluido pero el siguiente nodo necesita campos estructurados, ¿qué contrato se rompió — y cómo lo demostrarías con los datos de ejecución?",
+                "us": "You will learn mastering API integrations with n8n and AI integrations in n8n: calling third-party apps and wiring LLMs into a workflow with clear inputs, outputs, and failure handling. By the end you should connect at least one external API and one AI step in the day's project — don't chase a perfect production mesh on the first try. Before class: if the LLM returns fluent text but the next node needs structured fields, what contract broke — and how would you prove it from the execution data?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "json",
+                    "title": "json"
+                },
+                {
+                    "slug": "apis",
+                    "title": "APIs"
+                },
+                {
+                    "slug": "llms",
+                    "title": "LLMs"
+                },
+                {
+                    "slug": "automation",
+                    "title": "Automation"
+                },
+                {
+                    "slug": "artificial-intelligence",
+                    "title": "artificial intelligence"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren dominio de integraciones API con n8n e integraciones de IA en n8n. Cablean una app de terceros y un paso LLM en el proyecto del día. Evalúa contratos explícitos (auth, payload, salida estructurada de IA) por encima de \"el nodo se puso verde.\"\n\n**Checkpoint de la clase:** cada estudiante muestra una llamada API y un paso de IA en el flujo, nombra el contrato de datos entre ambos y dice qué falla si cualquiera de los dos lados cambia.\n\n### Ritmo del debate\n\nOrden: integraciones API en n8n → integraciones IA/LLM en n8n → combinar en el entregable. Imprescindible: contratos de auth y payload con APIs de terceros; salida estructurada vs texto libre del LLM hacia nodos siguientes; límites de fallo y reintento. Si hay tiempo: rate limits, coste e higiene de secretos. ~45–60 min debate + práctica.\n\n### Puente dentro del módulo\n\n- De automatizaciones multi-paso básicas en n8n → enriquecer el mismo flujo con llamadas a APIs de terceros y nodos LLM/IA sin perder el mapa de la lógica de negocio.\n\n### Criterios de participación\n\n- Nombra un endpoint, header, campo o forma de salida de IA concretos — no solo \"añadí el nodo de IA\"\n- Defiende una elección de integración con un trade-off o modo de fallo\n- Muestra cómo verificaría resultados de API y LLM con evidencia de una ejecución\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Cuando un AI engineer mete un LLM en un flujo n8n sin contrato claro de salida para la siguiente llamada a una API de terceros, ¿quién paga primero cuando el modelo improvisa — y qué señal lo habría pillado antes?\n\n#### Aprender\n\nIntegraciones API en n8n como contratos autenticados request/response (método, headers, body, status); integraciones de IA como llamadas a modelo cuya salida debe convertirse en entrada fiable para nodos posteriores.\n**Preguntas reflexivas:**\n\n1. Para que un paso de API de terceros en n8n sea de confianza, ¿qué debe ser cierto sobre auth, campos obligatorios y status de error — y qué supuesto se rompe primero cuando el vendor cambia el schema?\n2. Si una integración de IA devuelve lenguaje natural en vez de campos estructurados, ¿qué hay que decidir igual antes de que un nodo de app aguas abajo pueda consumirlo con seguridad?\n\n#### Reflexionar\n\nRazonamiento rico del LLM en el flujo frente a traspasos estructurados estrictos; conectar muchas apps de terceros frente a mantener una superficie de integración menor y testeable.\n**Preguntas reflexivas:**\n\n1. ¿Dónde trazas la línea entre \"la IA aporta valor real en este workflow\" y \"la IA solo añade latencia, coste y ambigüedad\" — y qué evidencia te diría que la cruzaste?\n2. Si dominar integraciones API significa más sistemas conectados, ¿qué coste de segundo orden paga el equipo cuando un vendor o una respuesta del modelo se desvía en silencio?\n\nSondeos del facilitador:\n\n- Si dicen \"el LLM se inventará el JSON,\" pregunta qué falla en el siguiente nodo API cuando casi-pero-no coincide con el schema — y cómo lo detectarían.\n- Si quieren conectar todas las apps de terceros disponibles, pregunta cuál integración merece ir primero y qué cambiaría ese ranking.\n\n#### Tener en cuenta\n\nSecretos en flujos compartidos; parsers frágiles de salida de IA en texto libre; ignorar caminos API no-2xx; tratar nodos de IA como magia que sustituye entender el proceso.\n**Preguntas reflexivas:**\n\n1. Si tu integración de IA no valida antes de una API de escritura de terceros, ¿qué modo de fallo estás aceptando — y cómo detectarías una escritura mala antes que los usuarios?\n2. ¿Qué restricción debe cumplirse para que una cadena API + IA en n8n siga siendo mantenible cuando cambie el modelo o la API del vendor?\n\n#### Hacer\n\nDefinir primero el contrato API; mapear la salida del LLM a campos explícitos; probar un camino de éxito y uno de fallo; demostrar ambas integraciones en el proyecto del día con evidencia de ejecución.\n**Preguntas reflexivas:**\n\n1. ¿Qué única comprobación después del nodo de IA te convencería de que el payload es seguro para la API de terceros — y qué te convencería de que no lo es?\n2. Antes de llamar \"dominada\" una integración, ¿qué evidencia de una ejecución en n8n exigirías que un nodo de IA en verde solo no puede dar?\n\n#### Evitar\n\nContratos solo-por-prompt sin schema; tokens hardcodeados en nodos; encadenar escrituras API sobre texto LLM sin validar; celebrar una respuesta fluida del modelo que nunca coincidió con los campos de negocio.\n**Preguntas reflexivas:**\n\n1. Si el anti-patrón es \"IA primero, contrato API después,\" ¿qué se rompe primero cuando el modelo parafrasea el nombre de un campo obligatorio — y qué tan difícil es revertirlo en los pasos siguientes?\n2. ¿Qué alternativa a añadir otro nodo de IA defenderías cuando el hueco real es un campo API o una regla de auth faltante — y por qué vale esa pausa?\n\nSondeos del facilitador:\n\n- Si dicen \"parseamos lo que salga del modelo,\" pregunta quién paga una escritura incorrecta a terceros y cómo se enterarían\n- Si tratan la salida estructurada como opcional, pregunta qué fallo silencioso ocultaría ese hábito en la siguiente llamada API\n\n### Cierre\n\n1. Mirando juntos tus pasos de API e IA con el entregable del día: ¿qué decisión de integración demuestra que sabes combinar LLMs y apps de terceros con seguridad en n8n — y cómo demostraría un compañero que esa decisión está mal solo con una ejecución?",
+                "us": "Students cover mastering API integrations with n8n and AI integrations in n8n. They wire a third-party app and an LLM step into the day's project. Evaluate explicit contracts (auth, payload, structured AI output) over \"the node turned green.\"\n\n**Class checkpoint:** each student can show an API call and an AI step in the flow, name the data contract between them, and say what fails if either side changes.\n\n### Debate pacing\n\nOrder: API integrations in n8n → AI/LLM integrations in n8n → combine in deliverable. Must-discuss: auth and payload contracts for third-party APIs; structured vs free-text LLM output into next nodes; failure and retry boundaries. If time: rate limits, cost, and secret handling. ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- From basic multi-step n8n automations → enrich the same workflow with third-party API calls and LLM/AI nodes without losing the map of business logic.\n\n### Participation criteria\n\n- Names a concrete endpoint, header, field, or AI output shape — not only \"I added the AI node\"\n- Defends an integration choice with a trade-off or failure mode\n- Shows how they would verify API and LLM results with evidence from an execution\n\n### Debate\n\n#### Opening — professional impact\n\n1. When an AI engineer drops an LLM into an n8n flow without a clear output contract for the next third-party API call, who pays first when the model improvises — and what signal would have caught it earlier?\n\n#### Learn\n\nAPI integrations in n8n as authenticated request/response contracts (method, headers, body, status); AI integrations as model calls whose outputs must become reliable inputs for later nodes.\n**Reflective questions:**\n\n1. For a third-party API step in n8n to be trustworthy, what must be true about auth, required fields, and error statuses — and which assumption breaks first when the vendor changes the schema?\n2. If an AI integration returns natural language instead of structured fields, what must still be decided before any downstream app node can safely consume it?\n\n#### Reflect\n\nRich LLM reasoning in the flow vs strict structured handoffs; calling many third-party apps vs keeping a smaller, testable integration surface.\n**Reflective questions:**\n\n1. Where do you draw the line between \"AI adds real value in this workflow\" and \"AI just adds latency, cost, and ambiguity\" — and what evidence would tell you you crossed it?\n2. If mastering API integrations means more connected systems, what second-order cost hits the team when one vendor or model response drifts silently?\n\nFacilitator probes:\n\n- If they say \"the LLM will figure out the JSON,\" ask what fails for the next API node when it almost-but-not-quite matches the schema — and how they'd detect that.\n- If they want to connect every third-party app available, ask which integration earns being first and what would change that ranking.\n\n#### Be aware of\n\nSecrets in shared workflows; brittle parsers of free-text AI output; ignoring non-2xx API paths; treating AI nodes as magic that replace process understanding.\n**Reflective questions:**\n\n1. If your AI integration has no validation before a third-party write API runs, what failure mode are you accepting — and how would you detect a bad write before users do?\n2. What constraint must hold for an n8n API + AI chain to stay maintainable when either the model or the vendor API changes?\n\n#### Do\n\nDefine the API contract first; map LLM output to explicit fields; test one success and one failure path; prove both integrations in the day's project with execution evidence.\n**Reflective questions:**\n\n1. What single check after the AI node would convince you the payload is safe for the third-party API — and what would convince you it is not?\n2. Before calling an integration \"mastered,\" what evidence from an n8n execution would you require that a green AI node alone cannot provide?\n\n#### Avoid\n\nPrompt-only contracts with no schema; hardcoding tokens in nodes; chaining API writes on unvalidated LLM text; celebrating a fluent model reply that never matched the business fields.\n**Reflective questions:**\n\n1. If the anti-pattern is \"AI first, API contract later,\" what breaks first when the model paraphrases a required field name — and how hard is that to reverse across later steps?\n2. What alternative to adding another AI node would you defend when the real gap is a missing API field or auth rule — and why is that alternative worth the pause?\n\nFacilitator probes:\n\n- If they say \"we'll parse whatever the model returns,\" ask who pays for a wrong third-party write and how they'd notice\n- If they dismiss structured output as optional, ask which silent failure that habit would hide in the next API call\n\n### Closing\n\n1. Looking at your API and AI steps together with the day's deliverable: what one integration decision shows you can combine LLMs and third-party apps safely in n8n — and how would a teammate prove that decision wrong from an execution alone?"
+            }
+        },
+        {
+            "id": 4,
+            "label": {
+                "en": "Production Systems ",
+                "es": "Sistemas de Producción"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3087,
+                    "slug": "webhook-automation-with-n8n-for-beginners-en",
+                    "title": "Webhook Automation with n8n for Beginners",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "automatizacion-de-webhooks-con-n8n-para-princip-es",
+                            "title": "Automatización de Webhooks con n8n para Principiantes"
+                        },
+                        "us": {
+                            "slug": "webhook-automation-with-n8n-for-beginners-en",
+                            "title": "Webhook Automation with n8n for Beginners"
+                        }
+                    }
+                },
+                {
+                    "id": 3089,
+                    "slug": "user-experience-design-for-automation-workflows-en",
+                    "title": "User Experience Design for Automation Workflows",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "diseno-de-experiencia-de-usuario-para-flujos-de-es",
+                            "title": "Diseño de Experiencia de Usuario para Flujos de Trabajo de Automatización"
+                        },
+                        "us": {
+                            "slug": "user-experience-design-for-automation-workflows-en",
+                            "title": "User Experience Design for Automation Workflows"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 4,
+            "profiles": [],
+            "assignments": [],
+            "description": {
+                "es": "Vas a aprender automatización con webhooks en n8n para principiantes y diseño de experiencia de usuario para workflows de automatización: disparadores fiables, caminos de fallo claros y flujos que la gente pueda confiar y operar. Al final deberías desplegar un flujo automatizado mantenible con gestión de errores explícita en el proyecto del día — no busques el setup perfecto de producción a la primera. Antes de clase: si un webhook dispara dos veces y tu flujo corre dos veces, ¿qué supuesto sobre \"una sola vez\" se rompió — y cómo lo notaría el operador antes que los usuarios?",
+                "us": "You will learn webhook automation with n8n for beginners and user experience design for automation workflows: reliable triggers, clear failure paths, and flows people can trust and operate. By the end you should deploy a maintainable automated workflow with explicit error handling in the day's project — don't chase a perfect production setup on the first try. Before class: if a webhook fires twice and your flow runs twice, what assumption about \"once\" broke — and how would the operator notice before users do?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "apis",
+                    "title": "APIs"
+                },
+                {
+                    "slug": "automation",
+                    "title": "Automation"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren automatización con webhooks en n8n para principiantes y diseño de experiencia de usuario para workflows de automatización. Despliegan un flujo mantenible con gestión de errores en el proyecto del día. Evalúa caminos de fallo operables y UX clara para quien opera, no solo \"funciona en el camino feliz.\"\n\n**Checkpoint de la clase:** cada estudiante muestra un flujo disparado por webhook, un camino de error explícito y una elección de UX que hace la automatización más segura de ejecutar y depurar en el entregable.\n\n### Ritmo del debate\n\nOrden: automatización con webhooks para principiantes → UX para workflows de automatización → desplegar con gestión de errores en el entregable. Imprescindible: webhook como contrato (payload, reintentos, idempotencia); ramas de error y visibilidad del operador; UX de estado, mensajes y recuperación. Si hay tiempo: versionado y quién es dueño de un flujo en vivo que falla. ~45–60 min debate + práctica.\n\n### Puente dentro del módulo\n\n- De integraciones API e IA dentro de n8n → desplegar esos flujos como automatizaciones mantenibles disparadas por webhook, con gestión de errores explícita y UX amigable para quien opera.\n\n### Criterios de participación\n\n- Nombra un campo de webhook, rama de error o señal orientada al operador — no solo \"lo activé\"\n- Defiende una elección de despliegue/UX con un trade-off o modo de fallo\n- Muestra cómo detectarían un run malo con evidencia, no con intuición\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Cuando un AI engineer pone en vivo una automatización por webhook sin camino de error claro ni UX para quien opera, ¿quién descubre primero el fallo silencioso — y qué habría hecho ese fallo evidente antes?\n\n#### Aprender\n\nAutomatización por webhook como un sistema externo empujando eventos a n8n (URL, método, payload, reintentos); UX de automatización como diseñar lo que ven las personas cuando el flujo tiene éxito, falla o necesita recuperación.\n**Preguntas reflexivas:**\n\n1. Para que una automatización por webhook de principiante sea de confianza, ¿qué debe ser cierto sobre el contrato del payload y qué pasa con entregas duplicadas — y qué supuesto se rompe primero en la vida real?\n2. Si quitas el lienzo y solo dejas la experiencia del operador, ¿qué decisiones sobre estado, errores y recuperación tendrían que quedar explícitas antes de salir a vivo?\n\n#### Reflexionar\n\nSalir a vivo rápido frente a invertir en gestión de errores y UX del operador; automatización rica frente a un flujo que un compañero pueda asumir a las 2 a.m.\n**Preguntas reflexivas:**\n\n1. ¿Dónde trazas la línea entre \"suficiente gestión de errores para desplegar\" y \"tanta ceremonia que el equipo nunca entrega\" — y qué evidencia te diría que la cruzaste?\n2. Si activar un webhook es fácil, ¿qué coste de segundo orden paga el producto cuando los fallos son silenciosos o los mensajes son crípticos para el siguiente operador?\n\nSondeos del facilitador:\n\n- Si dicen \"la gestión de errores la añadimos después,\" pregunta quién paga el primer webhook duplicado o fallido y cómo se enterarían\n- Si tratan la UX como \"solo para apps con pantallas,\" pregunta qué vive la persona cuando esta automatización falla sin estado ni pista de recuperación\n\n#### Tener en cuenta\n\nHandlers de webhook no idempotentes; flujos activados sin rama de fallo; secretos en URLs de webhook; errores opacos que solo entiende el autor.\n**Preguntas reflexivas:**\n\n1. Si tu automatización por webhook no tiene camino explícito para payloads malos o fallos de API aguas abajo, ¿qué modo de fallo estás aceptando — y cómo lo detectarías antes que los usuarios?\n2. ¿Qué restricción debe cumplirse para que la UX de una automatización siga siendo útil cuando otro compañero deba depurar un run en vivo?\n\n#### Hacer\n\nDefinir el contrato del webhook; añadir ramas de error/reintento o notificación; diseñar estado o mensajes orientados al operador; demostrar un camino de éxito y uno de fallo en el proyecto del día antes de llamarlo desplegado.\n**Preguntas reflexivas:**\n\n1. ¿Qué única comprobación tras una ejecución por webhook te convencería de que el flujo manejó el fallo de forma mantenible — y qué te convencería de que no?\n2. Antes de llamar a un workflow \"desplegado y mantenible,\" ¿qué evidencia exigirías que un run verde de camino feliz solo no puede dar?\n\n#### Evitar\n\nWebhooks de activar-y-olvidar; diseños solo de camino feliz; culpar al emisor por duplicados que no manejaste; UX que oculta errores o suelta stack traces crudos a operadores no técnicos.\n**Preguntas reflexivas:**\n\n1. Si el anti-patrón es \"sacar a vivo y arreglar cuando alguien se queje,\" ¿qué se rompe primero bajo tormentas de reintentos — y qué tan difícil es revertir esa decisión una vez el webhook es público?\n2. ¿Qué alternativa a añadir más nodos defenderías cuando el hueco real es UX de operador poco clara o un contrato de error indefinido — y por qué vale esa pausa?\n\nSondeos del facilitador:\n\n- Si dicen \"el proveedor del webhook solo envía una vez,\" pregunta qué evidencia lo prueba y qué hace tu flujo si están equivocados\n- Si tratan la UX de errores como pulido, pregunta qué fallo silencioso ocultaría ese hábito en producción\n\n### Cierre\n\n1. Mirando juntos tu flujo por webhook, la gestión de errores y la UX de automatización con el entregable del día: ¿qué decisión de despliegue demuestra que sabes entregar automatizaciones mantenibles — y cómo demostraría un compañero que esa decisión está mal solo con una ejecución fallida?",
+                "us": "Students cover webhook automation with n8n for beginners and user experience design for automation workflows. They deploy a maintainable flow with error handling in the day's project. Evaluate operable failure paths and clear operator UX over \"it works on the happy path.\"\n\n**Class checkpoint:** each student can show a webhook-triggered flow, an explicit error path, and one UX choice that makes the automation safer to run and debug in the deliverable.\n\n### Debate pacing\n\nOrder: webhook automation for beginners → UX design for automation workflows → deploy with error handling in deliverable. Must-discuss: webhook as contract (payload, retries, idempotency); error branches and operator visibility; UX of status, messages, and recovery. If time: versioning and who owns a failing live flow. ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- From API and AI integrations inside n8n → deploy those flows as maintainable, webhook-triggered automations with explicit error handling and operator-friendly UX.\n\n### Participation criteria\n\n- Names a concrete webhook field, error branch, or operator-facing signal — not only \"I activated it\"\n- Defends a deploy/UX choice with a trade-off or failure mode\n- Shows how they would detect a bad run with evidence, not intuition\n\n### Debate\n\n#### Opening — professional impact\n\n1. When an AI engineer ships a live webhook automation without a clear error path or operator UX, who discovers the silent failure first — and what would have made that failure obvious earlier?\n\n#### Learn\n\nWebhook automation as an external system pushing events into n8n (URL, method, payload, retries); UX for automation as designing what humans see when the flow succeeds, fails, or needs recovery.\n**Reflective questions:**\n\n1. For a beginner webhook automation to be trustworthy, what must be true about the payload contract and what happens on duplicate delivery — and which assumption breaks first in the wild?\n2. If you strip the canvas and only keep the operator experience, what decisions about status, errors, and recovery would still have to be explicit before going live?\n\n#### Reflect\n\nGoing live fast vs invest in error handling and operator UX; rich automation vs a flow a teammate can take over at 2 a.m.\n**Reflective questions:**\n\n1. Where do you draw the line between \"enough error handling to deploy\" and \"so much ceremony the team never ships\" — and what evidence would tell you you crossed it?\n2. If webhook automation is easy to activate, what second-order cost hits the product when failures are silent or messages are cryptic for the next operator?\n\nFacilitator probes:\n\n- If they say \"we'll add error handling later,\" ask who pays for the first duplicate or failed webhook and how they'd notice\n- If they treat UX as \"only for apps with screens,\" ask what the human experiences when this automation fails with no status and no recovery hint\n\n#### Be aware of\n\nNon-idempotent webhook handlers; activated flows with no failure branch; secrets in webhook URLs; opaque errors that only the author understands.\n**Reflective questions:**\n\n1. If your webhook automation has no explicit path for bad payloads or downstream API failures, what failure mode are you accepting — and how would you detect it before users do?\n2. What constraint must hold for an automation's UX to stay useful when a different teammate must debug a live run?\n\n#### Do\n\nDefine the webhook contract; add error/retry or notify branches; design operator-facing status or messages; prove one success and one failure path in the day's project before calling it deployed.\n**Reflective questions:**\n\n1. What single check after a webhook execution would convince you the flow handled failure maintainably — and what would convince you it did not?\n2. Before calling a workflow \"deployed and maintainable,\" what evidence would you require that a green happy-path run alone cannot provide?\n\n#### Avoid\n\nActivate-and-forget webhooks; happy-path-only designs; blaming the sender for duplicates you didn't handle; UX that hides errors or dumps raw stack traces on non-technical operators.\n**Reflective questions:**\n\n1. If the anti-pattern is \"ship live, fix errors when someone complains,\" what breaks first under retry storms — and how hard is that decision to reverse once the webhook is public?\n2. What alternative to adding more nodes would you defend when the real gap is unclear operator UX or an undefined error contract — and why is that pause worth it?\n\nFacilitator probes:\n\n- If they say \"the webhook provider will only send once,\" ask what evidence proves that and what your flow does if wrong\n- If they dismiss error UX as polish, ask which silent failure that habit would hide in production\n\n### Closing\n\n1. Looking at your webhook flow, error handling, and automation UX with the day's deliverable: what one deploy decision shows you can ship maintainable automations — and how would a teammate prove that decision wrong from a failed execution alone?"
+            }
+        },
+        {
+            "id": 5,
+            "label": {
+                "en": "Professional Mastery ",
+                "es": "Excelencia Profesional"
+            },
+            "lessons": [],
+            "quizzes": [],
+            "replits": [
+                {
+                    "id": 3090,
+                    "slug": "capstone-automation-system-design-en",
+                    "title": "Capstone Automation System Design",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "diseno-de-sistema-de-automatizacion-capstone-es",
+                            "title": "Diseño de Sistema de Automatización Capstone"
+                        },
+                        "us": {
+                            "slug": "capstone-automation-system-design-en",
+                            "title": "Capstone Automation System Design"
+                        }
+                    }
+                },
+                {
+                    "id": 3091,
+                    "slug": "professional-workflow-engineering-from-function-en",
+                    "title": "Professional Workflow Engineering: From Functional to Production-Ready",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "ingenieria-de-flujos-de-trabajo-profesional-de--es",
+                            "title": "Ingeniería de Flujos de Trabajo Profesional: De Funcional a Listo para Producción"
+                        },
+                        "us": {
+                            "slug": "professional-workflow-engineering-from-function-en",
+                            "title": "Professional Workflow Engineering: From Functional to Production-Ready"
+                        }
+                    }
+                }
+            ],
+            "homework": "",
+            "position": 5,
+            "profiles": [],
+            "assignments": [
+                {
+                    "id": 3846,
+                    "slug": "n8n-snackcheck-nutrition",
+                    "title": "Is This Snack Healthy? — A Nutrition-Check Automation",
+                    "mandatory": true,
+                    "translations": {
+                        "es": {
+                            "slug": "n8n-snackcheck-nutrition-es",
+                            "title": "¿Es Saludable Este Snack? — Una Automatización que Verifica Nutrición"
+                        },
+                        "us": {
+                            "slug": "n8n-snackcheck-nutrition",
+                            "title": "Is This Snack Healthy? — A Nutrition-Check Automation"
+                        }
+                    }
+                }
+            ],
+            "description": {
+                "es": "Vas a hacer diseño de sistema de automatización tipo capstone e ingeniería profesional de workflows: pasar de una automatización funcional a algo más cerca de production-ready — estructura mantenible, gestión de errores y diseño operable. Al final deberías entregar un sistema de flujos con mentalidad de producción en el proyecto del día — no busques la perfección a la primera; busca trade-offs defendibles. Antes de clase: si tu flujo \"funciona en la demo\" pero fallaría con reintentos, payloads malos o un compañero al mando, ¿qué hueco sale más caro — y cómo lo demostrarías antes del go-live?",
+                "us": "You will do capstone automation system design and professional workflow engineering: take a functional automation and harden it toward production-ready — maintainable structure, error handling, and operable design. By the end you should ship a production-minded workflow system in the day's project — don't chase perfection on the first pass; aim for defensible trade-offs. Before class: if your flow \"works in demo\" but would fail under retries, bad payloads, or a teammate takeover, which gap is most expensive — and how would you prove it before go-live?"
+            },
+            "key-concepts": [],
+            "technologies": [
+                {
+                    "slug": "n8n",
+                    "title": "n8n"
+                },
+                {
+                    "slug": "webhooks",
+                    "title": "webhooks"
+                },
+                {
+                    "slug": "open-food-facts",
+                    "title": "open-food-facts"
+                },
+                {
+                    "slug": "groq",
+                    "title": "groq"
+                },
+                {
+                    "slug": "llm",
+                    "title": "llm"
+                },
+                {
+                    "slug": "automation",
+                    "title": "Automation"
+                },
+                {
+                    "slug": "technical-documentation",
+                    "title": "technical-documentation"
+                },
+                {
+                    "slug": "apis",
+                    "title": "APIs"
+                },
+                {
+                    "slug": "artificial-intelligence",
+                    "title": "artificial intelligence"
+                }
+            ],
+            "asset_requests": [],
+            "duration_in_days": 1,
+            "teacher_instructions": {
+                "es": "Los estudiantes cubren diseño de sistema de automatización tipo capstone e ingeniería profesional de workflows de funcional a production-ready. Endurecen flujos automatizados mantenibles con gestión de errores en el proyecto del día. Evalúa diseño de sistema, operabilidad y trade-offs de producción defendibles, no una demo flashy de camino feliz.\n\n**Checkpoint de la clase:** cada estudiante defiende su diseño capstone: qué es suficientemente production-ready, qué errores están cubiertos y qué evidencia muestra que el entregable es mantenible más allá de \"corrió una vez.\"\n\n### Ritmo del debate\n\nOrden: diseño de sistema capstone → checklist funcional vs production-ready → endurecer el entregable. Imprescindible: límites del sistema y ownership; gestión de errores y observabilidad para producción; qué significa \"hecho\" más allá de funcional. Si hay tiempo: coste, secretos y traspaso a otro operador. ~45–60 min debate + práctica.\n\n### Puente dentro del módulo\n\n- De automatización por webhook y UX de flujos → reunir esas prácticas en un diseño de sistema de automatización capstone y subir un workflow funcional hacia ingeniería production-ready.\n\n### Criterios de participación\n\n- Nombra un límite de sistema, camino de error o criterio de producción concreto — no solo \"funciona\"\n- Defiende una elección funcional→producción con un trade-off o modo de fallo\n- Muestra evidencia en la que confiaría antes de llamar production-ready a la automatización\n\n### Debate\n\n#### Apertura — impacto profesional\n\n1. Cuando un AI engineer presenta una automatización funcional como production-ready sin diseño de sistema ni estrategia de errores, ¿quién paga primero cuando llega tráfico real — y qué habría hecho ese hueco evidente en una revisión?\n\n#### Aprender\n\nDiseño de sistema de automatización capstone como componer disparadores, integraciones y ownership en un sistema coherente; ingeniería profesional de workflows como la brecha entre \"corre en clase\" y comportamiento de producción mantenible (errores, observabilidad, cambio).\n**Preguntas reflexivas:**\n\n1. Para que un sistema de automatización capstone sea de confianza, ¿qué debe ser cierto sobre límites, ownership del fallo y contratos de datos — y qué supuesto se rompe primero bajo reintentos reales o input malo?\n2. Si quitas marcas de herramientas y solo dejas las decisiones de ingeniería, ¿qué sigue separando un flujo funcional de uno production-ready?\n\n#### Reflexionar\n\nEntregar la demo frente a invertir en endurecimiento de producción; cubrir cada edge case frente a entregar un núcleo mantenible con límites conocidos claros.\n**Preguntas reflexivas:**\n\n1. ¿Dónde trazas la línea entre \"funcional basta en esta etapa\" y \"vender esto como production-ready es imprudente\" — y qué evidencia te diría que la cruzaste?\n2. Si la ingeniería profesional de workflows añade proceso y chequeos, ¿qué coste de segundo orden paga el equipo cuando los saltas para parecer más rápido en la demo capstone?\n\nSondeos del facilitador:\n\n- Si dicen \"es production-ready porque funciona,\" pregunta: ¿funciona para quién, bajo qué fallo, y cómo lo verificaría un externo?\n- Si quieren endurecerlo todo, pregunta qué único hueco de producción tiene más leverage hoy y qué diferirían a conciencia — con quién asume el riesgo.\n\n#### Tener en cuenta\n\nCaminos solo-de-demo; sin runbook para fallos; ownership de sistema poco claro; tratar \"activado\" como \"production-ready\"; integraciones silenciosas dentro del diseño capstone.\n**Preguntas reflexivas:**\n\n1. Si tu diseño capstone no tiene historia explícita de error y recuperación, ¿qué modo de fallo aceptas en el go-live — y cómo lo detectarías antes que los usuarios?\n2. ¿Qué restricción debe cumplirse para que un workflow funcional pase a production-ready sin volverse inmantenible?\n\n#### Hacer\n\nDibujar el sistema (disparadores, apps, IA, humanos); definir criterios de error y éxito; añadir manejo de fallos visible para el operador; demostrar el paso funcional→endurecido en el proyecto del día con evidencia.\n**Preguntas reflexivas:**\n\n1. ¿Qué único artefacto o chequeo te convencería de que el diseño del sistema de automatización tiene mentalidad de producción — y qué te convencería de que sigue siendo solo funcional?\n2. Antes de etiquetar el entregable como production-ready, ¿qué evidencia de un run fallido exigirías que una demo exitosa no puede dar?\n\n#### Evitar\n\nCapstone como tour de herramientas; demo funcional vendida como producción; gestión de errores como ocurrencia tardía; ownership sin documentar; optimizar capturas frente a operabilidad.\n**Preguntas reflexivas:**\n\n1. Si el anti-patrón es \"funcional hoy, claims de producción mañana,\" ¿qué se rompe primero cuando el tráfico o un compañero pega el flujo — y qué tan difícil es revertir ese claim cuando los stakeholders ya lo creyeron?\n2. ¿Qué alternativa a añadir más nodos defenderías cuando el hueco real es diseño de sistema, ownership o UX de error — y por qué vale esa pausa en un capstone?\n\nSondeos del facilitador:\n\n- Si igualan \"muchas integraciones\" con \"production-ready,\" pregunta qué fallo pueden detectar y quién está de guardia\n- Si desprecian documentación/runbooks como no-ingeniería, pregunta cómo recuperaría un desconocido el flujo a las 2 a.m.\n\n### Cierre\n\n1. Mirando juntos tu sistema de automatización capstone y el entregable del día: ¿qué decisión de ingeniería demuestra que pasaste de funcional a mentalidad de producción — y cómo demostraría un compañero que esa decisión aún no es production-ready solo con evidencia?",
+                "us": "Students cover capstone automation system design and professional workflow engineering from functional to production-ready. They harden maintainable automated flows with error handling in the day's project. Evaluate system design, operability, and defensible production trade-offs over a flashy happy-path demo.\n\n**Class checkpoint:** each student can defend their capstone design: what is production-ready enough, which errors are handled, and what evidence shows the deliverable is maintainable beyond \"it ran once.\"\n\n### Debate pacing\n\nOrder: capstone automation system design → functional vs production-ready checklist → harden deliverable. Must-discuss: system boundaries and ownership; error handling and observability for production; what \"done\" means beyond functional. If time: cost, secrets, and handoff to another operator. ~45–60 min debate + practice.\n\n### Bridge within the module\n\n- From webhook automation and UX for flows → assemble those practices into a capstone automation system design and lift a functional workflow toward production-ready engineering.\n\n### Participation criteria\n\n- Names a concrete system boundary, error path, or production criterion — not only \"it works\"\n- Defends a functional→production choice with a trade-off or failure mode\n- Shows evidence they would trust before calling the automation production-ready\n\n### Debate\n\n#### Opening — professional impact\n\n1. When an AI engineer presents a functional automation as production-ready without system design or error strategy, who pays first when it meets real traffic — and what would have made that gap obvious in review?\n\n#### Learn\n\nCapstone automation system design as composing triggers, integrations, and ownership into one coherent system; professional workflow engineering as the gap between \"runs in class\" and maintainable production behavior (errors, observability, change).\n**Reflective questions:**\n\n1. For a capstone automation system to be trustworthy, what must be true about boundaries, failure ownership, and data contracts — and which assumption breaks first under real retries or bad input?\n2. If you strip tool branding and only keep the engineering decisions, what still separates a functional flow from a production-ready one?\n\n#### Reflect\n\nShip the demo vs invest in production hardening; cover every edge case vs ship a maintainable core with clear known limits.\n**Reflective questions:**\n\n1. Where do you draw the line between \"functional is enough for this stage\" and \"shipping this as production-ready is reckless\" — and what evidence would tell you you crossed it?\n2. If professional workflow engineering adds process and checks, what second-order cost hits the team when you skip them to look faster in the capstone demo?\n\nFacilitator probes:\n\n- If they say \"it's production-ready because it works,\" ask: works for whom, under which failure, and how would an outsider verify that?\n- If they want to harden everything, ask which single production gap is highest leverage today and what they'd consciously defer — with who owns the risk.\n\n#### Be aware of\n\nDemo-only paths; no runbook for failures; unclear system ownership; treating \"activated\" as \"production-ready\"; silent integrations inside the capstone design.\n**Reflective questions:**\n\n1. If your capstone design has no explicit error and recovery story, what failure mode are you accepting at go-live — and how would you detect it before users do?\n2. What constraint must hold for a functional workflow to become production-ready without becoming unmaintainable?\n\n#### Do\n\nDraw the system (triggers, apps, AI, humans); define error and success criteria; add operator-visible failure handling; prove functional→hardened path in the day's project with evidence.\n**Reflective questions:**\n\n1. What single artifact or check would convince you the automation system design is production-minded — and what would convince you it is still only functional?\n2. Before labeling the deliverable production-ready, what evidence from a failed run would you require that a successful demo cannot provide?\n\n#### Avoid\n\nCapstone as tool tour; functional demo sold as production; error handling as afterthought; undocumented ownership; optimizing for screenshots over operability.\n**Reflective questions:**\n\n1. If the anti-pattern is \"functional today, production claims tomorrow,\" what breaks first when traffic or a teammate hits the flow — and how hard is that claim to reverse once stakeholders believe it?\n2. What alternative to adding more nodes would you defend when the real gap is system design, ownership, or error UX — and why is that pause worth it in a capstone?\n\nFacilitator probes:\n\n- If they equate \"many integrations\" with \"production-ready,\" ask which failure they can detect and who is on call\n- If they dismiss documentation/runbooks as non-engineering, ask how a stranger would recover the flow at 2 a.m.\n\n### Closing\n\n1. Looking at your capstone automation system and the day's deliverable: what one engineering decision shows you moved from functional to production-minded — and how would a teammate prove that decision still isn't production-ready from evidence alone?"
+            }
+        }
+    ],
+    "slug": "nocode-automatization",
+    "status": "PUBLISHED",
+    "profile": "nocode-automatization",
+    "version": 2,
+    "academy_author": 47,
+    "duration_in_days": 5,
+    "grading_strategy": {
+        "completion": {
+            "type": "PARTIAL_COMPLETION",
+            "requirements": {
+                "PROJECT": {
+                    "min_percent": 100
+                },
+                "EXERCISE": {
+                    "min_percent": 100
+                }
+            }
+        }
+    },
+    "duration_in_hours": 30
+}

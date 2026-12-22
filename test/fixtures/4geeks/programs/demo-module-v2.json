@@ -1,0 +1,66 @@
+{
+  "slug": "demo-module",
+  "days": [
+    {
+      "id": 1,
+      "position": 1,
+      "label": {
+        "en": "Basics",
+        "es": "Lo básico"
+      },
+      "description": {
+        "us": "The basics.",
+        "es": "Lo básico.\n\nMás detalles."
+      },
+      "teacher_instructions": {
+        "us": "Ask them why.",
+        "es": "Pregúntales por qué."
+      },
+      "lessons": [
+        {
+          "id": 10,
+          "slug": "py-lesson",
+          "title": "A Python lesson",
+          "mandatory": true,
+          "translations": {
+            "es": {
+              "slug": "py-leccion",
+              "title": "Una lección"
+            },
+            "us": {
+              "slug": "py-lesson",
+              "title": "A Python lesson"
+            }
+          }
+        }
+      ],
+      "replits": [
+        {
+          "id": 11,
+          "slug": "mini-creator-course-en",
+          "title": "Mini Creator Course",
+          "mandatory": true,
+          "translations": {
+            "es": {
+              "slug": "curso-mini-es",
+              "title": "Curso mini"
+            }
+          }
+        },
+        {
+          "id": 12,
+          "slug": "py-exercises",
+          "title": "Python exercises",
+          "mandatory": false
+        },
+        {
+          "id": 13,
+          "slug": "not-in-the-sample-en",
+          "title": "Something we don't have",
+          "mandatory": true
+        }
+      ],
+      "assignments": []
+    }
+  ]
+}

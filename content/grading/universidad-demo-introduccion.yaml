@@ -1,0 +1,30 @@
+# Universidad Demo's copy of the original's grading (introduction-to-programming-mastering-the-art-of-k.yaml),
+# for the steps it copied. How the simulated grader corrects this package's open questions (a stand-in for Rigobot, which grades
+# them in 4Geeks). Keyed by step, then question number. Server-only, like the answer key: none of this
+# leaves the server except the feedback it produces.
+#
+# Each question:
+#   ideas     what a passing answer shows. An idea is met when the answer contains any of its terms
+#             (lowercase, accents ignored; a term matches the start of a word, "x$" a whole word, and a
+#             term with spaces matches as written), or `repeat` terms at least `n` times. The terms are in
+#             English and Spanish: a learner may answer in either.
+#             label  what the learner did well, for "Good: …"
+#             hint   where to look when it's missing; it guides, it never gives the answer
+#             optional  not needed to pass; when missing, it becomes "To round it off: <hint>"
+#   min_words the shortest real answer (8 when absent)
+#   pass      the feedback when there are no ideas to check
+#   sample    a passing answer, in the learner's voice: seeds the demo and the tests
+
+01.0-what-is-programming:
+  - n: 1
+    ideas:
+      - label: you explained that programming is giving instructions to a machine
+        any: [instruc, orden, indicac, comand, "paso a paso", "decirle", "le dices", instruct, command, order, "step by step", "tell a", "tell the", telling]
+        hint: What do you give the computer when you program?
+      - label: why precision matters
+        any: [precis, exact, ambig, literal, "al pie de la letra", adivin, "solo hace", "lo que le dices", malentend, confund, vag, guess, misunderst, specific, unclear, confus, "only does", "what you tell", "what you say"]
+        hint: Think about what happens if the instruction is vague. Can the machine guess what you meant?
+    sample: >-
+      Programming is giving a computer instructions, step by step. Precision matters because the machine
+      does exactly what you tell it: it doesn't guess what you meant, and a vague instruction ends in an
+      error.

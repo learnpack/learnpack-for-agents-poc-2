@@ -1,0 +1,20 @@
+{
+    "slug": "what-are-python-dictionaries",
+    "title": "Introduction to dictionaries in Python",
+    "asset_type": "lesson",
+    "lang": "us",
+    "url": "https://github.com/breatheco-de/content/blob/master/src/content/lesson/what-are-dictionaries-in-python.md",
+    "readme_url": "https://github.com/breatheco-de/content/blob/master/src/content/lesson/what-are-dictionaries-in-python.md",
+    "learnpack_deploy_url": "",
+    "template_url": "",
+    "solution_url": "",
+    "config": null,
+    "all_translations": {
+        "es": "que-son-los-diccionarios-en-python",
+        "us": "what-are-python-dictionaries"
+    },
+    "intro_video_url": "",
+    "delivery_instructions": "",
+    "delivery_formats": "url",
+    "delivery_regex_url": ""
+}

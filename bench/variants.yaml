@@ -1,0 +1,76 @@
+# What changes between arms. Everything else (scenario, seed, student, judge) stays fixed.
+v4:
+  label: Convenciones v4 (actuales)
+  conventions: bench/variants/conventions-v4.md
+  discovery_path: true
+  host: cards
+  tutor: { model: claude-opus-5-5, effort: medium }
+v3:
+  label: Convenciones v3 (regla procedimental del porqué)
+  conventions: bench/variants/conventions-v3.md
+  discovery_path: true
+  host: cards
+  tutor: { model: claude-opus-5-5, effort: medium }
+v4-text:
+  label: Convenciones v4, host sin tarjetas
+  conventions: bench/variants/conventions-v4.md
+  discovery_path: true
+  host: text
+  tutor: { model: claude-opus-5-5, effort: medium }
+v4-no-discovery:
+  label: Convenciones v4 sin discovery_path
+  conventions: bench/variants/conventions-v4.md
+  discovery_path: false
+  host: cards
+  tutor: { model: claude-opus-5-5, effort: medium }
+v5:
+  label: Convenciones v5 (tarjetas declaradas, sin fugas)
+  conventions: bench/variants/conventions-v5.md
+  discovery_path: true
+  host: cards
+  tutor: { model: claude-opus-5-5, effort: medium }
+v5-porque:
+  label: Convenciones v5 con la regla procedimental del porqué (v3)
+  conventions: bench/variants/conventions-v5-porque.md
+  discovery_path: true
+  host: cards
+  tutor: { model: claude-opus-5-5, effort: medium }
+v5-text:
+  label: Convenciones v5, host sin tarjetas
+  conventions: bench/variants/conventions-v5.md
+  discovery_path: true
+  host: text
+  tutor: { model: claude-opus-5-5, effort: medium }
+# The live conventions (src/mcp/conventions/tutor.md). Without a tenant, the scenario's own learner decides it
+# (4Geeks in every scenario so far); with one, the scenario's stand-in at that tenant (see its `tenants`).
+live:
+  label: Convenciones vivas, Claude, 4Geeks
+  conventions: src/mcp/conventions/tutor.md
+  discovery_path: true
+  host: cards
+  tutor: { model: claude-opus-5-5, effort: medium }
+live-unidemo:
+  label: Convenciones vivas, Claude, Universidad Demo
+  tenant: universidad-demo
+  conventions: src/mcp/conventions/tutor.md
+  discovery_path: true
+  host: cards
+  tutor: { model: claude-opus-5-5, effort: medium }
+# Rigobot, the tenant's embedded tutor, in the bench's process (bench/lib/tutor-rigobot.ts): its model through
+# OpenRouter (OPENROUTER_API_KEY from the environment), the live conventions as LearnPack publishes them, cards.
+# Effort doesn't apply to it.
+rigobot:
+  label: Rigobot (modelo de la institución), 4Geeks
+  arm: rigobot
+  conventions: src/mcp/conventions/tutor.md
+  discovery_path: true
+  host: cards
+  tutor: { model: anthropic/claude-haiku-4.5, effort: n/a }
+rigobot-unidemo:
+  label: Rigobot (modelo de la institución), Universidad Demo
+  arm: rigobot
+  tenant: universidad-demo
+  conventions: src/mcp/conventions/tutor.md
+  discovery_path: true
+  host: cards
+  tutor: { model: anthropic/claude-haiku-4.5, effort: n/a }
